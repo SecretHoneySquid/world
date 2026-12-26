@@ -1,0 +1,47 @@
+{
+  "name": "world",
+  "version": "0.1.0",
+  "description": "Prototype: shared 3D sessions built live by an AI assistant",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "dev": "node --env-file-if-exists=.env --watch server/index.js",
+    "start:dev": "node --env-file-if-exists=.env server/dev.js",
+    "build:characters": "node tools/characters/build.mjs",
+    "test:characters": "node tools/characters/test.mjs",
+    "analyze:characters": "node tools/characters/analyze.mjs",
+    "import:packs": "node tools/packs/import.mjs",
+    "import:anims": "node tools/anims/import.mjs",
+    "showroom": "node tools/showroom.mjs",
+    "import:inbox": "node tools/library/inbox.mjs",
+    "library:fetch": "node --env-file-if-exists=.env tools/library/fetch.mjs",
+    "library:queue": "node tools/library/build-queue.mjs",
+    "objaverse:index": "node tools/objaverse/index.mjs",
+    "check:key": "node --env-file-if-exists=.env tools/check-key.mjs",
+    "optimize:assets": "node tools/optimize-assets.mjs",
+    "motion:setup": "node tools/motion/setup.mjs",
+    "motion:fetch": "node --env-file-if-exists=.env tools/motion/setup.mjs --fetch",
+    "motion:check": "node tools/motion/setup.mjs --check",
+    "motion:video-setup": "node tools/motion/setup-video.mjs",
+    "motion:video": "node tools/motion/video.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "ajv": "^8.20.0",
+    "fflate": "^0.8.4",
+    "meshoptimizer": "^1.3.0",
+    "three": "^0.187.0",
+    "wasm-vips": "^0.0.20",
+    "ws": "^8.23.2"
+  },
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "jpeg-js": "^0.4.4",
+    "pngjs": "^7.0.0"
+  }
+}

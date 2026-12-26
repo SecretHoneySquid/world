@@ -1,0 +1,2633 @@
+[
+  {
+    "asset": "sf:143a2b1ea5eb4385ae90a73657aca3bc",
+    "name": "Man in grey T-shirt and jeans (Nathan, scan)",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "man",
+      "person",
+      "pedestrian",
+      "casual",
+      "adult",
+      "walker"
+    ],
+    "style": "realistic",
+    "height": 1.8,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "Renderpeople",
+    "download_mb": 1.8,
+    "faces": 21506,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ],
+      "idle": "library",
+      "walk": "Take 001",
+      "run": "library",
+      "rig": "renderpeople"
+    },
+    "notes": "Renderpeople photo-scan (official account). Own clip is a real walk ('Take 001', ~1.2 m/s stride); idle and run come from the library. Already in the walker pool."
+  },
+  {
+    "asset": "sf:dc448c3be0e74f96a55fb475a13433cf",
+    "name": "Woman in white top and jeans (Sophia, scan)",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "woman",
+      "person",
+      "pedestrian",
+      "casual",
+      "adult",
+      "long hair"
+    ],
+    "style": "realistic",
+    "height": 1.68,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "Renderpeople",
+    "download_mb": 3,
+    "faces": 16475,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ],
+      "idle": "library",
+      "walk": "library",
+      "run": "library",
+      "rig": "renderpeople"
+    },
+    "notes": "Renderpeople photo-scan (official account). Own 'Take 001' is a 20 s standing loop (not a walk); library idle/walk/run. Feet sit ~2 cm into the ground in the library idle."
+  },
+  {
+    "asset": "sf:e65e0fef4e0743868c8d5bff36d61116",
+    "name": "Man in grey T-shirt and jeans (Manuel, scan)",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "man",
+      "person",
+      "casual",
+      "adult",
+      "dancer"
+    ],
+    "style": "realistic",
+    "height": 1.78,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "Renderpeople",
+    "download_mb": 4.5,
+    "faces": 23406,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ],
+      "idle": "library",
+      "walk": "library",
+      "run": "library",
+      "rig": "renderpeople"
+    },
+    "notes": "Renderpeople photo-scan (official account). Own 'Take 001' is a 45 s dance (good for parties); library idle/walk/run."
+  },
+  {
+    "asset": "sf:76b94edd6770459b8ae144ba11135775",
+    "name": "Japanese man in white shirt",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "man",
+      "person",
+      "pedestrian",
+      "casual",
+      "adult",
+      "asian",
+      "japanese",
+      "walker"
+    ],
+    "style": "realistic",
+    "height": 1.72,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "ddd",
+    "download_mb": 1.4,
+    "faces": 21962,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ],
+      "idle": "library",
+      "walk": "mixamo.com",
+      "run": "library",
+      "rig": "mixamo"
+    },
+    "notes": "Own walk ('mixamo.com', ~1.4 m/s stride); library idle/run. Already in the walker pool."
+  },
+  {
+    "asset": "sf:f465652729944a66aed790cd88fa0b0f",
+    "name": "Young Japanese woman in light clothes (Kana)",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "woman",
+      "person",
+      "pedestrian",
+      "casual",
+      "young",
+      "asian",
+      "japanese",
+      "walker"
+    ],
+    "style": "realistic",
+    "height": 1.58,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "ddd",
+    "download_mb": 1.3,
+    "faces": 19422,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ],
+      "idle": "library",
+      "walk": "mixamo.com",
+      "run": "library",
+      "rig": "mixamo"
+    },
+    "notes": "Own walk ('mixamo.com', ~1.2 m/s); library idle/run, so she can also stand (the blocked Kana entry was a no-rig copy)."
+  },
+  {
+    "asset": "sf:b6f6740f883b4749abac47af0045a9dd",
+    "name": "Businessman in blue suit (low poly)",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "man",
+      "person",
+      "business",
+      "suit",
+      "office",
+      "adult",
+      "pedestrian",
+      "walker"
+    ],
+    "style": "lowpoly",
+    "height": 1.8,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "manoeldarochadeoliveira",
+    "download_mb": 6.3,
+    "faces": 4574,
+    "animated": {
+      "own_clips": [
+        "Rig|idle",
+        "Rig|cycle_talking",
+        "Rig|Eyes blinking",
+        "Rig|jump",
+        "Rig|phonemes  - A-I",
+        "Rig|phonemes  - C-G-D-K-N-S-T",
+        "Rig|phonemes  - closed",
+        "Rig|phonemes  - E",
+        "Rig|phonemes  - F-V-D-Th",
+        "Rig|phonemes  - I-D-Th",
+        "Rig|phonemes  - M-P-B",
+        "Rig|phonemes  - O",
+        "Rig|phonemes  - Q",
+        "Rig|phonemes  - stand",
+        "Rig|phonemes  - U",
+        "Rig|run",
+        "Rig|sitting_end",
+        "Rig|sitting_idle",
+        "Rig|sitting_start",
+        "Rig|Static_Pose",
+        "Rig|step_left",
+        "Rig|step_right",
+        "Rig|turning_left",
+        "Rig|turning_right",
+        "Rig|walk"
+      ],
+      "idle": "Rig|idle",
+      "walk": "Rig|walk",
+      "run": "Rig|run",
+      "rig": "custom"
+    },
+    "notes": "Very light (4.6k tris) with 25 own clips: idle, walk, run, talking, sitting idle/start/end, turning, steps, jump, phoneme poses. No library clips needed."
+  },
+  {
+    "asset": "sf:f4e1f9f3463141188281b2212d62a76d",
+    "name": "Man in brown jacket (low poly)",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "man",
+      "person",
+      "casual",
+      "jacket",
+      "adult",
+      "pedestrian",
+      "walker"
+    ],
+    "style": "lowpoly",
+    "height": 1.78,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "manoeldarochadeoliveira",
+    "download_mb": 5.3,
+    "faces": 4460,
+    "animated": {
+      "own_clips": [
+        "Rig|new_man_walk_in_place",
+        "Rig|_a-pose",
+        "Rig|_t-pose",
+        "Rig|new_man_fall",
+        "Rig|new_man_idle",
+        "Rig|new_man_jump_in_place",
+        "Rig|new_man_jump_up_root",
+        "Rig|new_man_run_in_place",
+        "Rig|new_man_run_root",
+        "Rig|new_man_stride_left",
+        "Rig|new_man_stride_right",
+        "Rig|new_man_walk_left_in_place",
+        "Rig|new_man_walk_left_root",
+        "Rig|new_man_walk_right_in_place",
+        "Rig|new_man_walk_right_root",
+        "Rig|new_man_walk_root",
+        "Rig|new_sit_idle",
+        "Rig|new_sit_to_stand"
+      ],
+      "idle": "Rig|new_man_idle",
+      "walk": "Rig|new_man_walk_in_place",
+      "run": "Rig|new_man_run_in_place",
+      "rig": "custom"
+    },
+    "notes": "Light (4.5k tris), 18 own clips: idle, walk/run in place and with root motion, jump, fall, strides, A/T-pose."
+  },
+  {
+    "asset": "sf:f394cbb370924bd4ac806f3c9e12f90a",
+    "name": "Old bald man in dark suit",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "man",
+      "old",
+      "elderly",
+      "senior",
+      "person",
+      "suit",
+      "pedestrian",
+      "walker"
+    ],
+    "style": "realistic",
+    "height": 1.72,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "Appsbypaulhamilton",
+    "download_mb": 2.7,
+    "faces": 36407,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ],
+      "idle": "library",
+      "walk": "mixamo.com",
+      "run": "library",
+      "rig": "mixamo"
+    },
+    "notes": "Own slow elderly walk ('mixamo.com', ~0.85 m/s); library idle/run."
+  },
+  {
+    "asset": "sf:ad14b71697dd4ea7836c1f06c75e5f72",
+    "name": "Man with glasses in beige trench coat",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "man",
+      "person",
+      "coat",
+      "glasses",
+      "adult",
+      "casual"
+    ],
+    "style": "stylized",
+    "height": 1.8,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "ardhanaputra",
+    "download_mb": 7.9,
+    "faces": 16737,
+    "animated": {
+      "own_clips": [
+        "Pose",
+        "salute",
+        "sit",
+        "shakehand",
+        "walking",
+        "cough"
+      ],
+      "idle": "library",
+      "walk": "walking",
+      "run": "library",
+      "rig": "mixamo"
+    },
+    "notes": "Own clips: Pose, salute, sit, shakehand, cough and 'walking'. 'walking' barely moves the feet (shuffle), so use him standing / talking / sitting; library idle and run."
+  },
+  {
+    "asset": "sf:165fd9342c364216bfdd8c2f1102223c",
+    "name": "Pale zombie in torn clothes",
+    "category": "people",
+    "kind": "zombie",
+    "tags": [
+      "zombie",
+      "undead",
+      "monster",
+      "horror",
+      "man"
+    ],
+    "style": "realistic",
+    "height": 1.68,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "OSCAR CREATIVO",
+    "download_mb": 3.1,
+    "faces": 32880,
+    "animated": {
+      "own_clips": [
+        "ANIMATION ZOMBIE"
+      ],
+      "idle": "library",
+      "walk": "library",
+      "run": "library",
+      "rig": "mixamo"
+    },
+    "notes": "Own 'ANIMATION ZOMBIE' (hunched shamble, not detected as a walk); library idle/walk/run give an upright human gait."
+  },
+  {
+    "asset": "sf:5255e8c1c264450c94ff28676200bcbb",
+    "name": "Flayed red zombie",
+    "category": "people",
+    "kind": "zombie",
+    "tags": [
+      "zombie",
+      "undead",
+      "monster",
+      "horror",
+      "gore"
+    ],
+    "style": "realistic",
+    "height": 1.8,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "Gowo.Stoyanov",
+    "download_mb": 6.3,
+    "faces": 101286,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ],
+      "idle": "library",
+      "walk": "library",
+      "run": "library",
+      "rig": "mixamo"
+    },
+    "notes": "Heavy (101k tris). No usable own clip; library idle/walk/run."
+  },
+  {
+    "asset": "sf:73ef58af341e46afba1da53366ed79cf",
+    "name": "Zombie (low poly, 10 clips)",
+    "category": "people",
+    "kind": "zombie",
+    "tags": [
+      "zombie",
+      "undead",
+      "monster",
+      "horror",
+      "man"
+    ],
+    "style": "lowpoly",
+    "height": 1.8,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "pxltiger",
+    "download_mb": 6.2,
+    "faces": 4824,
+    "animated": {
+      "own_clips": [
+        "Idle",
+        "Walk1_InPlace",
+        "Walk_InPlace",
+        "Run_InPlace",
+        "Attack",
+        "FallingBack",
+        "FallingForward",
+        "Walk",
+        "Run",
+        "Walk1"
+      ],
+      "idle": "Idle",
+      "walk": "Walk",
+      "run": "Run",
+      "rig": "custom",
+      "library": false
+    },
+    "notes": "Rig not mapped by the library (custom bone names), but it has its own Idle, Walk, Run (with and without root motion), Attack, FallingBack, FallingForward. Its 'Walk' is a slow shuffle (~0.3 m/s stride)."
+  },
+  {
+    "asset": "sf:2457028ac0ca4214bd1f5dc3b9d11129",
+    "name": "Undead warrior with sword in head (cartoon)",
+    "category": "people",
+    "kind": "zombie",
+    "tags": [
+      "zombie",
+      "undead",
+      "monster",
+      "warrior",
+      "fantasy",
+      "cartoon"
+    ],
+    "style": "stylized",
+    "height": 2,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "Aleksandr",
+    "download_mb": 4.5,
+    "faces": 9499,
+    "animated": {
+      "own_clips": [
+        "idle",
+        "walk",
+        "run"
+      ],
+      "idle": "idle",
+      "walk": "walk",
+      "run": "run",
+      "rig": "custom",
+      "library": false
+    },
+    "notes": "Hulking cartoon undead (blue skin, horned skull mask). Rig not mapped by the library; own idle, walk (~0.9 m/s) and run."
+  },
+  {
+    "asset": "sf:2b1936a5356e44eda6ca4bc22ba959af",
+    "name": "Skeleton",
+    "category": "people",
+    "kind": "skeleton",
+    "tags": [
+      "skeleton",
+      "undead",
+      "bones",
+      "halloween",
+      "monster"
+    ],
+    "style": "realistic",
+    "height": 1.65,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "LasquetiSpice",
+    "download_mb": 6.4,
+    "faces": 99799,
+    "animated": {
+      "own_clips": [
+        "Animation"
+      ],
+      "idle": "library",
+      "walk": "library",
+      "run": "library",
+      "rig": "mixamo"
+    },
+    "notes": "Anatomical skeleton (100k tris). Own 'Animation' is a spell-casting loop; library idle/walk/run. Library idle floats ~4 cm."
+  },
+  {
+    "asset": "sf:9550b93d28354568adceb360981caa1b",
+    "name": "Cartoon skeleton",
+    "category": "people",
+    "kind": "skeleton",
+    "tags": [
+      "skeleton",
+      "undead",
+      "bones",
+      "halloween",
+      "cartoon",
+      "monster"
+    ],
+    "style": "stylized",
+    "height": 1.7,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "Overaction Game Studio",
+    "download_mb": 0.6,
+    "faces": 6558,
+    "animated": {
+      "own_clips": [
+        "skeleton-skeleton|idle",
+        "skeleton-skeleton|attack",
+        "skeleton-skeleton|run",
+        "skeleton-skeleton|spawn"
+      ],
+      "idle": "skeleton-skeleton|idle",
+      "walk": null,
+      "run": "skeleton-skeleton|run",
+      "rig": "custom",
+      "library": false
+    },
+    "notes": "Big-headed cartoon skeleton, very light (0.6 MB). Rig not mapped by the library; own idle, run, attack, spawn. No walk clip: it runs when moving."
+  },
+  {
+    "asset": "sf:a1b2caea4f9d473b82f972f7fd4ee79e",
+    "name": "Witch in black (PS1 style)",
+    "category": "people",
+    "kind": "witch",
+    "tags": [
+      "witch",
+      "woman",
+      "halloween",
+      "fantasy",
+      "magic",
+      "retro"
+    ],
+    "style": "lowpoly",
+    "height": 1.7,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "Elbolillo",
+    "download_mb": 0.3,
+    "faces": 956,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ],
+      "idle": "library",
+      "walk": "library",
+      "run": "library",
+      "rig": "mixamo"
+    },
+    "notes": "Retro PS1-style, under 1k tris. Library idle/walk/run."
+  },
+  {
+    "asset": "sf:6f70e224903b4c2abd272cace6c4908e",
+    "name": "Little witch girl in pink",
+    "category": "people",
+    "kind": "witch",
+    "tags": [
+      "witch",
+      "girl",
+      "fantasy",
+      "magic",
+      "cute",
+      "cartoon"
+    ],
+    "style": "stylized",
+    "height": 1.5,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "Czarina",
+    "download_mb": 1,
+    "faces": 2032,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ],
+      "idle": "library",
+      "walk": "library",
+      "run": "library",
+      "rig": "mixamo"
+    },
+    "notes": "Cute chibi-proportioned witch. Own clip is a short loop; library idle/walk/run (short legs, slow ~0.5 m/s stride)."
+  },
+  {
+    "asset": "sf:693d70b45e87446faf7c560133614347",
+    "name": "Elf ranger woman with bow",
+    "category": "people",
+    "kind": "elf",
+    "tags": [
+      "elf",
+      "woman",
+      "archer",
+      "ranger",
+      "fantasy",
+      "warrior"
+    ],
+    "style": "stylized",
+    "height": 1.75,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "Froggreen",
+    "download_mb": 2.8,
+    "faces": 22904,
+    "animated": {
+      "own_clips": [
+        "Scene"
+      ],
+      "idle": "library",
+      "walk": "library",
+      "run": "library",
+      "rig": "custom"
+    },
+    "notes": "Hand-painted fantasy elf. Library idle/walk/run."
+  },
+  {
+    "asset": "sf:1eca489fdb6445b19e9cb550d9ef6148",
+    "name": "Dark elf (low poly)",
+    "category": "people",
+    "kind": "elf",
+    "tags": [
+      "elf",
+      "dark elf",
+      "man",
+      "fantasy",
+      "warrior"
+    ],
+    "style": "lowpoly",
+    "height": 1.8,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "alicewithalex",
+    "download_mb": 0.8,
+    "faces": 2432,
+    "animated": {
+      "own_clips": [
+        "Armature|Attack",
+        "Armature|Idle",
+        "Armature|Jump",
+        "Armature|Running",
+        "Armature|Walk"
+      ],
+      "idle": "Armature|Idle",
+      "walk": "Armature|Walk",
+      "run": "Armature|Running",
+      "rig": "custom",
+      "library": false
+    },
+    "notes": "Rig not mapped by the library; own Idle, Walk, Running, Attack, Jump."
+  },
+  {
+    "asset": "sf:b7bba7eddb13470b88eb8b24531cb6b3",
+    "name": "Armored guard knight with spear",
+    "category": "people",
+    "kind": "knight",
+    "tags": [
+      "knight",
+      "guard",
+      "armor",
+      "medieval",
+      "fantasy",
+      "soldier"
+    ],
+    "style": "stylized",
+    "height": 1.85,
+    "yaw": 180,
+    "license": "CC-BY-4.0",
+    "author": "DM-913",
+    "download_mb": 3.5,
+    "faces": 25513,
+    "animated": {
+      "own_clips": [
+        "Idle"
+      ],
+      "idle": "Idle",
+      "walk": "library",
+      "run": "library",
+      "rig": "custom"
+    },
+    "notes": "Modeled facing -Z: place with yaw 180. Own Idle; library walk/run."
+  },
+  {
+    "asset": "sf:33fefd6ddc994d4992a59fd29b6333af",
+    "name": "Cartoon knight in red tabard",
+    "category": "people",
+    "kind": "knight",
+    "tags": [
+      "knight",
+      "armor",
+      "medieval",
+      "fantasy",
+      "cartoon",
+      "cute"
+    ],
+    "style": "stylized",
+    "height": 1.6,
+    "yaw": 25,
+    "license": "CC-BY-4.0",
+    "author": "Lucas DM",
+    "download_mb": 7.1,
+    "faces": 11958,
+    "animated": {
+      "own_clips": [
+        "Knight_rig|idle"
+      ],
+      "idle": "Knight_rig|idle",
+      "walk": "library",
+      "run": "library",
+      "rig": "custom"
+    },
+    "notes": "Chunky cartoon knight with bucket helmet and sword. Own idle; library walk/run. Body faces ~25 degrees off +Z in its idle: yaw 25."
+  },
+  {
+    "asset": "sf:7708c9dd60234693a6dcb326d66c627f",
+    "name": "Green wizard gnome (N64 style)",
+    "category": "people",
+    "kind": "wizard",
+    "tags": [
+      "wizard",
+      "gnome",
+      "fantasy",
+      "magic",
+      "old",
+      "retro",
+      "cartoon"
+    ],
+    "style": "lowpoly",
+    "height": 1.2,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "Drillimpact",
+    "download_mb": 0.3,
+    "faces": 674,
+    "animated": {
+      "own_clips": [
+        "Wizard_Gnome_Armature|agree",
+        "Wizard_Gnome_Armature|Curse",
+        "Wizard_Gnome_Armature|disagree",
+        "Wizard_Gnome_Armature|Fall",
+        "Wizard_Gnome_Armature|Hit",
+        "Wizard_Gnome_Armature|idle",
+        "Wizard_Gnome_Armature|Walking"
+      ],
+      "idle": "Wizard_Gnome_Armature|idle",
+      "walk": "Wizard_Gnome_Armature|Walking",
+      "run": null,
+      "rig": "custom",
+      "library": false
+    },
+    "notes": "Retro N64-style gnome with a butterfly net. Rig not mapped by the library; own idle, Walking, agree, disagree, Curse, Hit, Fall."
+  },
+  {
+    "asset": "sf:2d530d73ba274709bc2a28aa81ee7276",
+    "name": "Soldier in camouflage",
+    "category": "people",
+    "kind": "soldier",
+    "tags": [
+      "soldier",
+      "military",
+      "army",
+      "camouflage",
+      "man"
+    ],
+    "style": "realistic",
+    "height": 1.8,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "samsikua",
+    "download_mb": 3.5,
+    "faces": 21986,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ],
+      "idle": "library",
+      "walk": "library",
+      "run": "library",
+      "rig": "mixamo"
+    },
+    "notes": "Library idle/walk/run (own clip is a single pose)."
+  },
+  {
+    "asset": "sf:fa8424c793274645ad577ddca6fa0de7",
+    "name": "Futuristic soldier in armor",
+    "category": "people",
+    "kind": "soldier",
+    "tags": [
+      "soldier",
+      "sci-fi",
+      "armor",
+      "futuristic",
+      "trooper"
+    ],
+    "style": "stylized",
+    "height": 1.85,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "Unlimited Studio",
+    "download_mb": 4.7,
+    "faces": 11376,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ],
+      "idle": "library",
+      "walk": "library",
+      "run": "library",
+      "rig": "mixamo"
+    },
+    "notes": "Sci-fi armored trooper. Library idle/walk/run."
+  },
+  {
+    "asset": "sf:f52d359b478440ccadfe867398b17def",
+    "name": "Space soldier",
+    "category": "people",
+    "kind": "soldier",
+    "tags": [
+      "soldier",
+      "sci-fi",
+      "space",
+      "armor",
+      "trooper"
+    ],
+    "style": "stylized",
+    "height": 1.85,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "Jungle Jim",
+    "download_mb": 4.5,
+    "faces": 19217,
+    "animated": {
+      "own_clips": [],
+      "idle": "library",
+      "walk": "library",
+      "run": "library",
+      "rig": "custom"
+    },
+    "notes": "Sci-fi space trooper, no own clips; library idle/walk/run."
+  },
+  {
+    "asset": "sf:8993602ca91f4c499e690e5dae19f978",
+    "name": "Orange humanoid robot",
+    "category": "people",
+    "kind": "robot",
+    "tags": [
+      "robot",
+      "android",
+      "sci-fi",
+      "machine",
+      "humanoid"
+    ],
+    "style": "stylized",
+    "height": 1.8,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "pinguinoconpulgares",
+    "download_mb": 5.5,
+    "faces": 20780,
+    "animated": {
+      "own_clips": [
+        "IDLE",
+        "WALK",
+        "RUN",
+        "ALL"
+      ],
+      "idle": "IDLE",
+      "walk": "WALK",
+      "run": "RUN",
+      "rig": "custom",
+      "library": false
+    },
+    "notes": "Rig not mapped by the library; own IDLE, WALK, RUN, ALL. Its WALK is slow (~0.6 m/s stride)."
+  },
+  {
+    "asset": "sf:8f939bfdf22f476d91f480f4d6f5d72a",
+    "name": "Police officer",
+    "category": "people",
+    "kind": "police",
+    "tags": [
+      "police",
+      "officer",
+      "policeman",
+      "cop",
+      "uniform",
+      "man",
+      "worker"
+    ],
+    "style": "realistic",
+    "height": 1.8,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "Alihan",
+    "download_mb": 4.3,
+    "faces": 23725,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ],
+      "idle": "library",
+      "walk": "library",
+      "run": "library",
+      "rig": "mixamo"
+    },
+    "notes": "Dark blue uniform and cap. Library idle/walk/run (own clip is a short pose)."
+  },
+  {
+    "asset": "sf:519bb87dae9142ae8d0a726d9ebd7e36",
+    "name": "Construction worker in hi-vis vest and white helmet",
+    "category": "people",
+    "kind": "worker",
+    "tags": [
+      "construction worker",
+      "worker",
+      "builder",
+      "hi-vis",
+      "helmet",
+      "man",
+      "black"
+    ],
+    "style": "realistic",
+    "height": 1.78,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "grewe.juergen",
+    "download_mb": 7,
+    "faces": 86308,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ],
+      "idle": "library",
+      "walk": "mixamo.com",
+      "run": "library",
+      "rig": "mixamo"
+    },
+    "notes": "Own walk ('mixamo.com', ~1.4 m/s); library idle/run. 86k tris."
+  },
+  {
+    "asset": "sf:0bbed0fe251645f29f6307a7227de307",
+    "name": "Girl in white top and blue shorts (low poly)",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "girl",
+      "woman",
+      "young",
+      "person",
+      "casual",
+      "pedestrian",
+      "cartoon",
+      "walker"
+    ],
+    "style": "lowpoly",
+    "height": 1.6,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "Dimon Wolf",
+    "download_mb": 0.6,
+    "faces": 1260,
+    "animated": {
+      "own_clips": [
+        "idle",
+        "t-pose",
+        "walk"
+      ],
+      "idle": "idle",
+      "walk": "walk",
+      "run": "library",
+      "rig": "mixamo"
+    },
+    "notes": "Very light (1.3k tris). Own idle and walk (~1 m/s stride); library run. Her own idle stands turned partly to one side; she walks facing +Z."
+  },
+  {
+    "asset": "sf:6afb32851a044c5da1109b42d55f2b4c",
+    "name": "Schoolboy in red vest (low poly)",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "boy",
+      "teenager",
+      "student",
+      "school",
+      "kid",
+      "person",
+      "casual",
+      "cartoon"
+    ],
+    "style": "lowpoly",
+    "height": 1.55,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "micaelsampaio",
+    "download_mb": 0.3,
+    "faces": 2240,
+    "animated": {
+      "own_clips": [],
+      "idle": "library",
+      "walk": "library",
+      "run": "library",
+      "rig": "mixamo"
+    },
+    "notes": "From a low-poly zombie-apocalypse set (matches the low-poly zombie and scout girl). No own clips; library idle/walk/run."
+  },
+  {
+    "asset": "sf:8898a87225604a1fb335b47efff9c088",
+    "name": "Secretary in red blouse (PS1 style)",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "woman",
+      "secretary",
+      "office",
+      "business",
+      "person",
+      "adult",
+      "retro"
+    ],
+    "style": "lowpoly",
+    "height": 1.68,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "vinrax",
+    "download_mb": 0.1,
+    "faces": 932,
+    "animated": {
+      "own_clips": [],
+      "idle": "library",
+      "walk": "library",
+      "run": "library",
+      "rig": "custom"
+    },
+    "notes": "Retro PS1 look, under 1k tris. No own clips; library idle/walk/run."
+  },
+  {
+    "asset": "sf:ba0232355d5c4f86aab3edc3cd5d7331",
+    "name": "Green zombie in torn jeans (low poly)",
+    "category": "people",
+    "kind": "zombie",
+    "tags": [
+      "zombie",
+      "undead",
+      "monster",
+      "horror",
+      "cartoon",
+      "man"
+    ],
+    "style": "lowpoly",
+    "height": 1.8,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "micaelsampaio",
+    "download_mb": 0.2,
+    "faces": 1176,
+    "animated": {
+      "own_clips": [],
+      "idle": "library",
+      "walk": "library",
+      "run": "library",
+      "rig": "mixamo"
+    },
+    "notes": "Matches the low-poly schoolboy and scout girl. No own clips; library idle/walk/run (an upright human walk, not a zombie shamble)."
+  },
+  {
+    "asset": "sf:e388c7898cb7465ab43d0cd2a53cd91a",
+    "name": "Scout girl with red hair (low poly)",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "girl",
+      "scout",
+      "kid",
+      "teenager",
+      "person",
+      "cartoon",
+      "child"
+    ],
+    "style": "lowpoly",
+    "height": 1.5,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "micaelsampaio",
+    "download_mb": 0.2,
+    "faces": 1867,
+    "animated": {
+      "own_clips": [
+        "Armature|mixamo.com|Layer0"
+      ],
+      "idle": "library",
+      "walk": "library",
+      "run": "library",
+      "rig": "mixamo"
+    },
+    "notes": "Same low-poly set as the schoolboy and zombie. Library idle/walk/run (own clip is a single pose)."
+  },
+  {
+    "asset": "sf:e51f8938c8ff488bad8faaa61243b6f4",
+    "name": "Chef",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "chef",
+      "person",
+      "character"
+    ],
+    "style": "realistic",
+    "height": 1.78,
+    "license": "CC-BY-4.0",
+    "author": "supamas",
+    "download_mb": 2.5,
+    "faces": 9623,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:e48e3bdd466f4c039a941b7e71fcd801",
+    "name": "Nurse",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "nurse",
+      "person",
+      "character"
+    ],
+    "style": "realistic",
+    "height": 1.68,
+    "license": "CC-BY-4.0",
+    "author": "ShadowFollowers",
+    "download_mb": 6,
+    "faces": 16324,
+    "animated": null,
+    "notes": "No own clips; a humanoid rig gets idle, walk and run from the shared library. Rigged without clips of its own. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:e4f9e18ac0e34312a2e26cb1fd180fe4",
+    "name": "Policewoman",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "policewoman",
+      "person",
+      "character"
+    ],
+    "style": "realistic",
+    "height": 1.7,
+    "license": "CC-BY-4.0",
+    "author": "Bad boy for life",
+    "download_mb": 6.5,
+    "faces": 21485,
+    "animated": null,
+    "notes": "No own clips; a humanoid rig gets idle, walk and run from the shared library. Rigged without clips of its own. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:57fe497e45644e6c92752da1efd64c75",
+    "name": "Man in suit",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "man",
+      "suit",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.82,
+    "license": "CC-BY-4.0",
+    "author": "dreamvideo21",
+    "download_mb": 4.8,
+    "faces": 35686,
+    "animated": null,
+    "notes": "No own clips; a humanoid rig gets idle, walk and run from the shared library. Rigged without clips of its own. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:aa28d32c4fe442ba8ba7189871ea655c",
+    "name": "Businesswoman",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "businesswoman",
+      "person",
+      "character"
+    ],
+    "style": "realistic",
+    "height": 1.68,
+    "license": "CC-BY-4.0",
+    "author": "Walter Araujo",
+    "download_mb": 1.6,
+    "faces": 10630,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:1bd505c295e340169fbfd3ffc10eaebc",
+    "name": "Woman in black suit",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "woman",
+      "black",
+      "suit",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.65,
+    "license": "CC-BY-4.0",
+    "author": "pratama.singgih",
+    "download_mb": 5.4,
+    "faces": 14657,
+    "animated": null,
+    "notes": "No own clips; a humanoid rig gets idle, walk and run from the shared library. Rigged without clips of its own. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:5e0c47f7f7fe453bb4d3c8c7eba356e8",
+    "name": "East Asian woman",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "east",
+      "asian",
+      "woman",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.63,
+    "license": "CC-BY-4.0",
+    "author": "hong227",
+    "download_mb": 3.3,
+    "faces": 8586,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:73e467dfc8a04914bb314a9410077858",
+    "name": "Scanned man casual",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "scanned",
+      "man",
+      "casual",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.78,
+    "license": "CC-BY-4.0",
+    "author": "in3D",
+    "download_mb": 2.6,
+    "faces": 37210,
+    "animated": {
+      "own_clips": [
+        "Armature|ArmatureAction"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:985dd9756d89464b9380414b5b12d8aa",
+    "name": "Indian man in suit",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "indian",
+      "man",
+      "suit",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.75,
+    "license": "CC-BY-4.0",
+    "author": "Nodeaxis Interactive",
+    "download_mb": 9.5,
+    "faces": 78492,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:60cca77799e249e39ef53e3112baa4a7",
+    "name": "Elderly man",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "elderly",
+      "man",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.72,
+    "license": "CC-BY-4.0",
+    "author": "BELAZ",
+    "download_mb": 2.6,
+    "faces": 14303,
+    "animated": null,
+    "notes": "No own clips; a humanoid rig gets idle, walk and run from the shared library. Rigged without clips of its own. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:532c8c8fad884f979cfe212521ae00c3",
+    "name": "Old woman with walker",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "old",
+      "woman",
+      "walker",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.55,
+    "license": "CC-BY-4.0",
+    "author": "frkndgr",
+    "download_mb": 1.9,
+    "faces": 21148,
+    "animated": {
+      "own_clips": [
+        "Scene"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:72bf09c435aa49aaa8ecf0e979051f12",
+    "name": "Old lady",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "old",
+      "lady",
+      "person",
+      "character"
+    ],
+    "style": "realistic",
+    "height": 1.58,
+    "license": "CC-BY-4.0",
+    "author": "silran666",
+    "download_mb": 3.9,
+    "faces": 22390,
+    "animated": null,
+    "notes": "No own clips; a humanoid rig gets idle, walk and run from the shared library. Rigged without clips of its own. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:e70a140ad4334c2e8648ac78d61545b3",
+    "name": "Indian old man",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "indian",
+      "old",
+      "man",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.65,
+    "license": "CC-BY-4.0",
+    "author": "anandmohan662",
+    "download_mb": 1,
+    "faces": 10617,
+    "animated": {
+      "own_clips": [
+        "Scene"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:3f74a8547aaf422686bb28768f7ce27c",
+    "name": "Old man cartoon",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "old",
+      "man",
+      "cartoon",
+      "person"
+    ],
+    "style": "lowpoly",
+    "height": 1.68,
+    "license": "CC-BY-4.0",
+    "author": "Théo Lerbeil",
+    "download_mb": 1.7,
+    "faces": 5428,
+    "animated": {
+      "own_clips": [
+        "Armature|ArmatureAction"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:972a7385a44f40179868adcad7055165",
+    "name": "Cartoon girl (child)",
+    "category": "people",
+    "kind": "child",
+    "tags": [
+      "cartoon",
+      "girl",
+      "child",
+      "person"
+    ],
+    "style": "lowpoly",
+    "height": 1.2,
+    "license": "CC-BY-4.0",
+    "author": "silentsheri",
+    "download_mb": 5,
+    "faces": 66104,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:28a769dffab9481b84740f4adcf124fd",
+    "name": "Child boy",
+    "category": "people",
+    "kind": "child",
+    "tags": [
+      "child",
+      "boy",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.3,
+    "license": "CC-BY-4.0",
+    "author": "Nijat Mursali",
+    "download_mb": 4.9,
+    "faces": 34316,
+    "animated": {
+      "own_clips": [
+        "Armature|Idle",
+        "Armature|SitandPlay",
+        "Armature|SittingIdleJust",
+        "Armature|sittoStand"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:f46d08dc3d564f608a81e4b894be8080",
+    "name": "Child cheering",
+    "category": "people",
+    "kind": "child",
+    "tags": [
+      "child",
+      "cheering",
+      "person",
+      "character"
+    ],
+    "style": "realistic",
+    "height": 1.2,
+    "license": "CC-BY-4.0",
+    "author": "Characteranimations",
+    "download_mb": 2.6,
+    "faces": 8054,
+    "animated": {
+      "own_clips": [
+        "CHEER"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:b30af4c13ef64e9cab15cf2bd437a435",
+    "name": "Puppet kid",
+    "category": "people",
+    "kind": "child",
+    "tags": [
+      "puppet",
+      "kid",
+      "person",
+      "child",
+      "character"
+    ],
+    "style": "lowpoly",
+    "height": 1.2,
+    "license": "CC-BY-4.0",
+    "author": "joaobaltieri",
+    "download_mb": 1.1,
+    "faces": 9272,
+    "animated": {
+      "own_clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Jump",
+        "Rig Test"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:0cce7a5612c34caca05b1890f5759dfa",
+    "name": "Schoolgirl",
+    "category": "people",
+    "kind": "child",
+    "tags": [
+      "schoolgirl",
+      "person",
+      "child"
+    ],
+    "style": "realistic",
+    "height": 1.55,
+    "license": "CC-BY-4.0",
+    "author": "faizalramlan",
+    "download_mb": 2.8,
+    "faces": 12706,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:f7a6c08bf9b449f685fc9ae97b3b4c42",
+    "name": "Teen boy hoodie",
+    "category": "people",
+    "kind": "child",
+    "tags": [
+      "teen",
+      "boy",
+      "hoodie",
+      "person",
+      "child"
+    ],
+    "style": "realistic",
+    "height": 1.6,
+    "license": "CC-BY-4.0",
+    "author": "BELAZ",
+    "download_mb": 2.3,
+    "faces": 34816,
+    "animated": {
+      "own_clips": [
+        "0_T-Pose"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:529e58985514402d905964168d6c73c6",
+    "name": "Young woman in hoodie",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "young",
+      "woman",
+      "hoodie",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.65,
+    "license": "CC-BY-4.0",
+    "author": "-YFan-",
+    "download_mb": 5,
+    "faces": 52780,
+    "animated": {
+      "own_clips": [
+        "Armature|ArmatureAction.001"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:23473493628b4a0089eab5f6ed129c71",
+    "name": "Pirate laughing",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "pirate",
+      "laughing",
+      "person",
+      "character"
+    ],
+    "style": "realistic",
+    "height": 1.78,
+    "license": "CC-BY-4.0",
+    "author": "walterpalladino",
+    "download_mb": 0.8,
+    "faces": 2842,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:7329a3297b374a8ca0bbb032eb49a3aa",
+    "name": "Little pirate",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "little",
+      "pirate",
+      "person",
+      "character"
+    ],
+    "style": "realistic",
+    "height": 1.2,
+    "license": "CC-BY-4.0",
+    "author": "manoeldarochadeoliveira",
+    "download_mb": 0.9,
+    "faces": 1422,
+    "animated": {
+      "own_clips": [
+        "Idle",
+        "idle2",
+        "walk",
+        "crash",
+        "jump",
+        "run",
+        "crouch"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:cac0f7e3aacd4c9ab5f056b6fd3fd38a",
+    "name": "Viking",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "viking",
+      "person",
+      "character"
+    ],
+    "style": "realistic",
+    "height": 1.8,
+    "license": "CC-BY-4.0",
+    "author": "katszemla",
+    "download_mb": 3.8,
+    "faces": 4998,
+    "animated": {
+      "own_clips": [
+        "walk_cycle"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:0e72b2ba8f45497bbcb7c9891ad92401",
+    "name": "Viking lowpoly",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "viking",
+      "lowpoly",
+      "person",
+      "character"
+    ],
+    "style": "lowpoly",
+    "height": 1.6,
+    "license": "CC-BY-4.0",
+    "author": "imitate",
+    "download_mb": 1.2,
+    "faces": 2238,
+    "animated": {
+      "own_clips": [
+        "Idle1",
+        "Idle2",
+        "Attak",
+        "Run"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:64c97dedb5134dfeafcadd91dc317215",
+    "name": "Office worker",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "office",
+      "worker",
+      "person",
+      "character"
+    ],
+    "style": "realistic",
+    "height": 1.78,
+    "license": "CC-BY-4.0",
+    "author": "BELAZ",
+    "download_mb": 2.3,
+    "faces": 17363,
+    "animated": null,
+    "notes": "No own clips; a humanoid rig gets idle, walk and run from the shared library. Rigged without clips of its own. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:c6d330c59f6c41eea41c71e00e39334b",
+    "name": "Overweight police officer",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "overweight",
+      "police",
+      "officer",
+      "person",
+      "character"
+    ],
+    "style": "realistic",
+    "height": 1.8,
+    "license": "CC-BY-4.0",
+    "author": "ustoopia",
+    "download_mb": 3.4,
+    "faces": 28448,
+    "animated": null,
+    "notes": "No own clips; a humanoid rig gets idle, walk and run from the shared library. Rigged without clips of its own. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:6771f09b11fa445bb50761015556a115",
+    "name": "Cartoon police officer",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "cartoon",
+      "police",
+      "officer",
+      "person",
+      "character"
+    ],
+    "style": "lowpoly",
+    "height": 1.7,
+    "license": "CC-BY-4.0",
+    "author": "UB artist",
+    "download_mb": 0.3,
+    "faces": 2482,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:81b1d3d665f04345a4c47e5418b8e6ad",
+    "name": "Mechanic",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "mechanic",
+      "person",
+      "character"
+    ],
+    "style": "realistic",
+    "height": 1.75,
+    "license": "CC-BY-4.0",
+    "author": "00amza",
+    "download_mb": 0.7,
+    "faces": 4228,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:5d139e8d106c425b9ab904674daa4fe5",
+    "name": "Woman casual realistic",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "woman",
+      "casual",
+      "realistic",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.68,
+    "license": "CC-BY-4.0",
+    "author": "Empire's 3D",
+    "download_mb": 12.4,
+    "faces": 126801,
+    "animated": null,
+    "notes": "No own clips; a humanoid rig gets idle, walk and run from the shared library. Rigged without clips of its own. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:3e660352084843d3bb36a371a7a6427b",
+    "name": "Middle-aged Asian man",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "middle",
+      "aged",
+      "asian",
+      "man",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.75,
+    "license": "CC-BY-4.0",
+    "author": "Animator05",
+    "download_mb": 6.4,
+    "faces": 38286,
+    "animated": {
+      "own_clips": [
+        "Character Dying Action"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:82d12acfc1b549748646a3b976e572f5",
+    "name": "Young man",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "young",
+      "man",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.78,
+    "license": "CC-BY-4.0",
+    "author": "BELAZ",
+    "download_mb": 3.4,
+    "faces": 13502,
+    "animated": null,
+    "notes": "No own clips; a humanoid rig gets idle, walk and run from the shared library. Rigged without clips of its own. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:0d67375d6731407db669772a48fc9da9",
+    "name": "Sporty young man",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "sporty",
+      "young",
+      "man",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.78,
+    "license": "CC-BY-4.0",
+    "author": "BELAZ",
+    "download_mb": 2.9,
+    "faces": 12555,
+    "animated": null,
+    "notes": "No own clips; a humanoid rig gets idle, walk and run from the shared library. Rigged without clips of its own. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:c55bcf894e1b4da1adf0cf258fe94c9f",
+    "name": "Man talking",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "man",
+      "talking",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.78,
+    "license": "CC-BY-4.0",
+    "author": "LasquetiSpice",
+    "download_mb": 3.4,
+    "faces": 15704,
+    "animated": {
+      "own_clips": [
+        "Animation"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:48902da4e3f8494b80e349a3cb819385",
+    "name": "Casual woman lowpoly",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "casual",
+      "woman",
+      "lowpoly",
+      "person"
+    ],
+    "style": "lowpoly",
+    "height": 1.65,
+    "license": "CC-BY-4.0",
+    "author": "Stan",
+    "download_mb": 1.1,
+    "faces": 6498,
+    "animated": {
+      "own_clips": [
+        "WomanStandingPose"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:dca00a109a6a40bf86219c39d48a3a52",
+    "name": "Casual girl lowpoly",
+    "category": "people",
+    "kind": "child",
+    "tags": [
+      "casual",
+      "girl",
+      "lowpoly",
+      "person",
+      "child"
+    ],
+    "style": "lowpoly",
+    "height": 1.65,
+    "license": "CC-BY-4.0",
+    "author": "maryssoul24",
+    "download_mb": 0.3,
+    "faces": 5330,
+    "animated": null,
+    "notes": "No own clips; a humanoid rig gets idle, walk and run from the shared library. Rigged without clips of its own. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:b71bf9a6065c4836b291258f1d8587b9",
+    "name": "Low-poly woman casual",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "woman",
+      "casual",
+      "person"
+    ],
+    "style": "lowpoly",
+    "height": 1.65,
+    "license": "CC-BY-4.0",
+    "author": "Razvan Savescu",
+    "download_mb": 0.4,
+    "faces": 2704,
+    "animated": null,
+    "notes": "No own clips; a humanoid rig gets idle, walk and run from the shared library. Rigged without clips of its own. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:4a834adf1e33405c979e94555e7955c6",
+    "name": "Low-poly man casual",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "man",
+      "casual",
+      "person"
+    ],
+    "style": "lowpoly",
+    "height": 1.78,
+    "license": "CC-BY-4.0",
+    "author": "Razvan Savescu",
+    "download_mb": 0.4,
+    "faces": 2706,
+    "animated": null,
+    "notes": "No own clips; a humanoid rig gets idle, walk and run from the shared library. Rigged without clips of its own. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:7b93db2d46d847f191cf5e841b322856",
+    "name": "Low-poly man",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "man",
+      "person"
+    ],
+    "style": "lowpoly",
+    "height": 1.78,
+    "license": "CC-BY-4.0",
+    "author": "Razvan Savescu",
+    "download_mb": 0.9,
+    "faces": 2544,
+    "animated": {
+      "own_clips": [
+        "Walk",
+        "Run",
+        "Idle",
+        "Idle2"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:752778128b9a4b578586dbce40c0366f",
+    "name": "Low-poly woman",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "woman",
+      "person"
+    ],
+    "style": "lowpoly",
+    "height": 1.65,
+    "license": "CC-BY-4.0",
+    "author": "Razvan Savescu",
+    "download_mb": 1,
+    "faces": 2564,
+    "animated": {
+      "own_clips": [
+        "Armature|idle",
+        "Armature|idle2",
+        "Armature|standard",
+        "Armature|walk",
+        "Armature|walk2"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:7099d659048f4214a00eb984deb66e13",
+    "name": "Zombie detective",
+    "category": "people",
+    "kind": "zombie",
+    "tags": [
+      "zombie",
+      "detective",
+      "person",
+      "character"
+    ],
+    "style": "realistic",
+    "height": 1.8,
+    "license": "CC-BY-4.0",
+    "author": "TrevAllCaps",
+    "download_mb": 8,
+    "faces": 30840,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:fabe66535fc647649a737955f6d7cb67",
+    "name": "Cartoon builder",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "cartoon",
+      "builder",
+      "person",
+      "character"
+    ],
+    "style": "lowpoly",
+    "height": 1.7,
+    "license": "CC-BY-4.0",
+    "author": "imitate",
+    "download_mb": 0.4,
+    "faces": 4700,
+    "animated": {
+      "own_clips": [
+        "idle",
+        "sit_idle",
+        "run",
+        "joy1",
+        "joy2"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:6feb5bd7ade54b5fac25a0e1e5fbe729",
+    "name": "Chibi kid",
+    "category": "people",
+    "kind": "child",
+    "tags": [
+      "chibi",
+      "kid",
+      "person",
+      "child",
+      "character"
+    ],
+    "style": "lowpoly",
+    "height": 1,
+    "license": "CC-BY-4.0",
+    "author": "joaobaltieri",
+    "download_mb": 0.4,
+    "faces": 1442,
+    "animated": {
+      "own_clips": [
+        "Idle 01",
+        "Walk 01",
+        "Run 01",
+        "Jump 01",
+        "Loose 01",
+        "TPose 01"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:0cb49eca498e4ce1b44d271a98d07148",
+    "name": "Kana talking",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "kana",
+      "talking",
+      "person",
+      "character"
+    ],
+    "style": "realistic",
+    "height": 1.58,
+    "license": "CC-BY-4.0",
+    "author": "ddd",
+    "download_mb": 1.7,
+    "faces": 19422,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:ae935d7b05b943b3809c72a781cb074c",
+    "name": "Man casual realistic",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "man",
+      "casual",
+      "realistic",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.8,
+    "license": "CC-BY-4.0",
+    "author": "xander.dice",
+    "download_mb": 5.9,
+    "faces": 18023,
+    "animated": null,
+    "notes": "No own clips; a humanoid rig gets idle, walk and run from the shared library. Rigged without clips of its own. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:d875303643534c3f887e6fffbc23dfc0",
+    "name": "Young man in hoodie",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "young",
+      "man",
+      "hoodie",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.75,
+    "license": "CC-BY-4.0",
+    "author": "T-Art",
+    "download_mb": 4,
+    "faces": 7850,
+    "animated": {
+      "own_clips": [
+        "Armature|Armature|mixamo.com|Layer0"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:4f258247953a42d9a342d2d235c42354",
+    "name": "Executive",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "executive",
+      "person",
+      "character"
+    ],
+    "style": "realistic",
+    "height": 1.8,
+    "license": "CC-BY-4.0",
+    "author": "pendekaralahmad",
+    "download_mb": 3,
+    "faces": 17419,
+    "animated": null,
+    "notes": "No own clips; a humanoid rig gets idle, walk and run from the shared library. Rigged without clips of its own. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:ffa37cf597554e63a9fca01af3ae3104",
+    "name": "Doctor in scrubs",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "doctor",
+      "scrubs",
+      "person",
+      "character"
+    ],
+    "style": "realistic",
+    "height": 1.75,
+    "license": "CC-BY-4.0",
+    "author": "edouard77",
+    "download_mb": 4.9,
+    "faces": 60976,
+    "animated": {
+      "own_clips": [
+        "Armature.001|Armature.001|mixamo.com|Layer0.001"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:7b62e6e1b58c476f8b421dd007a4ff90",
+    "name": "Construction worker lowpoly",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "construction",
+      "worker",
+      "lowpoly",
+      "person",
+      "character"
+    ],
+    "style": "lowpoly",
+    "height": 1.78,
+    "license": "CC-BY-4.0",
+    "author": "Jungle Jim",
+    "download_mb": 4.7,
+    "faces": 7180,
+    "animated": {
+      "own_clips": [
+        "5001215783936_TempMotion"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:60dfa6ac87e84e7dae8dba220526946d",
+    "name": "Cartoon boy",
+    "category": "people",
+    "kind": "child",
+    "tags": [
+      "cartoon",
+      "boy",
+      "person",
+      "child"
+    ],
+    "style": "lowpoly",
+    "height": 1.45,
+    "license": "CC-BY-4.0",
+    "author": "Sunny",
+    "download_mb": 3,
+    "faces": 17419,
+    "animated": null,
+    "notes": "No own clips; a humanoid rig gets idle, walk and run from the shared library. Rigged without clips of its own. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:ee590dfec61f40f3b2c1ca33819257b0",
+    "name": "Teen boy",
+    "category": "people",
+    "kind": "child",
+    "tags": [
+      "teen",
+      "boy",
+      "person",
+      "child"
+    ],
+    "style": "realistic",
+    "height": 1.5,
+    "license": "CC-BY-4.0",
+    "author": "sherry_arian",
+    "download_mb": 4.8,
+    "faces": 12593,
+    "animated": null,
+    "notes": "No own clips; a humanoid rig gets idle, walk and run from the shared library. Rigged without clips of its own. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:6a46c4b2d3624692a8891b9cf6e8fdb4",
+    "name": "Young man",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "young",
+      "man",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.75,
+    "license": "CC-BY-4.0",
+    "author": "Gnomotario",
+    "download_mb": 7.2,
+    "faces": 12363,
+    "animated": {
+      "own_clips": [
+        "VID_20210719_212227"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:716510751ebc4b3a9b8b9014a5d710ed",
+    "name": "Walking man lowpoly",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "walking",
+      "man",
+      "lowpoly",
+      "person"
+    ],
+    "style": "lowpoly",
+    "height": 1.78,
+    "license": "CC-BY-4.0",
+    "author": "ROB 3D",
+    "download_mb": 1.3,
+    "faces": 15378,
+    "animated": {
+      "own_clips": [
+        "Walking"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:8ea0cf8ee8604777900a32d1ecdf1c41",
+    "name": "Low-poly man",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "man",
+      "person"
+    ],
+    "style": "lowpoly",
+    "height": 1.78,
+    "license": "CC-BY-4.0",
+    "author": "MHKstudio",
+    "download_mb": 0.4,
+    "faces": 2908,
+    "animated": null,
+    "notes": "No own clips; a humanoid rig gets idle, walk and run from the shared library. Rigged without clips of its own. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:f658b9e1bb324f2ab1e9f00d7d6b4065",
+    "name": "Man in shirt cartoon",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "man",
+      "shirt",
+      "cartoon",
+      "person"
+    ],
+    "style": "lowpoly",
+    "height": 1.78,
+    "license": "CC-BY-4.0",
+    "author": "Agor_2012",
+    "download_mb": 2.5,
+    "faces": 3296,
+    "animated": {
+      "own_clips": [
+        "Armature|walking",
+        "Armature|running",
+        "Armature|jumping",
+        "Armature|idle",
+        "Armature|fight_idle",
+        "Armature|fight_fight_hand",
+        "Armature|fight_leg",
+        "Armature|picking_up",
+        "Armature|steal",
+        "Armature|fall",
+        "Armature|T-pose"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:fff65cd5b0934eff8e3a281766a52bf5",
+    "name": "Teen boy stylized",
+    "category": "people",
+    "kind": "child",
+    "tags": [
+      "teen",
+      "boy",
+      "stylized",
+      "person",
+      "child"
+    ],
+    "style": "lowpoly",
+    "height": 1.6,
+    "license": "CC-BY-4.0",
+    "author": "theskipper",
+    "download_mb": 4.7,
+    "faces": 54712,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:ee94fe7f86694bd49f1890060093166f",
+    "name": "Teen boy",
+    "category": "people",
+    "kind": "child",
+    "tags": [
+      "teen",
+      "boy",
+      "person",
+      "child"
+    ],
+    "style": "realistic",
+    "height": 1.6,
+    "license": "CC-BY-4.0",
+    "author": "BELAZ",
+    "download_mb": 2.2,
+    "faces": 33114,
+    "animated": {
+      "own_clips": [
+        "0_T-Pose"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:12e139bf1a6d49ecb02554e4e006de60",
+    "name": "Old man walking",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "old",
+      "man",
+      "walking",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.6,
+    "license": "CC-BY-4.0",
+    "author": "Karin.Granlund",
+    "download_mb": 2.5,
+    "faces": 4188,
+    "animated": {
+      "own_clips": [
+        "Walk"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:dc42fa861cd645f489be5c9b3d2076fb",
+    "name": "Old man PSX",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "old",
+      "man",
+      "psx",
+      "person"
+    ],
+    "style": "lowpoly",
+    "height": 1.7,
+    "license": "CC-BY-4.0",
+    "author": "petya-petyavich",
+    "download_mb": 0.7,
+    "faces": 1591,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:1e3f71a254e14e66852f2fccceda47a9",
+    "name": "Old man cowboy",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "old",
+      "man",
+      "cowboy",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.7,
+    "license": "CC-BY-4.0",
+    "author": "Rayo",
+    "download_mb": 2.1,
+    "faces": 1472,
+    "animated": {
+      "own_clips": [
+        "rig|rigAction"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:c15ae3c3f4034bf19bfb74b0a260e624",
+    "name": "Toddler",
+    "category": "people",
+    "kind": "child",
+    "tags": [
+      "toddler",
+      "person",
+      "child",
+      "character"
+    ],
+    "style": "realistic",
+    "height": 0.8,
+    "license": "CC-BY-4.0",
+    "author": "IvanPetrov",
+    "download_mb": 1.7,
+    "faces": 27564,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:35578261554f48b9aab0888f7a28802e",
+    "name": "Japanese man typing",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "japanese",
+      "man",
+      "typing",
+      "person"
+    ],
+    "style": "realistic",
+    "height": 1.72,
+    "license": "CC-BY-4.0",
+    "author": "ddd",
+    "download_mb": 2.1,
+    "faces": 21962,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:b42204f98b2b432b8677f1c35a04368a",
+    "name": "Tanya",
+    "category": "people",
+    "kind": "person",
+    "tags": [
+      "tanya",
+      "person",
+      "character"
+    ],
+    "style": "realistic",
+    "height": 1.65,
+    "license": "CC-BY-4.0",
+    "author": "BloedSkrif",
+    "download_mb": 1.7,
+    "faces": 1642,
+    "animated": {
+      "own_clips": [
+        "mixamo.com"
+      ]
+    },
+    "notes": "Has its own animation clips. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  }
+]

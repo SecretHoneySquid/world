@@ -1,0 +1,17 @@
+[
+  {
+    "asset": "pk:private-adult/horse_toy",
+    "name": "Horse toy",
+    "category": "adult",
+    "kind": "adult toy",
+    "tags": ["horse", "toy", "adult"],
+    "style": "realistic",
+    "height": 0.81,
+    "license": "CC-BY-4.0",
+    "author": "GERi4461",
+    "adult": true,
+    "animated": null,
+    "interact": { "type": "pickup", "mass": 1 },
+    "notes": "Adult content (an adult toy, originally titled 'Horse Dildo' on Sketchfab). Only offered and placeable in worlds with mature content switched on."
+  }
+]

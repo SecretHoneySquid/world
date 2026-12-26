@@ -1,0 +1,3485 @@
+[
+ {
+  "asset": "ph:painted_wooden_bench",
+  "name": "Painted wooden bench with backrest",
+  "category": "props",
+  "kind": "bench",
+  "tags": [
+   "bench",
+   "seat",
+   "wood",
+   "painted",
+   "farmhouse",
+   "rustic",
+   "porch"
+  ],
+  "style": "realistic",
+  "height": 0.89,
+  "yaw": 180,
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "download_mb": 2,
+  "faces": 630,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 2
+  },
+  "notes": "Poly Haven, real scale (1.17 x 0.89 x 0.5 m). Faces -Z in the file (yaw 180)."
+ },
+ {
+  "asset": "ph:ArmChair_01",
+  "name": "Victorian armchair",
+  "category": "props",
+  "kind": "armchair",
+  "tags": [
+   "armchair",
+   "chair",
+   "seat",
+   "victorian",
+   "gothic",
+   "upholstered",
+   "living room"
+  ],
+  "style": "realistic",
+  "height": 1.07,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "download_mb": 0.8,
+  "faces": 5626,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 1
+  },
+  "notes": "Poly Haven, real scale (0.85 x 1.07 x 0.77 m)."
+ },
+ {
+  "asset": "ph:GreenChair_01",
+  "name": "Green upholstered vintage chair",
+  "category": "props",
+  "kind": "chair",
+  "tags": [
+   "chair",
+   "seat",
+   "vintage",
+   "upholstered",
+   "dining"
+  ],
+  "style": "realistic",
+  "height": 1.06,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "download_mb": 0.6,
+  "faces": 4213,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 1
+  },
+  "notes": "Poly Haven, real scale (0.67 x 1.06 x 0.66 m)."
+ },
+ {
+  "asset": "ph:Rockingchair_01",
+  "name": "Wooden rocking chair",
+  "category": "props",
+  "kind": "chair",
+  "tags": [
+   "rocking chair",
+   "chair",
+   "seat",
+   "wood",
+   "porch",
+   "cabin"
+  ],
+  "style": "realistic",
+  "height": 1,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Jorge Camacho",
+  "download_mb": 0.8,
+  "faces": 11866,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 1
+  },
+  "notes": "Poly Haven, real scale (0.71 x 1 x 0.83 m)."
+ },
+ {
+  "asset": "ph:SchoolChair_01",
+  "name": "School chair",
+  "category": "props",
+  "kind": "chair",
+  "tags": [
+   "chair",
+   "seat",
+   "school",
+   "classroom",
+   "metal"
+  ],
+  "style": "realistic",
+  "height": 1.01,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Ethan Place",
+  "download_mb": 0.5,
+  "faces": 5072,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 1
+  },
+  "notes": "Poly Haven, real scale (0.57 x 1.01 x 0.68 m)."
+ },
+ {
+  "asset": "ph:WoodenChair_01",
+  "name": "Gothic high-back wooden chair",
+  "category": "props",
+  "kind": "chair",
+  "tags": [
+   "chair",
+   "seat",
+   "gothic",
+   "throne",
+   "wood",
+   "medieval",
+   "castle"
+  ],
+  "style": "realistic",
+  "height": 2.27,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Jake Mobley",
+  "download_mb": 1.1,
+  "faces": 19992,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 1
+  },
+  "notes": "Poly Haven, real scale (0.69 x 2.27 x 0.66 m). Very tall carved back (2.27 m): throne-like."
+ },
+ {
+  "asset": "ph:chinese_armchair",
+  "name": "Chinese wooden armchair",
+  "category": "props",
+  "kind": "chair",
+  "tags": [
+   "chair",
+   "armchair",
+   "seat",
+   "chinese",
+   "asian",
+   "antique",
+   "wood"
+  ],
+  "style": "realistic",
+  "height": 1.59,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "download_mb": 1.7,
+  "faces": 2675,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 1
+  },
+  "notes": "Poly Haven, real scale (0.85 x 1.59 x 0.79 m)."
+ },
+ {
+  "asset": "ph:dining_chair_02",
+  "name": "Modern leather dining chair",
+  "category": "props",
+  "kind": "chair",
+  "tags": [
+   "chair",
+   "seat",
+   "dining",
+   "modern",
+   "leather",
+   "kitchen"
+  ],
+  "style": "realistic",
+  "height": 0.97,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "James Ray Cock",
+  "download_mb": 0.9,
+  "faces": 22013,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 1
+  },
+  "notes": "Poly Haven, real scale (0.43 x 0.97 x 0.58 m)."
+ },
+ {
+  "asset": "ph:mid_century_lounge_chair",
+  "name": "Mid-century lounge chair",
+  "category": "props",
+  "kind": "armchair",
+  "tags": [
+   "armchair",
+   "lounge chair",
+   "chair",
+   "seat",
+   "modern",
+   "leather",
+   "living room"
+  ],
+  "style": "realistic",
+  "height": 1.17,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kuutti Siitonen",
+  "download_mb": 2.1,
+  "faces": 6148,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 1
+  },
+  "notes": "Poly Haven, real scale (1.01 x 1.17 x 1.19 m)."
+ },
+ {
+  "asset": "ph:modern_arm_chair_01",
+  "name": "Modern wood and leather armchair",
+  "category": "props",
+  "kind": "armchair",
+  "tags": [
+   "armchair",
+   "chair",
+   "seat",
+   "modern",
+   "leather",
+   "living room"
+  ],
+  "style": "realistic",
+  "height": 1.02,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Vibrant Nordic",
+  "download_mb": 2.7,
+  "faces": 8916,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 1
+  },
+  "notes": "Poly Haven, real scale (0.82 x 1.02 x 0.99 m)."
+ },
+ {
+  "asset": "ph:painted_wooden_chair_01",
+  "name": "Painted wooden kitchen chair",
+  "category": "props",
+  "kind": "chair",
+  "tags": [
+   "chair",
+   "seat",
+   "wood",
+   "kitchen",
+   "dining",
+   "farmhouse"
+  ],
+  "style": "realistic",
+  "height": 0.96,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kuutti Siitonen",
+  "download_mb": 0.5,
+  "faces": 724,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 1
+  },
+  "notes": "Poly Haven, real scale (0.43 x 0.96 x 0.54 m)."
+ },
+ {
+  "asset": "ph:plastic_monobloc_chair_01",
+  "name": "White plastic garden chair",
+  "category": "props",
+  "kind": "chair",
+  "tags": [
+   "chair",
+   "seat",
+   "plastic",
+   "garden",
+   "outdoor",
+   "patio",
+   "cafe"
+  ],
+  "style": "realistic",
+  "height": 0.88,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kuutti Siitonen",
+  "download_mb": 2,
+  "faces": 3356,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 1
+  },
+  "notes": "Poly Haven, real scale (0.64 x 0.88 x 0.63 m)."
+ },
+ {
+  "asset": "ph:Ottoman_01",
+  "name": "Leather ottoman",
+  "category": "props",
+  "kind": "ottoman",
+  "tags": [
+   "ottoman",
+   "footstool",
+   "pouf",
+   "seat",
+   "leather",
+   "living room"
+  ],
+  "style": "realistic",
+  "height": 0.62,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Caspian Fortune",
+  "download_mb": 0.7,
+  "faces": 4240,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 1
+  },
+  "notes": "Poly Haven, real scale (0.89 x 0.62 x 0.62 m)."
+ },
+ {
+  "asset": "ph:outdoor_table_chair_set_01",
+  "name": "Folding cafe table with two chairs",
+  "category": "props",
+  "kind": "table",
+  "tags": [
+   "table",
+   "chair",
+   "cafe",
+   "bistro",
+   "outdoor",
+   "patio",
+   "folding",
+   "set"
+  ],
+  "style": "realistic",
+  "height": 0.86,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "James Ray Cock",
+  "download_mb": 1.2,
+  "faces": 9828,
+  "animated": null,
+  "interact": null,
+  "keep": "chair_01$|_table$",
+  "notes": "Poly Haven, real scale (0.74 x 0.86 x 1.72 m). Set of a table and two chairs facing it. keep \"chair_01$\" gives one chair, keep \"_table$\" the table."
+ },
+ {
+  "asset": "ph:Sofa_01",
+  "name": "Victorian two-seat sofa",
+  "category": "props",
+  "kind": "sofa",
+  "tags": [
+   "sofa",
+   "couch",
+   "loveseat",
+   "seat",
+   "victorian",
+   "gothic",
+   "living room"
+  ],
+  "style": "realistic",
+  "height": 0.8,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "download_mb": 0.5,
+  "faces": 4101,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 2
+  },
+  "notes": "Poly Haven, real scale (1.57 x 0.8 x 0.66 m)."
+ },
+ {
+  "asset": "ph:painted_wooden_sofa",
+  "name": "Painted wooden settee",
+  "category": "props",
+  "kind": "sofa",
+  "tags": [
+   "sofa",
+   "settee",
+   "bench",
+   "seat",
+   "wood",
+   "painted",
+   "porch",
+   "farmhouse"
+  ],
+  "style": "realistic",
+  "height": 1.28,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "download_mb": 2.1,
+  "faces": 5826,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 3
+  },
+  "notes": "Poly Haven, real scale (2.45 x 1.28 x 0.79 m)."
+ },
+ {
+  "asset": "ph:sofa_02",
+  "name": "Chesterfield leather sofa",
+  "category": "props",
+  "kind": "sofa",
+  "tags": [
+   "sofa",
+   "couch",
+   "chesterfield",
+   "seat",
+   "leather",
+   "living room"
+  ],
+  "style": "realistic",
+  "height": 0.71,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "download_mb": 0.4,
+  "faces": 2728,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 2
+  },
+  "notes": "Poly Haven, real scale (1.81 x 0.71 x 0.82 m)."
+ },
+ {
+  "asset": "ph:sofa_03",
+  "name": "Ornate three-seat sofa",
+  "category": "props",
+  "kind": "sofa",
+  "tags": [
+   "sofa",
+   "couch",
+   "seat",
+   "vintage",
+   "mansion",
+   "living room",
+   "cushions"
+  ],
+  "style": "realistic",
+  "height": 1.12,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Fran Calvente",
+  "download_mb": 0.7,
+  "faces": 8004,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 3
+  },
+  "notes": "Poly Haven, real scale (2.73 x 1.12 x 0.93 m)."
+ },
+ {
+  "asset": "ph:painted_wooden_stool",
+  "name": "Painted wooden stool",
+  "category": "props",
+  "kind": "stool",
+  "tags": [
+   "stool",
+   "seat",
+   "wood",
+   "painted",
+   "kitchen",
+   "farmhouse"
+  ],
+  "style": "realistic",
+  "height": 0.58,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "download_mb": 1.9,
+  "faces": 676,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 1
+  },
+  "notes": "Poly Haven, real scale (0.39 x 0.58 x 0.41 m)."
+ },
+ {
+  "asset": "ph:wooden_stool_01",
+  "name": "Worn wooden workshop stool",
+  "category": "props",
+  "kind": "stool",
+  "tags": [
+   "stool",
+   "seat",
+   "wood",
+   "workshop",
+   "shed",
+   "rustic"
+  ],
+  "style": "realistic",
+  "height": 0.44,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kuutti Siitonen",
+  "download_mb": 1,
+  "faces": 10946,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 1
+  },
+  "notes": "Poly Haven, real scale (0.43 x 0.44 x 0.44 m)."
+ },
+ {
+  "asset": "ph:GothicBed_01",
+  "name": "Gothic wooden double bed",
+  "category": "props",
+  "kind": "bed",
+  "tags": [
+   "bed",
+   "double bed",
+   "gothic",
+   "wood",
+   "bedroom",
+   "medieval",
+   "castle"
+  ],
+  "style": "realistic",
+  "height": 1.53,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "download_mb": 1.2,
+  "faces": 18745,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 2
+  },
+  "notes": "Poly Haven, real scale (1.49 x 1.53 x 2.04 m). Headboard at -Z. Sit on the edge."
+ },
+ {
+  "asset": "ph:old_bed_frame",
+  "name": "Old iron single bed",
+  "category": "props",
+  "kind": "bed",
+  "tags": [
+   "bed",
+   "single bed",
+   "iron",
+   "metal",
+   "vintage",
+   "hospital",
+   "bedroom"
+  ],
+  "style": "realistic",
+  "height": 1.2,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Luca B",
+  "download_mb": 4,
+  "faces": 49990,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 1
+  },
+  "notes": "Poly Haven, real scale (0.91 x 1.2 x 2 m). Mattress and blanket included."
+ },
+ {
+  "asset": "ph:vintage_day_bed",
+  "name": "Vintage wooden day bed",
+  "category": "props",
+  "kind": "bed",
+  "tags": [
+   "day bed",
+   "bed",
+   "couch",
+   "seat",
+   "wood",
+   "vintage",
+   "bedroom"
+  ],
+  "style": "realistic",
+  "height": 1.13,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Aron Łyczek",
+  "download_mb": 2.4,
+  "faces": 2715,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 2
+  },
+  "notes": "Poly Haven, real scale (1.97 x 1.13 x 0.86 m)."
+ },
+ {
+  "asset": "ph:GothicCabinet_01",
+  "name": "Gothic carved wardrobe",
+  "category": "props",
+  "kind": "wardrobe",
+  "tags": [
+   "wardrobe",
+   "cabinet",
+   "cupboard",
+   "closet",
+   "gothic",
+   "wood",
+   "bedroom"
+  ],
+  "style": "realistic",
+  "height": 2.36,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "download_mb": 1,
+  "faces": 12170,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (1.72 x 2.36 x 1.12 m). Four doors are separate nodes (door1-4): interact door would swing them, all hinged the same side."
+ },
+ {
+  "asset": "ph:modern_wooden_cabinet",
+  "name": "Low modern sideboard",
+  "category": "props",
+  "kind": "cabinet",
+  "tags": [
+   "cabinet",
+   "sideboard",
+   "tv stand",
+   "modern",
+   "wood",
+   "living room"
+  ],
+  "style": "realistic",
+  "height": 0.68,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Patrik Pangerl",
+  "download_mb": 2.9,
+  "faces": 24976,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (2.44 x 0.68 x 0.52 m). Two doors are separate nodes (door_l, door_r)."
+ },
+ {
+  "asset": "ph:painted_wooden_cabinet",
+  "name": "Painted wooden cupboard",
+  "category": "props",
+  "kind": "cabinet",
+  "tags": [
+   "cabinet",
+   "cupboard",
+   "kitchen",
+   "wood",
+   "painted",
+   "farmhouse"
+  ],
+  "style": "realistic",
+  "height": 1.18,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "download_mb": 1.9,
+  "faces": 2227,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (1.2 x 1.18 x 0.62 m). Two doors are separate nodes."
+ },
+ {
+  "asset": "ph:GothicCommode_01",
+  "name": "Gothic chest of drawers",
+  "category": "props",
+  "kind": "dresser",
+  "tags": [
+   "dresser",
+   "chest of drawers",
+   "commode",
+   "gothic",
+   "wood",
+   "bedroom"
+  ],
+  "style": "realistic",
+  "height": 1.21,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "download_mb": 0.6,
+  "faces": 3897,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (1.2 x 1.21 x 0.58 m)."
+ },
+ {
+  "asset": "ph:vintage_wooden_drawer_01",
+  "name": "Wooden filing cabinet",
+  "category": "props",
+  "kind": "cabinet",
+  "tags": [
+   "cabinet",
+   "drawers",
+   "filing cabinet",
+   "office",
+   "wood",
+   "vintage"
+  ],
+  "style": "realistic",
+  "height": 1.09,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "James Ray Cock",
+  "download_mb": 2.1,
+  "faces": 5184,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (1.72 x 1.09 x 1.01 m)."
+ },
+ {
+  "asset": "ph:Shelf_01",
+  "name": "Tall wooden shelf",
+  "category": "props",
+  "kind": "shelf",
+  "tags": [
+   "shelf",
+   "shelves",
+   "bookcase",
+   "wood",
+   "storage"
+  ],
+  "style": "realistic",
+  "height": 2.08,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Gabriel Radić",
+  "download_mb": 0.6,
+  "faces": 182,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (1 x 2.08 x 0.26 m). Empty shelves."
+ },
+ {
+  "asset": "ph:steel_frame_shelves_01",
+  "name": "Steel frame shelving unit",
+  "category": "props",
+  "kind": "shelf",
+  "tags": [
+   "shelf",
+   "shelves",
+   "rack",
+   "metal",
+   "wood",
+   "garage",
+   "shop",
+   "storage"
+  ],
+  "style": "realistic",
+  "height": 2.14,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "James Ray Cock",
+  "download_mb": 1.6,
+  "faces": 4348,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven (1.1 x 2.14 x 0.5 m at this height). The file is 10x too large: always place with height 2.14."
+ },
+ {
+  "asset": "ph:wooden_bookshelf_worn",
+  "name": "Worn wooden bookshelf",
+  "category": "props",
+  "kind": "bookshelf",
+  "tags": [
+   "bookshelf",
+   "bookcase",
+   "shelf",
+   "wood",
+   "worn",
+   "shed",
+   "storage"
+  ],
+  "style": "realistic",
+  "height": 2.06,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Ulan Cabanilla",
+  "download_mb": 2.8,
+  "faces": 10106,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (1.37 x 2.06 x 0.58 m). Empty shelves."
+ },
+ {
+  "asset": "ph:CoffeeTable_01",
+  "name": "Painted vintage coffee table",
+  "category": "props",
+  "kind": "table",
+  "tags": [
+   "table",
+   "coffee table",
+   "wood",
+   "vintage",
+   "living room"
+  ],
+  "style": "realistic",
+  "height": 0.52,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Fernando Quinn",
+  "download_mb": 1,
+  "faces": 10404,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (1.54 x 0.52 x 0.97 m)."
+ },
+ {
+  "asset": "ph:WoodenTable_01",
+  "name": "Long low wooden table",
+  "category": "props",
+  "kind": "table",
+  "tags": [
+   "table",
+   "coffee table",
+   "bench table",
+   "wood",
+   "vintage"
+  ],
+  "style": "realistic",
+  "height": 0.55,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Ethan Place",
+  "download_mb": 0.6,
+  "faces": 952,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (1.8 x 0.55 x 0.66 m)."
+ },
+ {
+  "asset": "ph:coffee_table_round_01",
+  "name": "Round marble coffee table",
+  "category": "props",
+  "kind": "table",
+  "tags": [
+   "table",
+   "coffee table",
+   "round",
+   "marble",
+   "modern",
+   "living room"
+  ],
+  "style": "realistic",
+  "height": 0.49,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Ulan Cabanilla",
+  "download_mb": 1.6,
+  "faces": 4044,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (1.3 x 0.49 x 1.3 m)."
+ },
+ {
+  "asset": "ph:modern_coffee_table_01",
+  "name": "Modern stone coffee table",
+  "category": "props",
+  "kind": "table",
+  "tags": [
+   "table",
+   "coffee table",
+   "modern",
+   "stone",
+   "living room"
+  ],
+  "style": "realistic",
+  "height": 0.39,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Amin",
+  "download_mb": 1.3,
+  "faces": 4504,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.6 x 0.39 x 1.2 m)."
+ },
+ {
+  "asset": "ph:SchoolDesk_01",
+  "name": "School desk",
+  "category": "props",
+  "kind": "desk",
+  "tags": [
+   "desk",
+   "table",
+   "school",
+   "classroom",
+   "wood",
+   "metal"
+  ],
+  "style": "realistic",
+  "height": 0.88,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Ethan Place",
+  "download_mb": 0.4,
+  "faces": 4162,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.71 x 0.88 x 0.55 m)."
+ },
+ {
+  "asset": "ph:metal_office_desk",
+  "name": "Old metal office desk",
+  "category": "props",
+  "kind": "desk",
+  "tags": [
+   "desk",
+   "office",
+   "metal",
+   "drawers",
+   "industrial",
+   "vintage"
+  ],
+  "style": "realistic",
+  "height": 0.79,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Ulan Cabanilla",
+  "download_mb": 1.6,
+  "faces": 6898,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (2 x 0.79 x 0.95 m)."
+ },
+ {
+  "asset": "ph:dining_table",
+  "name": "Dining table with checkered cloth",
+  "category": "props",
+  "kind": "table",
+  "tags": [
+   "table",
+   "dining table",
+   "kitchen",
+   "tablecloth",
+   "wood"
+  ],
+  "style": "realistic",
+  "height": 0.88,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Aron Łyczek",
+  "download_mb": 2.3,
+  "faces": 1048,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (2.26 x 0.88 x 1.39 m)."
+ },
+ {
+  "asset": "ph:painted_wooden_table",
+  "name": "Long farmhouse dining table",
+  "category": "props",
+  "kind": "table",
+  "tags": [
+   "table",
+   "dining table",
+   "farmhouse",
+   "wood",
+   "painted",
+   "kitchen",
+   "tavern"
+  ],
+  "style": "realistic",
+  "height": 0.96,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "download_mb": 1.8,
+  "faces": 600,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (2.41 x 0.96 x 1.14 m)."
+ },
+ {
+  "asset": "ph:round_wooden_table_01",
+  "name": "Round dark wooden table",
+  "category": "props",
+  "kind": "table",
+  "tags": [
+   "table",
+   "round table",
+   "dining table",
+   "wood",
+   "vintage"
+  ],
+  "style": "realistic",
+  "height": 1,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Ulan Cabanilla",
+  "download_mb": 0.6,
+  "faces": 8640,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (1.4 x 1 x 1.4 m)."
+ },
+ {
+  "asset": "ph:round_wooden_table_02",
+  "name": "Small round wooden table",
+  "category": "props",
+  "kind": "table",
+  "tags": [
+   "table",
+   "round table",
+   "side table",
+   "cafe",
+   "wood",
+   "tavern"
+  ],
+  "style": "realistic",
+  "height": 0.75,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Ulan Cabanilla",
+  "download_mb": 1.9,
+  "faces": 4254,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.8 x 0.75 x 0.8 m)."
+ },
+ {
+  "asset": "ph:wooden_table_02",
+  "name": "Simple rustic wooden table",
+  "category": "props",
+  "kind": "table",
+  "tags": [
+   "table",
+   "wood",
+   "rustic",
+   "village",
+   "kitchen",
+   "tavern",
+   "medieval"
+  ],
+  "style": "realistic",
+  "height": 0.8,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Serhii Khromov",
+  "download_mb": 0.5,
+  "faces": 196,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (1.13 x 0.8 x 0.71 m)."
+ },
+ {
+  "asset": "ph:wooden_picnic_table",
+  "name": "Wooden picnic table with benches",
+  "category": "props",
+  "kind": "picnic table",
+  "tags": [
+   "picnic table",
+   "table",
+   "bench",
+   "seat",
+   "park",
+   "outdoor",
+   "wood"
+  ],
+  "style": "realistic",
+  "height": 0.75,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Ulan Cabanilla",
+  "download_mb": 4.3,
+  "faces": 10210,
+  "animated": null,
+  "interact": {
+   "type": "seat",
+   "seats": 4
+  },
+  "notes": "Poly Haven, real scale (2.24 x 0.75 x 3.02 m). Attached benches on both long sides."
+ },
+ {
+  "asset": "ph:ClassicNightstand_01",
+  "name": "Classic wooden nightstand",
+  "category": "props",
+  "kind": "nightstand",
+  "tags": [
+   "nightstand",
+   "bedside table",
+   "table",
+   "drawer",
+   "wood",
+   "bedroom"
+  ],
+  "style": "realistic",
+  "height": 0.7,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "download_mb": 0.4,
+  "faces": 2002,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.57 x 0.7 x 0.42 m)."
+ },
+ {
+  "asset": "ph:side_table_01",
+  "name": "Minimalist wooden side table",
+  "category": "props",
+  "kind": "table",
+  "tags": [
+   "side table",
+   "table",
+   "modern",
+   "wood",
+   "living room"
+  ],
+  "style": "realistic",
+  "height": 0.55,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "James Ray Cock",
+  "download_mb": 0.5,
+  "faces": 2756,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.55 x 0.55 x 0.45 m)."
+ },
+ {
+  "asset": "ph:CoffeeCart_01",
+  "name": "Metal coffee cart with cups",
+  "category": "props",
+  "kind": "cart",
+  "tags": [
+   "cart",
+   "coffee cart",
+   "trolley",
+   "cafe",
+   "kitchen",
+   "metal"
+  ],
+  "style": "realistic",
+  "height": 1.72,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Joe Seabuhr",
+  "download_mb": 1.8,
+  "faces": 27659,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (2.17 x 1.72 x 1.07 m)."
+ },
+ {
+  "asset": "ph:street_lamp_01",
+  "name": "Tall modern street lamp",
+  "category": "props",
+  "kind": "street lamp",
+  "tags": [
+   "street lamp",
+   "lamp post",
+   "lamp",
+   "light",
+   "street",
+   "road"
+  ],
+  "style": "realistic",
+  "height": 3.87,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Josh Dean",
+  "download_mb": 2.2,
+  "faces": 30610,
+  "animated": null,
+  "interact": {
+   "type": "light"
+  },
+  "notes": "Poly Haven, real scale (0.7 x 3.87 x 0.39 m)."
+ },
+ {
+  "asset": "ph:street_lamp_02",
+  "name": "Wall-mounted street lantern",
+  "category": "props",
+  "kind": "lamp",
+  "tags": [
+   "lamp",
+   "wall lamp",
+   "lantern",
+   "street",
+   "light",
+   "old town"
+  ],
+  "style": "realistic",
+  "height": 1.68,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Josh Dean",
+  "download_mb": 1.9,
+  "faces": 20338,
+  "animated": null,
+  "interact": {
+   "type": "light"
+  },
+  "notes": "Poly Haven, real scale (0.39 x 1.68 x 0.81 m). Arm with a lantern head meant for a wall or post top (1.68 m)."
+ },
+ {
+  "asset": "ph:stone_fire_pit",
+  "name": "Stone fire pit",
+  "category": "props",
+  "kind": "campfire",
+  "tags": [
+   "campfire",
+   "fire pit",
+   "fire",
+   "stone",
+   "camp",
+   "garden",
+   "outdoor"
+  ],
+  "style": "realistic",
+  "height": 0.39,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Sebastian Platen",
+  "download_mb": 2.5,
+  "faces": 3887,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (1.45 x 0.39 x 1.43 m). No flames in the model: add a fire effect or light."
+ },
+ {
+  "asset": "ph:fire_hydrant",
+  "name": "Fire hydrants (clean and aged)",
+  "category": "props",
+  "kind": "fire hydrant",
+  "tags": [
+   "fire hydrant",
+   "hydrant",
+   "street",
+   "city",
+   "red"
+  ],
+  "style": "realistic",
+  "height": 0.8,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Gonçalo Felício",
+  "download_mb": 5.5,
+  "faces": 86316,
+  "animated": null,
+  "interact": null,
+  "keep": "^fire_hydrant(_cap_0\\d|_chain)?$",
+  "notes": "Poly Haven, real scale (0.88 x 0.8 x 0.32 m). Two hydrants side by side. keep \"^fire_hydrant(_cap_0\\d|_chain)?$\" gives the clean one (0.8 m)."
+ },
+ {
+  "asset": "ph:concrete_road_barrier",
+  "name": "Concrete road barrier",
+  "category": "props",
+  "kind": "barrier",
+  "tags": [
+   "barrier",
+   "road barrier",
+   "jersey barrier",
+   "concrete",
+   "road",
+   "roadblock"
+  ],
+  "style": "realistic",
+  "height": 0.83,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Amal Kumar",
+  "download_mb": 3.8,
+  "faces": 60928,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (1.55 x 0.83 x 0.64 m)."
+ },
+ {
+  "asset": "ph:WetFloorSign_01",
+  "name": "Wet floor sign",
+  "category": "props",
+  "kind": "sign",
+  "tags": [
+   "sign",
+   "wet floor",
+   "caution",
+   "warning",
+   "plastic",
+   "yellow"
+  ],
+  "style": "realistic",
+  "height": 0.63,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Fran Calvente",
+  "download_mb": 0.3,
+  "faces": 228,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 0.8
+  },
+  "notes": "Poly Haven, real scale (0.3 x 0.63 x 0.36 m)."
+ },
+ {
+  "asset": "ph:standing_chalkboard_01",
+  "name": "Cafe A-frame chalkboard",
+  "category": "props",
+  "kind": "sign",
+  "tags": [
+   "sign",
+   "chalkboard",
+   "a-frame",
+   "cafe",
+   "menu",
+   "restaurant",
+   "street"
+  ],
+  "style": "realistic",
+  "height": 1.51,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "ParzivalCG",
+  "download_mb": 2.6,
+  "faces": 2372,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.92 x 1.51 x 0.76 m)."
+ },
+ {
+  "asset": "ph:korean_public_payphone_01",
+  "name": "Public payphone",
+  "category": "props",
+  "kind": "payphone",
+  "tags": [
+   "payphone",
+   "telephone",
+   "phone",
+   "public",
+   "street"
+  ],
+  "style": "realistic",
+  "height": 0.74,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "UM JOORIN",
+  "download_mb": 5.6,
+  "faces": 48132,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.4 x 0.74 x 0.3 m). Wall/stand unit, no booth."
+ },
+ {
+  "asset": "ph:cannon_01",
+  "name": "Ship cannon on wooden carriage",
+  "category": "props",
+  "kind": "cannon",
+  "tags": [
+   "cannon",
+   "pirate",
+   "ship",
+   "fort",
+   "weapon",
+   "artillery"
+  ],
+  "style": "realistic",
+  "height": 0.78,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Yann Kervran, James Ray Cock",
+  "download_mb": 4.1,
+  "faces": 41444,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (1.23 x 0.78 x 2.3 m). Rigged; includes three cannonballs."
+ },
+ {
+  "asset": "ph:metal_trash_can",
+  "name": "Metal trash cans (clean and rusty)",
+  "category": "props",
+  "kind": "trash can",
+  "tags": [
+   "trash can",
+   "bin",
+   "garbage",
+   "rubbish",
+   "metal",
+   "street",
+   "alley"
+  ],
+  "style": "realistic",
+  "height": 0.91,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "GurJas Studios",
+  "download_mb": 5,
+  "faces": 13960,
+  "animated": null,
+  "interact": null,
+  "keep": "^metal_trash_can(_lid|_handle_left|_handle_right)?$",
+  "notes": "Poly Haven, real scale (1.78 x 0.91 x 0.56 m). Two cans side by side, lids off. keep \"^metal_trash_can(_lid|_handle_left|_handle_right)?$\" gives one."
+ },
+ {
+  "asset": "ph:trashbag",
+  "name": "Black trash bag",
+  "category": "props",
+  "kind": "trash bag",
+  "tags": [
+   "trash bag",
+   "garbage",
+   "bag",
+   "street",
+   "alley"
+  ],
+  "style": "realistic",
+  "height": 0.57,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Benny Weimer",
+  "download_mb": 1.7,
+  "faces": 4482,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 3
+  },
+  "notes": "Poly Haven, real scale (0.53 x 0.57 x 0.46 m)."
+ },
+ {
+  "asset": "ph:Lantern_01",
+  "name": "Antique hand lantern",
+  "category": "props",
+  "kind": "lantern",
+  "tags": [
+   "lantern",
+   "lamp",
+   "light",
+   "antique",
+   "metal",
+   "glass",
+   "camp"
+  ],
+  "style": "realistic",
+  "height": 0.29,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Rajil Jose Macatangay",
+  "download_mb": 1.4,
+  "faces": 33902,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 1
+  },
+  "notes": "Poly Haven, real scale (0.12 x 0.29 x 0.1 m). Pickable; it is also a light (interact light if it should switch)."
+ },
+ {
+  "asset": "ph:wooden_lantern_01",
+  "name": "Wooden farmhouse lantern",
+  "category": "props",
+  "kind": "lantern",
+  "tags": [
+   "lantern",
+   "lamp",
+   "light",
+   "wood",
+   "farmhouse",
+   "candle"
+  ],
+  "style": "realistic",
+  "height": 0.53,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "James Ray Cock",
+  "download_mb": 3.8,
+  "faces": 8321,
+  "animated": null,
+  "interact": {
+   "type": "light"
+  },
+  "notes": "Poly Haven, real scale (0.22 x 0.53 x 0.24 m)."
+ },
+ {
+  "asset": "ph:vintage_oil_lamp",
+  "name": "Victorian oil lamp",
+  "category": "props",
+  "kind": "lamp",
+  "tags": [
+   "lamp",
+   "oil lamp",
+   "light",
+   "antique",
+   "victorian",
+   "table lamp"
+  ],
+  "style": "realistic",
+  "height": 0.8,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Monsta3D",
+  "download_mb": 2.1,
+  "faces": 7208,
+  "animated": null,
+  "interact": {
+   "type": "light"
+  },
+  "notes": "Poly Haven, real scale (0.22 x 0.8 x 0.22 m)."
+ },
+ {
+  "asset": "ph:desk_lamp_arm_01",
+  "name": "Industrial arm desk lamp",
+  "category": "props",
+  "kind": "lamp",
+  "tags": [
+   "lamp",
+   "desk lamp",
+   "light",
+   "industrial",
+   "workshop",
+   "office"
+  ],
+  "style": "realistic",
+  "height": 0.89,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Yann Kervran, Kuutti Siitonen",
+  "download_mb": 2.9,
+  "faces": 24102,
+  "animated": null,
+  "interact": {
+   "type": "light"
+  },
+  "notes": "Poly Haven, real scale (0.2 x 0.89 x 0.61 m)."
+ },
+ {
+  "asset": "ph:Chandelier_01",
+  "name": "Ornate brass chandelier",
+  "category": "props",
+  "kind": "chandelier",
+  "tags": [
+   "chandelier",
+   "ceiling lamp",
+   "light",
+   "ornate",
+   "brass",
+   "mansion",
+   "castle"
+  ],
+  "style": "realistic",
+  "height": 0.8,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "download_mb": 1.3,
+  "faces": 26860,
+  "animated": null,
+  "interact": {
+   "type": "light"
+  },
+  "notes": "Poly Haven, real scale (0.75 x 0.8 x 0.82 m). Hang from a ceiling: its top is the mount."
+ },
+ {
+  "asset": "ph:lantern_chandelier_01",
+  "name": "Victorian lantern chandelier",
+  "category": "props",
+  "kind": "chandelier",
+  "tags": [
+   "chandelier",
+   "lantern",
+   "ceiling lamp",
+   "light",
+   "victorian",
+   "hallway"
+  ],
+  "style": "realistic",
+  "height": 0.88,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kirill Sannikov",
+  "download_mb": 1.5,
+  "faces": 5971,
+  "animated": null,
+  "interact": {
+   "type": "light"
+  },
+  "notes": "Poly Haven, real scale (0.58 x 0.88 x 0.57 m)."
+ },
+ {
+  "asset": "ph:modern_ceiling_lamp_01",
+  "name": "Modern glass pendant lamp",
+  "category": "props",
+  "kind": "lamp",
+  "tags": [
+   "lamp",
+   "pendant lamp",
+   "ceiling lamp",
+   "light",
+   "modern",
+   "glass"
+  ],
+  "style": "realistic",
+  "height": 0.95,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "James Ray Cock",
+  "download_mb": 0.4,
+  "faces": 5602,
+  "animated": null,
+  "interact": {
+   "type": "light"
+  },
+  "notes": "Poly Haven, real scale (0.43 x 0.95 x 0.43 m)."
+ },
+ {
+  "asset": "ph:hanging_industrial_lamp",
+  "name": "Hanging industrial lamp",
+  "category": "props",
+  "kind": "lamp",
+  "tags": [
+   "lamp",
+   "pendant lamp",
+   "ceiling lamp",
+   "light",
+   "industrial",
+   "warehouse",
+   "garage"
+  ],
+  "style": "realistic",
+  "height": 1.36,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kuutti Siitonen",
+  "download_mb": 3.2,
+  "faces": 9530,
+  "animated": null,
+  "interact": {
+   "type": "light"
+  },
+  "notes": "Poly Haven, real scale (0.55 x 1.36 x 0.55 m)."
+ },
+ {
+  "asset": "ph:Television_01",
+  "name": "Vintage wooden TV set",
+  "category": "props",
+  "kind": "tv",
+  "tags": [
+   "tv",
+   "television",
+   "vintage",
+   "retro",
+   "living room"
+  ],
+  "style": "realistic",
+  "height": 0.46,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Gabriel Radić",
+  "download_mb": 0.5,
+  "faces": 1918,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.6 x 0.46 x 0.47 m)."
+ },
+ {
+  "asset": "ph:television_02",
+  "name": "Small CRT television",
+  "category": "props",
+  "kind": "tv",
+  "tags": [
+   "tv",
+   "television",
+   "crt",
+   "retro",
+   "80s"
+  ],
+  "style": "realistic",
+  "height": 0.41,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Benny Weimer",
+  "download_mb": 1.2,
+  "faces": 2310,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 9
+  },
+  "notes": "Poly Haven, real scale (0.4 x 0.41 x 0.35 m)."
+ },
+ {
+  "asset": "ph:boombox",
+  "name": "80s boombox",
+  "category": "props",
+  "kind": "radio",
+  "tags": [
+   "boombox",
+   "radio",
+   "stereo",
+   "music",
+   "retro",
+   "80s"
+  ],
+  "style": "realistic",
+  "height": 0.47,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Thomas Paul Mouilleron",
+  "download_mb": 3.1,
+  "faces": 10168,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 3
+  },
+  "notes": "Poly Haven, real scale (0.72 x 0.47 x 0.19 m)."
+ },
+ {
+  "asset": "ph:CashRegister_01",
+  "name": "Vintage cash register",
+  "category": "props",
+  "kind": "cash register",
+  "tags": [
+   "cash register",
+   "register",
+   "shop",
+   "store",
+   "counter",
+   "vintage"
+  ],
+  "style": "realistic",
+  "height": 0.62,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Joe Seabuhr",
+  "download_mb": 1,
+  "faces": 9927,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.6 x 0.62 x 0.62 m)."
+ },
+ {
+  "asset": "ph:vintage_grandfather_clock_01",
+  "name": "Grandfather clock",
+  "category": "props",
+  "kind": "clock",
+  "tags": [
+   "clock",
+   "grandfather clock",
+   "pendulum",
+   "antique",
+   "hallway",
+   "mansion"
+  ],
+  "style": "realistic",
+  "height": 2.19,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Yann Kervran, James Ray Cock",
+  "download_mb": 2.4,
+  "faces": 8582,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.63 x 2.19 x 0.43 m)."
+ },
+ {
+  "asset": "ph:wall_clock",
+  "name": "Round wall clock",
+  "category": "props",
+  "kind": "clock",
+  "tags": [
+   "clock",
+   "wall clock",
+   "kitchen",
+   "office",
+   "school"
+  ],
+  "style": "realistic",
+  "height": 0.32,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "PierreB3D",
+  "download_mb": 1.6,
+  "faces": 3658,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 0.8
+  },
+  "notes": "Poly Haven, real scale (0.32 x 0.32 x 0.05 m). Hands are separate nodes."
+ },
+ {
+  "asset": "ph:classic_laptop",
+  "name": "Old beige laptop",
+  "category": "props",
+  "kind": "laptop",
+  "tags": [
+   "laptop",
+   "computer",
+   "notebook",
+   "retro",
+   "office"
+  ],
+  "style": "realistic",
+  "height": 0.54,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Arrangemonk",
+  "download_mb": 2.2,
+  "faces": 14450,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 3
+  },
+  "notes": "Poly Haven, real scale (0.65 x 0.54 x 0.49 m)."
+ },
+ {
+  "asset": "ph:ceiling_fan",
+  "name": "Ceiling fan",
+  "category": "props",
+  "kind": "fan",
+  "tags": [
+   "ceiling fan",
+   "fan",
+   "ceiling",
+   "tropical",
+   "office"
+  ],
+  "style": "realistic",
+  "height": 0.52,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Ulan Cabanilla",
+  "download_mb": 1.9,
+  "faces": 16356,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (1.46 x 0.52 x 1.46 m). Blades are a separate node (could spin)."
+ },
+ {
+  "asset": "ph:electric_stove",
+  "name": "Small electric stove with oven",
+  "category": "props",
+  "kind": "stove",
+  "tags": [
+   "stove",
+   "oven",
+   "cooker",
+   "kitchen",
+   "appliance"
+  ],
+  "style": "realistic",
+  "height": 0.86,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kuutti Siitonen",
+  "download_mb": 2,
+  "faces": 13914,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.5 x 0.86 x 0.65 m). Oven door is a separate node (door_top)."
+ },
+ {
+  "asset": "ph:barrel_stove",
+  "name": "Barrel stove",
+  "category": "props",
+  "kind": "stove",
+  "tags": [
+   "stove",
+   "barrel stove",
+   "heater",
+   "fire",
+   "cabin",
+   "camp",
+   "outdoor"
+  ],
+  "style": "realistic",
+  "height": 0.86,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "MP",
+  "download_mb": 2.1,
+  "faces": 9216,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.59 x 0.86 x 0.59 m)."
+ },
+ {
+  "asset": "ph:vintage_electric_kettle",
+  "name": "Vintage electric kettle",
+  "category": "props",
+  "kind": "kettle",
+  "tags": [
+   "kettle",
+   "kitchen",
+   "tea",
+   "vintage",
+   "metal"
+  ],
+  "style": "realistic",
+  "height": 0.31,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "SV Garip",
+  "download_mb": 2.4,
+  "faces": 14838,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 1
+  },
+  "notes": "Poly Haven, real scale (0.32 x 0.31 x 0.25 m)."
+ },
+ {
+  "asset": "ph:brass_pot_01",
+  "name": "Brass cooking pot",
+  "category": "props",
+  "kind": "pot",
+  "tags": [
+   "pot",
+   "cooking pot",
+   "brass",
+   "kitchen",
+   "medieval"
+  ],
+  "style": "realistic",
+  "height": 0.29,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Rico Cilliers",
+  "download_mb": 1.5,
+  "faces": 3760,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 1.5
+  },
+  "notes": "Poly Haven, real scale (0.3 x 0.29 x 0.3 m)."
+ },
+ {
+  "asset": "ph:brass_pan_01",
+  "name": "Brass frying pan",
+  "category": "props",
+  "kind": "pan",
+  "tags": [
+   "pan",
+   "frying pan",
+   "brass",
+   "kitchen",
+   "cooking"
+  ],
+  "style": "realistic",
+  "height": 0.05,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Rico Cilliers",
+  "download_mb": 1.6,
+  "faces": 4340,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 0.8
+  },
+  "notes": "Poly Haven, real scale (0.19 x 0.05 x 0.45 m)."
+ },
+ {
+  "asset": "ph:jug_01",
+  "name": "Ceramic milk jug",
+  "category": "props",
+  "kind": "jug",
+  "tags": [
+   "jug",
+   "pitcher",
+   "milk",
+   "ceramic",
+   "kitchen",
+   "tableware"
+  ],
+  "style": "realistic",
+  "height": 0.21,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kuutti Siitonen",
+  "download_mb": 1.2,
+  "faces": 5770,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 0.6
+  },
+  "notes": "Poly Haven, real scale (0.28 x 0.21 x 0.17 m)."
+ },
+ {
+  "asset": "ph:wooden_bowl_01",
+  "name": "Carved wooden bowl",
+  "category": "props",
+  "kind": "bowl",
+  "tags": [
+   "bowl",
+   "fruit bowl",
+   "wood",
+   "kitchen",
+   "tableware"
+  ],
+  "style": "realistic",
+  "height": 0.09,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Oliver Harries",
+  "download_mb": 1.8,
+  "faces": 14122,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 0.4
+  },
+  "notes": "Poly Haven, real scale (0.31 x 0.09 x 0.31 m)."
+ },
+ {
+  "asset": "ph:tea_set_01",
+  "name": "English tea set",
+  "category": "props",
+  "kind": "tea set",
+  "tags": [
+   "tea set",
+   "teapot",
+   "cup",
+   "saucer",
+   "tableware",
+   "kitchen",
+   "vintage"
+  ],
+  "style": "realistic",
+  "height": 0.17,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "James Ray Cock, Rico Cilliers, Jurita Burger",
+  "download_mb": 2.3,
+  "faces": 40296,
+  "animated": null,
+  "interact": null,
+  "keep": "teapot|cup_small_01$",
+  "notes": "Poly Haven, real scale (0.92 x 0.17 x 0.48 m). Teapot, two cups, saucers, plates and sugar bowl laid out (0.9 m). keep \"teapot\" gives the teapot, keep \"cup_small_01$\" one cup."
+ },
+ {
+  "asset": "ph:wine_bottles_01",
+  "name": "Four wine bottles in a row",
+  "category": "props",
+  "kind": "bottle",
+  "tags": [
+   "bottle",
+   "wine",
+   "champagne",
+   "drink",
+   "bar",
+   "kitchen"
+  ],
+  "style": "realistic",
+  "height": 0.33,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Rico Cilliers, Jurita Burger",
+  "download_mb": 3.9,
+  "faces": 28848,
+  "animated": null,
+  "interact": null,
+  "keep": "bordeaux$",
+  "notes": "Poly Haven, real scale (0.68 x 0.33 x 0.08 m). Bordeaux, Alsace, Burgundy and Champagne side by side. keep \"bordeaux$\" gives one 0.3 m bottle (pickup ~1.2 kg)."
+ },
+ {
+  "asset": "ph:food_apple_01",
+  "name": "Red apple",
+  "category": "props",
+  "kind": "apple",
+  "tags": [
+   "apple",
+   "fruit",
+   "food",
+   "red"
+  ],
+  "style": "realistic",
+  "height": 0.09,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Oliver Harries",
+  "download_mb": 0.5,
+  "faces": 7012,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 0.2
+  },
+  "notes": "Poly Haven, real scale (0.1 x 0.09 x 0.1 m)."
+ },
+ {
+  "asset": "ph:bananas",
+  "name": "Bananas, bunch and singles",
+  "category": "props",
+  "kind": "banana",
+  "tags": [
+   "banana",
+   "bananas",
+   "fruit",
+   "food",
+   "yellow"
+  ],
+  "style": "realistic",
+  "height": 0.18,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Alexander Shulha",
+  "download_mb": 2.5,
+  "faces": 46868,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 0.8
+  },
+  "keep": "bunch$",
+  "notes": "Poly Haven, real scale (0.6 x 0.18 x 0.24 m). A bunch plus four loose bananas. keep \"bunch$\" gives the bunch."
+ },
+ {
+  "asset": "ph:lemon",
+  "name": "Lemon",
+  "category": "props",
+  "kind": "lemon",
+  "tags": [
+   "lemon",
+   "fruit",
+   "food",
+   "citrus",
+   "yellow"
+  ],
+  "style": "realistic",
+  "height": 0.1,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kuutti Siitonen",
+  "download_mb": 1.9,
+  "faces": 4012,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 0.1
+  },
+  "notes": "Poly Haven, real scale (0.07 x 0.1 x 0.07 m)."
+ },
+ {
+  "asset": "ph:croissant",
+  "name": "Croissant",
+  "category": "props",
+  "kind": "bread",
+  "tags": [
+   "croissant",
+   "bread",
+   "pastry",
+   "food",
+   "bakery",
+   "breakfast"
+  ],
+  "style": "realistic",
+  "height": 0.06,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Greg Zaal, Dario Barresi",
+  "download_mb": 2.1,
+  "faces": 1990,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 0.07
+  },
+  "notes": "Poly Haven, real scale (0.2 x 0.06 x 0.08 m)."
+ },
+ {
+  "asset": "ph:carrot_cake",
+  "name": "Carrot cake",
+  "category": "props",
+  "kind": "cake",
+  "tags": [
+   "cake",
+   "carrot cake",
+   "food",
+   "dessert",
+   "bakery"
+  ],
+  "style": "realistic",
+  "height": 0.1,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Greg Zaal, James Ray Cock",
+  "download_mb": 3.4,
+  "faces": 13790,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 1
+  },
+  "notes": "Poly Haven, real scale (0.23 x 0.1 x 0.23 m)."
+ },
+ {
+  "asset": "ph:food_pomegranate_01",
+  "name": "Pomegranate",
+  "category": "props",
+  "kind": "fruit",
+  "tags": [
+   "pomegranate",
+   "fruit",
+   "food",
+   "red"
+  ],
+  "style": "realistic",
+  "height": 0.12,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Oliver Harries",
+  "download_mb": 0.6,
+  "faces": 8142,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 0.3
+  },
+  "notes": "Poly Haven, real scale (0.11 x 0.12 x 0.12 m)."
+ },
+ {
+  "asset": "ph:Barrel_01",
+  "name": "Red metal oil drum",
+  "category": "props",
+  "kind": "barrel",
+  "tags": [
+   "barrel",
+   "drum",
+   "oil drum",
+   "metal",
+   "red",
+   "industrial",
+   "explosive"
+  ],
+  "style": "realistic",
+  "height": 0.88,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Jorge Camacho",
+  "download_mb": 0.7,
+  "faces": 2682,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.56 x 0.88 x 0.56 m)."
+ },
+ {
+  "asset": "ph:barrel_03",
+  "name": "Painted metal fuel drum",
+  "category": "props",
+  "kind": "barrel",
+  "tags": [
+   "barrel",
+   "drum",
+   "oil drum",
+   "fuel",
+   "metal",
+   "industrial"
+  ],
+  "style": "realistic",
+  "height": 0.93,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Serhii Khromov",
+  "download_mb": 0.6,
+  "faces": 1473,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.63 x 0.93 x 0.64 m)."
+ },
+ {
+  "asset": "ph:Barrel_02",
+  "name": "Blue plastic water barrel",
+  "category": "props",
+  "kind": "barrel",
+  "tags": [
+   "barrel",
+   "drum",
+   "plastic",
+   "water",
+   "blue",
+   "warehouse"
+  ],
+  "style": "realistic",
+  "height": 0.88,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Jorge Camacho",
+  "download_mb": 0.4,
+  "faces": 2688,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.49 x 0.88 x 0.49 m)."
+ },
+ {
+  "asset": "ph:wine_barrel_01",
+  "name": "Wooden wine barrel",
+  "category": "props",
+  "kind": "barrel",
+  "tags": [
+   "barrel",
+   "wine barrel",
+   "wooden barrel",
+   "cask",
+   "wood",
+   "tavern",
+   "cellar",
+   "medieval"
+  ],
+  "style": "realistic",
+  "height": 0.87,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "James Ray Cock",
+  "download_mb": 0.9,
+  "faces": 10820,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.74 x 0.87 x 0.76 m)."
+ },
+ {
+  "asset": "ph:wicker_basket_01",
+  "name": "Wicker picnic basket",
+  "category": "props",
+  "kind": "basket",
+  "tags": [
+   "basket",
+   "wicker",
+   "picnic",
+   "market"
+  ],
+  "style": "realistic",
+  "height": 0.12,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Kuutti Siitonen",
+  "download_mb": 2.7,
+  "faces": 22276,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 0.6
+  },
+  "notes": "Poly Haven, real scale (0.38 x 0.12 x 0.3 m)."
+ },
+ {
+  "asset": "ph:wooden_bucket_01",
+  "name": "Wooden bucket",
+  "category": "props",
+  "kind": "bucket",
+  "tags": [
+   "bucket",
+   "wood",
+   "well",
+   "farm",
+   "medieval"
+  ],
+  "style": "realistic",
+  "height": 0.55,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "James Ray Cock",
+  "download_mb": 2.3,
+  "faces": 5116,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 1.5
+  },
+  "notes": "Poly Haven, real scale (0.37 x 0.55 x 0.34 m)."
+ },
+ {
+  "asset": "ph:cardboard_box_01",
+  "name": "Cardboard box",
+  "category": "props",
+  "kind": "box",
+  "tags": [
+   "box",
+   "cardboard box",
+   "package",
+   "moving",
+   "storage"
+  ],
+  "style": "realistic",
+  "height": 0.34,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Rahul Chaudhary",
+  "download_mb": 2.2,
+  "faces": 16952,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 1.5
+  },
+  "notes": "Poly Haven, real scale (0.39 x 0.34 x 0.52 m)."
+ },
+ {
+  "asset": "ph:treasure_chest",
+  "name": "Pirate treasure chest",
+  "category": "props",
+  "kind": "chest",
+  "tags": [
+   "chest",
+   "treasure chest",
+   "treasure",
+   "pirate",
+   "wood",
+   "gold",
+   "loot"
+  ],
+  "style": "realistic",
+  "height": 0.62,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Rico Cilliers",
+  "download_mb": 5.5,
+  "faces": 103330,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.96 x 0.62 x 0.52 m). Lid is a separate node. 103k triangles."
+ },
+ {
+  "asset": "ph:wooden_crate_01",
+  "name": "Colonial wooden crate",
+  "category": "props",
+  "kind": "crate",
+  "tags": [
+   "crate",
+   "box",
+   "wooden crate",
+   "wood",
+   "storage",
+   "cargo"
+  ],
+  "style": "realistic",
+  "height": 0.35,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "James Ray Cock",
+  "download_mb": 2.3,
+  "faces": 6576,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 12
+  },
+  "notes": "Poly Haven, real scale (0.83 x 0.35 x 0.41 m)."
+ },
+ {
+  "asset": "ph:wooden_crate_02",
+  "name": "Long open wooden crate and lid",
+  "category": "props",
+  "kind": "crate",
+  "tags": [
+   "crate",
+   "box",
+   "wooden crate",
+   "wood",
+   "cargo",
+   "storage"
+  ],
+  "style": "realistic",
+  "height": 0.46,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "James Ray Cock, Jurita Burger",
+  "download_mb": 2.2,
+  "faces": 5176,
+  "animated": null,
+  "interact": null,
+  "keep": "_crate$",
+  "notes": "Poly Haven, real scale (0.53 x 0.46 x 1.17 m). Open crate with its lid lying beside it. keep \"_crate$\" gives the crate alone."
+ },
+ {
+  "asset": "ph:compost_bag_02",
+  "name": "Garden compost sack",
+  "category": "props",
+  "kind": "sack",
+  "tags": [
+   "sack",
+   "bag",
+   "compost",
+   "soil",
+   "garden",
+   "farm"
+  ],
+  "style": "realistic",
+  "height": 0.43,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Satyaki Mandal",
+  "download_mb": 2.4,
+  "faces": 12096,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 10
+  },
+  "notes": "Poly Haven, real scale (0.54 x 0.43 x 0.47 m)."
+ },
+ {
+  "asset": "ph:metal_jerrycan",
+  "name": "Rusty metal jerrycan",
+  "category": "props",
+  "kind": "jerrycan",
+  "tags": [
+   "jerrycan",
+   "fuel can",
+   "gas can",
+   "petrol",
+   "metal"
+  ],
+  "style": "realistic",
+  "height": 0.46,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Sean Buckley",
+  "download_mb": 3,
+  "faces": 20022,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 4
+  },
+  "notes": "Poly Haven, real scale (0.35 x 0.46 x 0.17 m)."
+ },
+ {
+  "asset": "ph:potted_plant_02",
+  "name": "Leafy plant in a terracotta pot",
+  "category": "props",
+  "kind": "potted plant",
+  "tags": [
+   "potted plant",
+   "plant",
+   "house plant",
+   "pot",
+   "terracotta",
+   "green",
+   "decor"
+  ],
+  "style": "realistic",
+  "height": 0.84,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Rico Cilliers",
+  "download_mb": 2.6,
+  "faces": 69806,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.7 x 0.84 x 0.66 m). 70k triangles."
+ },
+ {
+  "asset": "ph:potted_plant_04",
+  "name": "Small succulent in a pot",
+  "category": "props",
+  "kind": "potted plant",
+  "tags": [
+   "potted plant",
+   "plant",
+   "succulent",
+   "aloe",
+   "pot",
+   "windowsill",
+   "decor"
+  ],
+  "style": "realistic",
+  "height": 0.27,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "James Ray Cock",
+  "download_mb": 2.1,
+  "faces": 8929,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 0.8
+  },
+  "notes": "Poly Haven, real scale (0.17 x 0.27 x 0.19 m)."
+ },
+ {
+  "asset": "ph:planter_box_01",
+  "name": "Wooden planter box",
+  "category": "props",
+  "kind": "planter",
+  "tags": [
+   "planter",
+   "planter box",
+   "flower box",
+   "garden",
+   "wood"
+  ],
+  "style": "realistic",
+  "height": 0.43,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "James Ray Cock",
+  "download_mb": 2.3,
+  "faces": 8094,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.91 x 0.43 x 0.41 m). Empty of plants."
+ },
+ {
+  "asset": "ph:planter_pot_clay",
+  "name": "Clay flower pot",
+  "category": "props",
+  "kind": "pot",
+  "tags": [
+   "flower pot",
+   "pot",
+   "planter",
+   "clay",
+   "terracotta",
+   "garden"
+  ],
+  "style": "realistic",
+  "height": 0.22,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Amal Kumar",
+  "download_mb": 1.8,
+  "faces": 3080,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 1.5
+  },
+  "notes": "Poly Haven, real scale (0.27 x 0.22 x 0.26 m). Empty pot."
+ },
+ {
+  "asset": "ph:vintage_suitcase",
+  "name": "Two vintage suitcases",
+  "category": "props",
+  "kind": "suitcase",
+  "tags": [
+   "suitcase",
+   "luggage",
+   "travel",
+   "vintage",
+   "stickers"
+  ],
+  "style": "realistic",
+  "height": 0.57,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Maximilian Schuster",
+  "download_mb": 4.3,
+  "faces": 16474,
+  "animated": null,
+  "interact": null,
+  "keep": "suitcase_01",
+  "notes": "Poly Haven, real scale (1.61 x 0.57 x 0.24 m). Two suitcases side by side. keep \"suitcase_01\" gives one (pickup ~4 kg)."
+ },
+ {
+  "asset": "ph:marble_bust_01",
+  "name": "Marble bust",
+  "category": "props",
+  "kind": "statue",
+  "tags": [
+   "statue",
+   "bust",
+   "sculpture",
+   "marble",
+   "museum",
+   "classical"
+  ],
+  "style": "realistic",
+  "height": 0.52,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Rico Cilliers",
+  "download_mb": 0.9,
+  "faces": 17456,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 8
+  },
+  "notes": "Poly Haven, real scale (0.27 x 0.52 x 0.3 m)."
+ },
+ {
+  "asset": "ph:gothic_statue",
+  "name": "Gothic stone statue",
+  "category": "props",
+  "kind": "statue",
+  "tags": [
+   "statue",
+   "sculpture",
+   "gothic",
+   "stone",
+   "medieval",
+   "church",
+   "garden"
+  ],
+  "style": "realistic",
+  "height": 1.74,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Benny Weimer",
+  "download_mb": 4,
+  "faces": 27739,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (1.48 x 1.74 x 1.56 m)."
+ },
+ {
+  "asset": "ph:garden_gnome",
+  "name": "Garden gnome",
+  "category": "props",
+  "kind": "statue",
+  "tags": [
+   "garden gnome",
+   "gnome",
+   "statue",
+   "garden",
+   "kitsch"
+  ],
+  "style": "realistic",
+  "height": 0.6,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Bhargav Kubal",
+  "download_mb": 2.5,
+  "faces": 28858,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 3
+  },
+  "notes": "Poly Haven, real scale (0.26 x 0.6 x 0.21 m)."
+ },
+ {
+  "asset": "ph:concrete_cat_statue",
+  "name": "Concrete cat statue",
+  "category": "props",
+  "kind": "statue",
+  "tags": [
+   "statue",
+   "cat",
+   "garden",
+   "concrete",
+   "ornament"
+  ],
+  "style": "realistic",
+  "height": 0.28,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Rico Cilliers, Riley Queen",
+  "download_mb": 3.1,
+  "faces": 11950,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 2
+  },
+  "notes": "Poly Haven, real scale (0.15 x 0.28 x 0.25 m)."
+ },
+ {
+  "asset": "ph:ceramic_vase_01",
+  "name": "Tall ceramic vase",
+  "category": "props",
+  "kind": "vase",
+  "tags": [
+   "vase",
+   "ceramic",
+   "decor",
+   "modern"
+  ],
+  "style": "realistic",
+  "height": 0.4,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "James Ray Cock",
+  "download_mb": 0.4,
+  "faces": 10296,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 1.2
+  },
+  "notes": "Poly Haven, real scale (0.2 x 0.4 x 0.2 m)."
+ },
+ {
+  "asset": "ph:brass_vase_01",
+  "name": "Antique brass vase",
+  "category": "props",
+  "kind": "vase",
+  "tags": [
+   "vase",
+   "brass",
+   "antique",
+   "decor"
+  ],
+  "style": "realistic",
+  "height": 0.69,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Rico Cilliers",
+  "download_mb": 0.8,
+  "faces": 21440,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 2
+  },
+  "notes": "Poly Haven, real scale (0.23 x 0.69 x 0.23 m)."
+ },
+ {
+  "asset": "ph:ornate_mirror_01",
+  "name": "Ornate wall mirror",
+  "category": "props",
+  "kind": "mirror",
+  "tags": [
+   "mirror",
+   "wall mirror",
+   "ornate",
+   "decor",
+   "mansion"
+  ],
+  "style": "realistic",
+  "height": 0.74,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "James Ray Cock",
+  "download_mb": 0.7,
+  "faces": 14246,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.49 x 0.74 x 0.03 m). Wall-hung (3 cm thick)."
+ },
+ {
+  "asset": "ph:fancy_picture_frame_01",
+  "name": "Framed oil painting",
+  "category": "props",
+  "kind": "painting",
+  "tags": [
+   "painting",
+   "picture",
+   "frame",
+   "art",
+   "wall",
+   "decor"
+  ],
+  "style": "realistic",
+  "height": 0.46,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Rob Tuytel, Rico Cilliers",
+  "download_mb": 0.7,
+  "faces": 938,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.6 x 0.46 x 0.02 m). Wall-hung."
+ },
+ {
+  "asset": "ph:rubber_duck_toy",
+  "name": "Rubber duck",
+  "category": "props",
+  "kind": "toy",
+  "tags": [
+   "rubber duck",
+   "duck",
+   "toy",
+   "bathroom",
+   "kids"
+  ],
+  "style": "realistic",
+  "height": 0.29,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Plat251",
+  "download_mb": 0.7,
+  "faces": 4288,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 0.2
+  },
+  "notes": "Poly Haven, real scale (0.21 x 0.29 x 0.3 m)."
+ },
+ {
+  "asset": "ph:Ukulele_01",
+  "name": "Ukulele",
+  "category": "props",
+  "kind": "instrument",
+  "tags": [
+   "ukulele",
+   "guitar",
+   "instrument",
+   "music"
+  ],
+  "style": "realistic",
+  "height": 0.53,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Joseph Burgan",
+  "download_mb": 0.8,
+  "faces": 8912,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 0.6
+  },
+  "notes": "Poly Haven, real scale (0.18 x 0.53 x 0.05 m)."
+ },
+ {
+  "asset": "ph:baseball_01",
+  "name": "Baseball",
+  "category": "props",
+  "kind": "ball",
+  "tags": [
+   "ball",
+   "baseball",
+   "sport",
+   "toy"
+  ],
+  "style": "realistic",
+  "height": 0.08,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Rico Cilliers",
+  "download_mb": 1.1,
+  "faces": 10848,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 0.15
+  },
+  "notes": "Poly Haven, real scale (0.07 x 0.08 x 0.08 m)."
+ },
+ {
+  "asset": "ph:dirty_football",
+  "name": "Worn soccer ball",
+  "category": "props",
+  "kind": "ball",
+  "tags": [
+   "ball",
+   "football",
+   "soccer ball",
+   "sport",
+   "toy"
+  ],
+  "style": "realistic",
+  "height": 0.22,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Rohit Seervi",
+  "download_mb": 2,
+  "faces": 19998,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 0.45
+  },
+  "notes": "Poly Haven, real scale (0.22 x 0.22 x 0.22 m)."
+ },
+ {
+  "asset": "ph:football",
+  "name": "Soccer balls, inflated and deflated",
+  "category": "props",
+  "kind": "ball",
+  "tags": [
+   "ball",
+   "football",
+   "soccer ball",
+   "sport",
+   "toy"
+  ],
+  "style": "realistic",
+  "height": 0.22,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Amal Kumar",
+  "download_mb": 2.8,
+  "faces": 4296,
+  "animated": null,
+  "interact": null,
+  "keep": "_inflated$",
+  "notes": "Poly Haven, real scale (0.51 x 0.22 x 0.22 m). Two balls side by side. keep \"_inflated$\" gives one ball (0.22 m)."
+ },
+ {
+  "asset": "ph:baseball_bat",
+  "name": "Wooden baseball bat",
+  "category": "props",
+  "kind": "bat",
+  "tags": [
+   "bat",
+   "baseball bat",
+   "sport",
+   "weapon",
+   "wood"
+  ],
+  "style": "realistic",
+  "height": 0.91,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Enrique Martín",
+  "download_mb": 1.7,
+  "faces": 2672,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 0.9
+  },
+  "notes": "Poly Haven, real scale (0.06 x 0.91 x 0.06 m)."
+ },
+ {
+  "asset": "ph:book_encyclopedia_set_01",
+  "name": "Row of 20 encyclopedia books",
+  "category": "props",
+  "kind": "book",
+  "tags": [
+   "book",
+   "books",
+   "encyclopedia",
+   "library",
+   "bookshelf",
+   "reading"
+  ],
+  "style": "realistic",
+  "height": 0.24,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "John Malcolm",
+  "download_mb": 3.3,
+  "faces": 67306,
+  "animated": null,
+  "interact": null,
+  "keep": "book01$",
+  "notes": "Poly Haven, real scale (0.55 x 0.24 x 0.16 m). Twenty books standing in a row (0.55 m). keep \"book01$\" gives one book (pickup ~1 kg)."
+ },
+ {
+  "asset": "ph:wooden_axe",
+  "name": "Wood-splitting axe",
+  "category": "props",
+  "kind": "axe",
+  "tags": [
+   "axe",
+   "tool",
+   "lumberjack",
+   "weapon",
+   "wood"
+  ],
+  "style": "realistic",
+  "height": 0.63,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Ulan Cabanilla",
+  "download_mb": 2,
+  "faces": 3348,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 1.5
+  },
+  "notes": "Poly Haven, real scale (0.05 x 0.63 x 0.21 m)."
+ },
+ {
+  "asset": "ph:hatchet",
+  "name": "Hatchet",
+  "category": "props",
+  "kind": "axe",
+  "tags": [
+   "hatchet",
+   "axe",
+   "tool",
+   "weapon",
+   "camp"
+  ],
+  "style": "realistic",
+  "height": 0.29,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "James Ray Cock, Ulan Cabanilla",
+  "download_mb": 2,
+  "faces": 5250,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 0.7
+  },
+  "notes": "Poly Haven, real scale (0.03 x 0.29 x 0.1 m)."
+ },
+ {
+  "asset": "ph:sledgehammer_01",
+  "name": "Sledgehammer",
+  "category": "props",
+  "kind": "hammer",
+  "tags": [
+   "sledgehammer",
+   "hammer",
+   "tool",
+   "construction"
+  ],
+  "style": "realistic",
+  "height": 1.01,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Dylan Guzman",
+  "download_mb": 1.8,
+  "faces": 2596,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 5
+  },
+  "notes": "Poly Haven, real scale (0.21 x 1.01 x 0.09 m)."
+ },
+ {
+  "asset": "ph:wooden_hammer_01",
+  "name": "Wooden mallet",
+  "category": "props",
+  "kind": "hammer",
+  "tags": [
+   "mallet",
+   "hammer",
+   "tool",
+   "wood",
+   "workshop"
+  ],
+  "style": "realistic",
+  "height": 0.28,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "James Ray Cock",
+  "download_mb": 1.9,
+  "faces": 3617,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 0.6
+  },
+  "notes": "Poly Haven, real scale (0.11 x 0.28 x 0.02 m)."
+ },
+ {
+  "asset": "ph:rusted_spade_01",
+  "name": "Rusty spade",
+  "category": "props",
+  "kind": "shovel",
+  "tags": [
+   "shovel",
+   "spade",
+   "tool",
+   "garden",
+   "farm",
+   "dig"
+  ],
+  "style": "realistic",
+  "height": 1.1,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Blemonade",
+  "download_mb": 2.4,
+  "faces": 11436,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 2
+  },
+  "notes": "Poly Haven, real scale (0.17 x 1.1 x 0.05 m)."
+ },
+ {
+  "asset": "ph:picke_dirty_01",
+  "name": "Pickaxe",
+  "category": "props",
+  "kind": "pickaxe",
+  "tags": [
+   "pickaxe",
+   "pick",
+   "tool",
+   "mining",
+   "mine",
+   "dig"
+  ],
+  "style": "realistic",
+  "height": 1.12,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Dennis Halbeck",
+  "download_mb": 2.2,
+  "faces": 6196,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 3
+  },
+  "notes": "Poly Haven, real scale (0.55 x 1.12 x 0.07 m)."
+ },
+ {
+  "asset": "ph:crowbar_01",
+  "name": "Crowbar",
+  "category": "props",
+  "kind": "crowbar",
+  "tags": [
+   "crowbar",
+   "tool",
+   "pry bar",
+   "weapon",
+   "metal"
+  ],
+  "style": "realistic",
+  "height": 0.56,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Alexander Otterbeck",
+  "download_mb": 1.6,
+  "faces": 2300,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 1.5
+  },
+  "notes": "Poly Haven, real scale (0.04 x 0.56 x 0.13 m)."
+ },
+ {
+  "asset": "ph:wooden_broom",
+  "name": "Wooden broom",
+  "category": "props",
+  "kind": "broom",
+  "tags": [
+   "broom",
+   "cleaning",
+   "tool",
+   "witch",
+   "wood"
+  ],
+  "style": "realistic",
+  "height": 1.45,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Balen",
+  "download_mb": 3.4,
+  "faces": 14258,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 1
+  },
+  "notes": "Poly Haven, real scale (0.49 x 1.45 x 0.11 m)."
+ },
+ {
+  "asset": "ph:watering_can_metal_01",
+  "name": "Metal watering can",
+  "category": "props",
+  "kind": "watering can",
+  "tags": [
+   "watering can",
+   "garden",
+   "tool",
+   "metal"
+  ],
+  "style": "realistic",
+  "height": 0.2,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Charles Nderitu",
+  "download_mb": 2.6,
+  "faces": 11837,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 1.2
+  },
+  "notes": "Poly Haven, real scale (0.19 x 0.2 x 0.45 m)."
+ },
+ {
+  "asset": "ph:Drill_01",
+  "name": "Cordless drill",
+  "category": "props",
+  "kind": "drill",
+  "tags": [
+   "drill",
+   "power tool",
+   "tool",
+   "workshop"
+  ],
+  "style": "realistic",
+  "height": 0.19,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Fernando Quinn",
+  "download_mb": 0.5,
+  "faces": 2926,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 1.5
+  },
+  "notes": "Poly Haven, real scale (0.18 x 0.19 x 0.05 m)."
+ },
+ {
+  "asset": "ph:ladder_sectioned_01",
+  "name": "Aluminium extension ladder",
+  "category": "props",
+  "kind": "ladder",
+  "tags": [
+   "ladder",
+   "extension ladder",
+   "metal",
+   "construction",
+   "climb"
+  ],
+  "style": "realistic",
+  "height": 2.13,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "MP",
+  "download_mb": 2.6,
+  "faces": 29140,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.66 x 2.13 x 0.18 m). Leaning ladder."
+ },
+ {
+  "asset": "ph:wooden_ladder_02",
+  "name": "Wooden step ladder",
+  "category": "props",
+  "kind": "ladder",
+  "tags": [
+   "ladder",
+   "step ladder",
+   "wood",
+   "vintage",
+   "garage"
+  ],
+  "style": "realistic",
+  "height": 1.72,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "JN_3DPRINTINGNERD",
+  "download_mb": 2.3,
+  "faces": 6126,
+  "animated": null,
+  "interact": null,
+  "notes": "Poly Haven, real scale (0.99 x 1.72 x 0.62 m)."
+ },
+ {
+  "asset": "ph:antique_katana_01",
+  "name": "Katana",
+  "category": "props",
+  "kind": "sword",
+  "tags": [
+   "sword",
+   "katana",
+   "blade",
+   "weapon",
+   "japanese",
+   "samurai"
+  ],
+  "style": "realistic",
+  "height": 1,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Tal Swicegood",
+  "download_mb": 0.6,
+  "faces": 6670,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 1.2
+  },
+  "notes": "Poly Haven, real scale (0.09 x 1 x 0.09 m)."
+ },
+ {
+  "asset": "ph:antique_estoc",
+  "name": "Antique estoc sword",
+  "category": "props",
+  "kind": "sword",
+  "tags": [
+   "sword",
+   "estoc",
+   "blade",
+   "weapon",
+   "medieval",
+   "knight"
+  ],
+  "style": "realistic",
+  "height": 1.49,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "James Ray Cock, Ulan Cabanilla",
+  "download_mb": 2.5,
+  "faces": 8246,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 1.5
+  },
+  "notes": "Poly Haven, real scale (0.37 x 1.49 x 0.15 m)."
+ },
+ {
+  "asset": "ph:ornate_medieval_mace",
+  "name": "Ornate medieval mace",
+  "category": "props",
+  "kind": "mace",
+  "tags": [
+   "mace",
+   "weapon",
+   "medieval",
+   "knight",
+   "iron"
+  ],
+  "style": "realistic",
+  "height": 0.63,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Ulan Cabanilla",
+  "download_mb": 2.8,
+  "faces": 14762,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 2
+  },
+  "notes": "Poly Haven, real scale (0.1 x 0.63 x 0.1 m)."
+ },
+ {
+  "asset": "ph:kite_shield",
+  "name": "Kite shield",
+  "category": "props",
+  "kind": "shield",
+  "tags": [
+   "shield",
+   "kite shield",
+   "medieval",
+   "knight",
+   "crusader",
+   "weapon"
+  ],
+  "style": "realistic",
+  "height": 1.39,
+  "yaw": 0,
+  "license": "CC0",
+  "author": "Ulan Cabanilla",
+  "download_mb": 3.8,
+  "faces": 10306,
+  "animated": null,
+  "interact": {
+   "type": "pickup",
+   "mass": 5
+  },
+  "notes": "Poly Haven, real scale (0.54 x 1.39 x 0.14 m)."
+ }
+]

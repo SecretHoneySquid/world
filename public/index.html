@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>World</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/vendor/three/build/three.module.js",
+        "three/webgpu": "/vendor/three/build/three.webgpu.js",
+        "three/tsl": "/vendor/three/build/three.tsl.js",
+        "three/addons/": "/vendor/three/examples/jsm/",
+        "@dimforge/rapier3d-compat": "/vendor/rapier/rapier.mjs"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="app"></div>
+
+  <div id="topbar">
+    <span id="session">Connecting…</span>
+    <button id="invite">Copy invite link</button>
+    <button id="mute">Voice on (M)</button>
+    <button id="quality">Graphics</button>
+    <button id="micbtn">🎙 Talk (hold V)</button>
+    <select id="lang" title="Language you speak to the assistant in">
+      <option value="en-US">English</option>
+      <option value="sv-SE">Svenska</option>
+      <option value="de-DE">Deutsch</option>
+      <option value="es-ES">Español</option>
+      <option value="fr-FR">Français</option>
+    </select>
+  </div>
+  <div id="status" data-state="idle">Assistant ready</div>
+  <div id="offline" class="hidden">Reconnecting…</div>
+  <div id="crosshair"></div>
+  <div id="subtitle"></div>
+  <div id="mic" class="hidden"></div>
+
+  <div id="chat">
+    <div id="log"></div>
+    <form id="form" autocomplete="off">
+      <input id="input" maxlength="600" placeholder="Tell the assistant what to build…  (/say to chat · /setup · /demo · /stop · /clear)" />
+    </form>
+  </div>
+
+  <div id="help" class="hidden">
+    <h2>Controls</h2>
+    <p><b>Click</b> to look around · <b>WASD</b> move · <b>Space</b>/<b>C</b> up/down · <b>Shift</b> fast · <b>Wheel</b> speed</p>
+    <p><b>Hold V</b> and speak to the assistant · <b>Enter</b> to type · <b>M</b> mute its voice</p>
+    <p><b>G</b> walk/fly · <b>P</b> first/third person (or say “first person”, “third person”, “fly mode”) · walking: <b>Shift</b> run, <b>Space</b> jump, <b>Wheel</b> zoom · <b>Q</b> graphics quality · <b>F3</b> performance · <b>H</b> this help</p>
+    <p><b>E</b> use what you look at: open doors, flip switches and lights, sit, pick up, drive, ride · <b>Click</b> throw what you carry (hold for harder)</p>
+    <p>Driving: <b>W</b>/<b>S</b> throttle and brake (hold S to reverse) · <b>A</b>/<b>D</b> steer · <b>Space</b> handbrake · <b>R</b> back on its wheels · <b>E</b> get out. Riding: <b>W</b> walk · <b>Shift</b> run · <b>A</b>/<b>D</b> turn · <b>E</b> get off</p>
+    <p><b>Destruction</b> (the world's creator): the <b>💥 Destruction</b> button or <b>/destruction</b> sets how hard things break (strength slider), <b>/repair</b> fixes everything</p>
+    <p><b>Focus mode:</b> look at something and press <b>F</b>, or say “focus mode, bench in front of me”. Then ←/→ or say “next”, “keep”, “done”. <b>Move</b>: aim where it goes · <b>Wheel</b> or <b>Q</b>/<b>E</b> turn · <b>Click</b>/<b>Enter</b> place · <b>Esc</b> cancel · arrows and PgUp/PgDn nudge it</p>
+    <p>Try: “I want a valley with mountains, and the sun setting between them.”<br />No API key yet? Type <b>/demo</b>.</p>
+  </div>
+
+  <div id="question" class="hidden">
+    <div id="q-progress"></div>
+    <div id="q-text"></div>
+    <div id="q-options"></div>
+    <form id="q-form" autocomplete="off">
+      <input id="q-input" maxlength="200" placeholder="Or type your own answer (or hold V and say it)" />
+      <button type="submit">Next</button>
+    </form>
+    <button id="q-skip" class="link">Skip setup, I'll just talk to the assistant</button>
+  </div>
+
+  <div id="focus" class="hidden">
+    <div class="f-head">
+      <div><div id="f-kind"></div><div id="f-title"></div></div>
+      <button id="f-close" title="Close (Esc)">✕</button>
+    </div>
+    <div id="f-scope" class="f-chips"></div>
+    <div class="f-carousel">
+      <button id="f-prev" title="Previous (←, or say 'previous')">◀</button>
+      <div id="f-current"><img id="f-current-img" alt="" /><span id="f-current-label"></span></div>
+      <button id="f-next" title="Next (→, or say 'next')">▶</button>
+    </div>
+    <div id="f-body"></div>
+    <div class="f-foot">
+      <button id="f-keep">★ Keep in my library</button>
+      <button id="f-done">Done</button>
+    </div>
+  </div>
+
+  <div id="credits">Models &amp; textures: <a href="https://polyhaven.com" target="_blank" rel="noopener">Poly Haven</a> · <a href="https://ambientcg.com" target="_blank" rel="noopener">ambientCG</a><span id="credits-sf" class="hidden"> · 3D models from <a href="https://sketchfab.com" target="_blank" rel="noopener">Sketchfab</a></span> · <button id="credits-open" class="link">Credits</button></div>
+  <div id="credits-panel" class="hidden">
+    <h2>Credits</h2>
+    <p>Photo-scanned models and textures: <a href="https://polyhaven.com" target="_blank" rel="noopener">Poly Haven</a> (CC0). Materials and facades: <a href="https://ambientcg.com" target="_blank" rel="noopener">ambientCG</a> (CC0).</p>
+    <div id="credits-list"></div>
+    <button id="credits-close">Close</button>
+  </div>
+
+  <div id="join">
+    <form id="join-form">
+      <h1>World</h1>
+      <p>Describe a world and watch it build around you.</p>
+      <input id="name" maxlength="24" placeholder="Your name" />
+      <button type="submit">Enter</button>
+    </form>
+  </div>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

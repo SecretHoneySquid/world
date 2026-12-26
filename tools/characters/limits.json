@@ -1,0 +1,399 @@
+{
+ "generated": "2026-12-12",
+ "by": "tools/characters/analyze.mjs",
+ "tolerances": {
+  "relative": {
+   "head_H": 0.08,
+   "headW_headH": 0.1,
+   "headD_headH": 0.1,
+   "ipd_headW": 0.12,
+   "eye_headW": 0.15,
+   "eyeY": 0.08,
+   "noseW_headW": 0.25,
+   "noseH_headH": 0.2,
+   "noseD_headD": 0.3,
+   "mouthW_headW": 0.2,
+   "earH_headH": 0.25,
+   "upperarm": 0.12,
+   "forearm": 0.12,
+   "thigh": 0.12,
+   "calf": 0.12,
+   "neck": 0.25,
+   "torso_H": 0.07,
+   "hand": 0.15,
+   "foot": 0.15,
+   "shoulder_H": 0.15,
+   "hip_H": 0.15,
+   "leg_H": 0.06,
+   "arm_H": 0.07
+  },
+  "maxFlips": 2,
+  "maxFolds": 14,
+  "faceDisplacement": 0.065,
+  "floor": 0.3
+ },
+ "modifiers": {
+  "breast/nipple-size-decr|incr": [
+   -0.5,
+   0.5
+  ],
+  "breast/nipple-point-decr|incr": [
+   -1,
+   0.4
+  ],
+  "head/head-fat-decr|incr": [
+   -1,
+   0.9
+  ],
+  "head/head-angle-in|out": [
+   -0.8,
+   0.5
+  ],
+  "head/head-oval": [
+   0,
+   0.7
+  ],
+  "head/head-round": [
+   0,
+   0.4
+  ],
+  "head/head-rectangular": [
+   0,
+   0.9
+  ],
+  "head/head-diamond": [
+   0,
+   0.7
+  ],
+  "head/head-back-scale-depth-decr|incr": [
+   -0.4,
+   0.4
+  ],
+  "head/head-scale-depth-decr|incr": [
+   -1,
+   0.9
+  ],
+  "head/head-scale-horiz-decr|incr": [
+   -0.4,
+   0.4
+  ],
+  "head/head-scale-vert-decr|incr": [
+   -0.4,
+   0.4
+  ],
+  "head/head-trans-down|up": [
+   -0.9,
+   0.9
+  ],
+  "forehead/forehead-trans-backward|forward": [
+   -0.8,
+   0.9
+  ],
+  "forehead/forehead-scale-vert-decr|incr": [
+   -0.6,
+   0.4
+  ],
+  "forehead/forehead-nubian-decr|incr": [
+   -0.3,
+   0.3
+  ],
+  "eyebrows/eyebrows-trans-backward|forward": [
+   -1,
+   0.8
+  ],
+  "eyebrows/eyebrows-angle-down|up": [
+   -1,
+   0.9
+  ],
+  "neck/neck-double-decr|incr": [
+   -0.9,
+   1
+  ],
+  "neck/neck-scale-vert-decr|incr": [
+   -1,
+   0.5
+  ],
+  "neck/neck-back-scale-depth-decr|incr": [
+   -0.7,
+   1
+  ],
+  "eyes/r-eye-epicanthus-in|out": [
+   -1,
+   0.3
+  ],
+  "eyes/l-eye-epicanthus-in|out": [
+   -1,
+   0.3
+  ],
+  "eyes/r-eye-eyefold-concave|convex": [
+   -0.3,
+   1
+  ],
+  "eyes/l-eye-eyefold-concave|convex": [
+   -0.3,
+   1
+  ],
+  "eyes/r-eye-eyefold-down|up": [
+   -0.4,
+   1
+  ],
+  "eyes/l-eye-eyefold-down|up": [
+   -0.4,
+   1
+  ],
+  "eyes/r-eye-trans-in|out": [
+   -1,
+   0.7
+  ],
+  "eyes/l-eye-trans-in|out": [
+   -1,
+   0.7
+  ],
+  "nose/nose-scale-depth-decr|incr": [
+   -0.7,
+   1
+  ],
+  "nose/nose-point-down|up": [
+   -0.8,
+   1
+  ],
+  "mouth/mouth-trans-down|up": [
+   -0.9,
+   1
+  ],
+  "mouth/mouth-trans-backward|forward": [
+   -1,
+   0.8
+  ],
+  "mouth/mouth-lowerlip-width-decr|incr": [
+   -1,
+   0.7
+  ],
+  "ears/r-ear-trans-down|up": [
+   -0.6,
+   0.6
+  ],
+  "ears/l-ear-trans-down|up": [
+   -0.6,
+   0.6
+  ],
+  "ears/r-ear-shape-pointed|triangle": [
+   -0.5,
+   0.6
+  ],
+  "ears/l-ear-shape-pointed|triangle": [
+   -0.5,
+   0.6
+  ],
+  "ears/r-ear-shape-square|round": [
+   -1,
+   0.9
+  ],
+  "ears/l-ear-shape-square|round": [
+   -1,
+   0.9
+  ],
+  "ears/r-ear-wing-decr|incr": [
+   -1,
+   0.9
+  ],
+  "ears/l-ear-wing-decr|incr": [
+   -1,
+   0.9
+  ],
+  "ears/r-ear-flap-decr|incr": [
+   -1,
+   0.6
+  ],
+  "ears/l-ear-flap-decr|incr": [
+   -1,
+   0.6
+  ],
+  "chin/chin-height-decr|incr": [
+   -1,
+   0.6
+  ],
+  "chin/chin-bones-decr|incr": [
+   -1,
+   0.9
+  ],
+  "torso/torso-scale-horiz-decr|incr": [
+   -0.6,
+   0.6
+  ],
+  "torso/torso-scale-vert-decr|incr": [
+   -1,
+   0.5
+  ],
+  "torso/torso-trans-down|up": [
+   -0.7,
+   0.5
+  ],
+  "torso/torso-vshape-decr|incr": [
+   -0.8,
+   0.8
+  ],
+  "hip/hip-scale-horiz-decr|incr": [
+   -0.6,
+   0.6
+  ],
+  "hip/hip-trans-down|up": [
+   -0.9,
+   0.9
+  ],
+  "pelvis/pelvis-tone-decr|incr": [
+   -0.9,
+   1
+  ],
+  "armslegs/r-hand-fingers-diameter-decr|incr": [
+   -0.8,
+   1
+  ],
+  "armslegs/l-hand-fingers-diameter-decr|incr": [
+   -0.8,
+   1
+  ],
+  "armslegs/r-hand-fingers-length-decr|incr": [
+   -1,
+   0.9
+  ],
+  "armslegs/l-hand-fingers-length-decr|incr": [
+   -1,
+   0.9
+  ],
+  "armslegs/r-hand-scale-decr|incr": [
+   -0.7,
+   0.4
+  ],
+  "armslegs/l-hand-scale-decr|incr": [
+   -0.7,
+   0.4
+  ],
+  "armslegs/r-hand-trans-in|out": [
+   -1,
+   0.8
+  ],
+  "armslegs/l-hand-trans-in|out": [
+   -1,
+   0.8
+  ],
+  "armslegs/r-foot-scale-decr|incr": [
+   -0.6,
+   0.4
+  ],
+  "armslegs/l-foot-scale-decr|incr": [
+   -0.6,
+   0.4
+  ],
+  "armslegs/r-lowerarm-scale-horiz-decr|incr": [
+   -0.4,
+   0.3
+  ],
+  "armslegs/l-lowerarm-scale-horiz-decr|incr": [
+   -0.4,
+   0.3
+  ],
+  "armslegs/r-upperarm-scale-horiz-decr|incr": [
+   -0.6,
+   0.3
+  ],
+  "armslegs/l-upperarm-scale-horiz-decr|incr": [
+   -0.6,
+   0.3
+  ],
+  "armslegs/r-upperleg-scale-vert-decr|incr": [
+   -0.7,
+   1
+  ],
+  "armslegs/l-upperleg-scale-vert-decr|incr": [
+   -0.7,
+   1
+  ],
+  "armslegs/upperlegs-height-decr|incr": [
+   -0.6,
+   0.4
+  ],
+  "armslegs/lowerlegs-height-decr|incr": [
+   -0.7,
+   0.5
+  ]
+ },
+ "why": {
+  "breast/nipple-size-decr|incr min": "-0.6: 4 flipped",
+  "breast/nipple-size-decr|incr max": "0.6: 4 flipped",
+  "breast/nipple-point-decr|incr max": "0.5: 20 folded",
+  "head/head-fat-decr|incr max": "1: moves 7.0% of the head",
+  "head/head-angle-in|out min": "-0.9: moves 7.0% of the head",
+  "head/head-angle-in|out max": "0.6: moves 6.6% of the head",
+  "head/head-oval max": "0.8: ipd_headW -12%",
+  "head/head-round max": "0.5: headW_headH +10%",
+  "head/head-rectangular max": "1: moves 7.1% of the head",
+  "head/head-diamond max": "0.8: moves 6.6% of the head",
+  "head/head-back-scale-depth-decr|incr min": "-0.5: moves 6.6% of the head",
+  "head/head-back-scale-depth-decr|incr max": "0.5: moves 7.3% of the head",
+  "head/head-scale-depth-decr|incr max": "1: headD_headH +11%",
+  "head/head-scale-horiz-decr|incr min": "-0.5: headW_headH -10%",
+  "head/head-scale-horiz-decr|incr max": "0.5: headW_headH +10%",
+  "head/head-scale-vert-decr|incr min": "-0.5: head_H -8%",
+  "head/head-scale-vert-decr|incr max": "0.5: head_H +9%",
+  "head/head-trans-down|up min": "-1: neck -26%",
+  "head/head-trans-down|up max": "1: neck +27%",
+  "forehead/forehead-trans-backward|forward min": "-0.9: moves 6.6% of the head",
+  "forehead/forehead-trans-backward|forward max": "1: moves 7.0% of the head",
+  "forehead/forehead-scale-vert-decr|incr min": "-0.7: eyeY +8%",
+  "forehead/forehead-scale-vert-decr|incr max": "0.5: eyeY -8%",
+  "forehead/forehead-nubian-decr|incr min": "-0.3: moves 6.5% of the head",
+  "forehead/forehead-nubian-decr|incr max": "0.3: moves 7.6% of the head",
+  "eyebrows/eyebrows-trans-backward|forward max": "0.9: moves 7.2% of the head",
+  "eyebrows/eyebrows-angle-down|up max": "1: 8 flipped",
+  "neck/neck-double-decr|incr min": "-1: moves 6.8% of the head",
+  "neck/neck-scale-vert-decr|incr max": "0.6: neck +30%",
+  "neck/neck-back-scale-depth-decr|incr min": "-0.8: moves 7.2% of the head",
+  "eyes/*-eye-epicanthus-in|out max": "0.3: 20 flipped",
+  "eyes/*-eye-eyefold-concave|convex min": "-0.3: 18 folded",
+  "eyes/*-eye-eyefold-down|up min": "-0.5: 4 flipped",
+  "eyes/*-eye-trans-in|out max": "0.8: ipd_headW +12%",
+  "nose/nose-scale-depth-decr|incr min": "-0.8: noseD_headD -31%",
+  "nose/nose-point-down|up min": "-0.9: moves 6.8% of the head",
+  "mouth/mouth-trans-down|up min": "-1: 4 flipped",
+  "mouth/mouth-trans-backward|forward max": "0.9: 4 flipped",
+  "mouth/mouth-lowerlip-width-decr|incr max": "0.8: 4 flipped",
+  "ears/*-ear-trans-down|up min": "-0.7: moves 6.8% of the head",
+  "ears/*-ear-trans-down|up max": "0.7: moves 6.8% of the head",
+  "ears/*-ear-shape-pointed|triangle min": "-0.6: moves 6.9% of the head",
+  "ears/*-ear-shape-pointed|triangle max": "0.7: moves 6.5% of the head",
+  "ears/*-ear-shape-square|round max": "1: 4 flipped",
+  "ears/*-ear-wing-decr|incr max": "1: 4 flipped",
+  "ears/*-ear-flap-decr|incr max": "0.7: 18 folded",
+  "chin/chin-height-decr|incr max": "0.7: moves 7.0% of the head",
+  "chin/chin-bones-decr|incr max": "1: moves 6.8% of the head",
+  "torso/torso-scale-horiz-decr|incr min": "-0.7: shoulder_H -15%",
+  "torso/torso-scale-horiz-decr|incr max": "0.7: shoulder_H +15%",
+  "torso/torso-scale-vert-decr|incr max": "0.6: torso_H +7%",
+  "torso/torso-trans-down|up min": "-0.8: torso_H -8%",
+  "torso/torso-trans-down|up max": "0.6: torso_H +8%",
+  "torso/torso-vshape-decr|incr min": "-0.9: shoulder_H -16%",
+  "torso/torso-vshape-decr|incr max": "0.9: shoulder_H +16%",
+  "hip/hip-scale-horiz-decr|incr min": "-0.7: hip_H -16%",
+  "hip/hip-scale-horiz-decr|incr max": "0.7: hip_H +16%",
+  "hip/hip-trans-down|up min": "-1: torso_H +8%",
+  "hip/hip-trans-down|up max": "1: torso_H -8%",
+  "pelvis/pelvis-tone-decr|incr min": "-1: 4 flipped",
+  "armslegs/*-hand-fingers-diameter-decr|incr min": "-0.9: 18 folded",
+  "armslegs/*-hand-fingers-length-decr|incr max": "1: hand +16%",
+  "armslegs/*-hand-scale-decr|incr min": "-0.8: hand -17%",
+  "armslegs/*-hand-scale-decr|incr max": "0.5: hand +17%",
+  "armslegs/*-hand-trans-in|out max": "0.9: forearm +13%",
+  "armslegs/*-foot-scale-decr|incr min": "-0.7: foot -16%, 4 flipped",
+  "armslegs/*-foot-scale-decr|incr max": "0.5: foot +17%",
+  "armslegs/*-lowerarm-scale-horiz-decr|incr min": "-0.5: forearm -12%",
+  "armslegs/*-lowerarm-scale-horiz-decr|incr max": "0.4: forearm +12%",
+  "armslegs/*-upperarm-scale-horiz-decr|incr min": "-0.7: upperarm -12%",
+  "armslegs/*-upperarm-scale-horiz-decr|incr max": "0.4: upperarm +12%",
+  "armslegs/*-upperleg-scale-vert-decr|incr min": "-0.8: thigh -12%",
+  "armslegs/upperlegs-height-decr|incr min": "-0.7: thigh -14%",
+  "armslegs/upperlegs-height-decr|incr max": "0.5: thigh +12%",
+  "armslegs/lowerlegs-height-decr|incr min": "-0.8: calf -12%",
+  "armslegs/lowerlegs-height-decr|incr max": "0.6: calf +13%"
+ }
+}

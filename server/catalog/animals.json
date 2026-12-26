@@ -1,0 +1,3441 @@
+[
+  {
+    "asset": "sf:742e12767d4c4f588a51ae0a6d0da834",
+    "name": "Pit bull, brindle",
+    "category": "animals",
+    "kind": "dog",
+    "tags": [
+      "dog",
+      "pit bull",
+      "pet",
+      "animal",
+      "canine",
+      "domestic"
+    ],
+    "style": "realistic",
+    "height": 0.62,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "ghosttacticsb03",
+    "download_mb": 9.3,
+    "faces": 30000,
+    "animated": {
+      "idle": "dog_wag_tail",
+      "walk": "dog_walk",
+      "run": "dog_run",
+      "other": [
+        "dog_eat",
+        "dog_dog_petting",
+        "dog_dog_squat"
+      ],
+      "walk_speed": 0.8,
+      "run_speed": 4.39
+    },
+    "notes": "Full idle/walk/run set. Already in the curated dog pool."
+  },
+  {
+    "asset": "sf:2be37d5b9f754ed4bcc2d8f41b23a1d7",
+    "name": "Pit bull, black",
+    "category": "animals",
+    "kind": "dog",
+    "tags": [
+      "dog",
+      "pit bull",
+      "pet",
+      "animal",
+      "canine",
+      "domestic"
+    ],
+    "style": "realistic",
+    "height": 0.65,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "Joseph AYYAD",
+    "download_mb": 4.8,
+    "faces": 12894,
+    "animated": {
+      "idle": "Armature.008|IDdle",
+      "walk": "Armature.008|Walkl",
+      "run": "Armature.008|Run",
+      "other": [
+        "Armature.008|Bark",
+        "Armature.008|Die",
+        "Armature.008|Eat",
+        "Armature.008|Sit",
+        "Armature.008|Stand up"
+      ],
+      "walk_speed": 0.15,
+      "run_speed": 2.98
+    },
+    "notes": "Full idle/walk/run set; the walk is a slow amble. Bark, Eat, Sit, Die are extra clips. Already in the curated dog pool."
+  },
+  {
+    "asset": "sf:18d8fbe184c5448283762893b6ea9752",
+    "name": "German Shepherd (low poly)",
+    "category": "animals",
+    "kind": "dog",
+    "tags": [
+      "dog",
+      "german shepherd",
+      "pet",
+      "animal",
+      "canine",
+      "police dog"
+    ],
+    "style": "lowpoly",
+    "height": 0.75,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "DreamNoms",
+    "download_mb": 0.6,
+    "faces": 852,
+    "animated": {
+      "idle": "Idle1",
+      "walk": "WalkCycle",
+      "run": "RunCycle",
+      "other": [
+        "IdleSit",
+        "SitDown",
+        "StandUp",
+        "SitScratchEar",
+        "LayDown",
+        "IdleLieDown",
+        "IdleEarTwitch",
+        "Jump"
+      ],
+      "walk_speed": 0.49,
+      "run_speed": 1.73
+    },
+    "notes": "Flat-colour low poly (852 faces). Full idle/walk/run set plus sit, lie down and scratch."
+  },
+  {
+    "asset": "sf:87a3ef91e9074ba996176d91f6863e6b",
+    "name": "Shiba Inu (low poly)",
+    "category": "animals",
+    "kind": "dog",
+    "tags": [
+      "dog",
+      "shiba inu",
+      "pet",
+      "animal",
+      "canine",
+      "cute"
+    ],
+    "style": "lowpoly",
+    "height": 0.55,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "aaadragon",
+    "download_mb": 1.3,
+    "faces": 2662,
+    "animated": {
+      "idle": "Dog|Idle",
+      "walk": "Dog|Walk",
+      "run": "Dog|Run",
+      "other": [
+        "Dog|Jump",
+        "Dog|SitDown"
+      ],
+      "walk_speed": 0.32,
+      "run_speed": 1.65
+    },
+    "notes": "Flat-colour low poly. Full idle/walk/run set plus SitDown and Jump."
+  },
+  {
+    "asset": "sf:72331763040e4314b154f84348fe0957",
+    "name": "Puppy (realistic)",
+    "category": "animals",
+    "kind": "dog",
+    "tags": [
+      "dog",
+      "puppy",
+      "labrador",
+      "pet",
+      "animal",
+      "canine"
+    ],
+    "style": "realistic",
+    "height": 0.4,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "kenchoo",
+    "download_mb": 2.9,
+    "faces": 14844,
+    "animated": {
+      "idle": "Animation",
+      "walk": null,
+      "run": null,
+      "other": [],
+      "walk_speed": null,
+      "run_speed": null
+    },
+    "notes": "Idle only (a standing breathing/looking loop): cannot walk, use it standing still."
+  },
+  {
+    "asset": "sf:b5edaaa979c946f4988ac4123dd41dc1",
+    "name": "Bull Terrier (realistic)",
+    "category": "animals",
+    "kind": "dog",
+    "tags": [
+      "dog",
+      "bull terrier",
+      "pet",
+      "animal",
+      "canine"
+    ],
+    "style": "realistic",
+    "height": 0.55,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "kenchoo",
+    "download_mb": 5,
+    "faces": 10657,
+    "animated": {
+      "idle": "Animation",
+      "walk": null,
+      "run": null,
+      "other": [],
+      "walk_speed": null,
+      "run_speed": null
+    },
+    "notes": "Idle only (standing loop, head moves): cannot walk, use it standing still."
+  },
+  {
+    "asset": "sf:9abfce885a834399b2c3ccaed51cd474",
+    "name": "Shiba Inu (realistic, tricks)",
+    "category": "animals",
+    "kind": "dog",
+    "tags": [
+      "dog",
+      "shiba inu",
+      "pet",
+      "animal",
+      "canine",
+      "tricks"
+    ],
+    "style": "realistic",
+    "height": 0.56,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "quander",
+    "download_mb": 16,
+    "faces": 33384,
+    "animated": {
+      "idle": "0|standing_0",
+      "walk": null,
+      "run": null,
+      "other": [
+        "0|sitting_0",
+        "0|shake_0",
+        "0|rollover_0",
+        "0|play_dead_0"
+      ],
+      "walk_speed": null,
+      "run_speed": null
+    },
+    "notes": "No walk or run: long standing and sitting loops (12 s, head and tail move) plus tricks: shake paw, roll over, play dead. Use it in place. 16 MB."
+  },
+  {
+    "asset": "sf:996d7f56b3e64a4cbeca0434b5811632",
+    "name": "Golden Retriever (low poly)",
+    "category": "animals",
+    "kind": "dog",
+    "tags": [
+      "dog",
+      "golden retriever",
+      "pet",
+      "animal",
+      "canine"
+    ],
+    "style": "lowpoly",
+    "height": 0.72,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "TriSams",
+    "download_mb": 0.9,
+    "faces": 7748,
+    "animated": {
+      "idle": "Take 001",
+      "walk": null,
+      "run": null,
+      "other": [],
+      "walk_speed": null,
+      "run_speed": null
+    },
+    "notes": "One 3.8 s standing loop with a wagging tail (\"Take 001\"): cannot walk, use it standing still. Textured low poly (7.7k faces)."
+  },
+  {
+    "asset": "sf:2b4086035df94d9e88fd0f18d34b3872",
+    "name": "Donkey with saddle (realistic)",
+    "category": "animals",
+    "kind": "donkey",
+    "tags": [
+      "donkey",
+      "farm",
+      "animal",
+      "pack animal",
+      "saddle",
+      "mule"
+    ],
+    "style": "realistic",
+    "height": 1.45,
+    "yaw": -90,
+    "license": "CC-BY-4.0",
+    "author": "WildMesh 3D",
+    "download_mb": 17.8,
+    "faces": 19399,
+    "animated": {
+      "idle": "H_Idle_01",
+      "walk": "H_Walk",
+      "run": "H_Gallop",
+      "other": [
+        "H_Trot",
+        "H_Canter",
+        "H_Sprint",
+        "H_Eat",
+        "H_Drink",
+        "H_Neigh",
+        "H_Idle_02_HeadShake",
+        "H_Idle03_Look",
+        "H_Attack_Back_Legs",
+        "H_Sleep_Loop",
+        "H_Death01",
+        "H_Jump_Forward",
+        "H_Swim_Forward",
+        "H_Walk_Back"
+      ],
+      "walk_speed": 0.99,
+      "run_speed": 5.22
+    },
+    "notes": "A saddle is part of the mesh. 117 clips: walk, trot (~2.3 m/s), canter (~3.5), gallop, sprint (~7.8), turns, strafes, swim, eat, drink, neigh, kick, sleep, death. Model faces sideways; yaw fixes it."
+  },
+  {
+    "asset": "sf:0e780cb5ab6d457198ded7d4e191a03e",
+    "name": "Dairy cow (Holstein)",
+    "category": "animals",
+    "kind": "cow",
+    "tags": [
+      "cow",
+      "cattle",
+      "holstein",
+      "dairy",
+      "farm",
+      "animal"
+    ],
+    "style": "stylized",
+    "height": 1.55,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "Rukh3D",
+    "download_mb": 1,
+    "faces": 9546,
+    "animated": {
+      "idle": "Armature|idle2",
+      "walk": null,
+      "run": null,
+      "other": [
+        "Armature|idle1",
+        "Armature|Attack1",
+        "Armature|Attack2",
+        "Armature|Death"
+      ],
+      "walk_speed": null,
+      "run_speed": null
+    },
+    "notes": "Idle only (two idles: calm, and tail swishing), plus two head-butt attacks and a death: cannot walk, use it standing or grazing in a field. Hand-painted texture, light (1 MB)."
+  },
+  {
+    "asset": "sf:787834f9caa2474d9f1814b807c072d7",
+    "name": "Elk / wapiti bull (realistic)",
+    "category": "animals",
+    "kind": "elk",
+    "tags": [
+      "elk",
+      "wapiti",
+      "deer",
+      "stag",
+      "antlers",
+      "animal",
+      "wild",
+      "forest"
+    ],
+    "style": "realistic",
+    "height": 2.6,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "WildMesh 3D",
+    "download_mb": 8.8,
+    "faces": 7886,
+    "animated": {
+      "idle": "Stand_Breathing_01",
+      "walk": "Walk",
+      "run": "Trot",
+      "other": [
+        "WalkSlow",
+        "Sneak",
+        "Run",
+        "Sprint",
+        "Stand_Eating_01",
+        "Lying_Breathing_01",
+        "SittingSpec_Breathing_01",
+        "JumpStand",
+        "Hit_Stand_L01",
+        "Death_Stand_R01",
+        "Trans_Stand_to_Lying",
+        "Trans_Lying_to_Stand"
+      ],
+      "walk_speed": 1.77,
+      "run_speed": 8.02
+    },
+    "notes": "Height includes the antlers. 53 clips: slow walk, walk, trot, run (~13 m/s), sprint (~18 m/s), turns, eating, lying, sitting, hit, death and transitions."
+  },
+  {
+    "asset": "sf:b6172618aa304473a4cf7b9246c0a218",
+    "name": "Doe / female deer (realistic)",
+    "category": "animals",
+    "kind": "deer",
+    "tags": [
+      "deer",
+      "doe",
+      "hind",
+      "animal",
+      "wild",
+      "forest"
+    ],
+    "style": "realistic",
+    "height": 1.4,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "WildMesh 3D",
+    "download_mb": 7.9,
+    "faces": 5216,
+    "animated": {
+      "idle": "Stand_Breathing_01",
+      "walk": "WalkSlow",
+      "run": "Trot",
+      "other": [
+        "Sneak",
+        "Run",
+        "Sprint",
+        "Stand_Eating_01",
+        "Stand_Idle_02",
+        "Lying_Breathing_01",
+        "SittingSpec_Breathing_01",
+        "JumpStand",
+        "Hit_Stand_L01",
+        "Death_Stand_R01",
+        "Trans_Stand_to_Lying",
+        "Trans_Lying_to_Stand"
+      ],
+      "walk_speed": 0.95,
+      "run_speed": 6.17
+    },
+    "notes": "Same 55-clip set as the elk: slow walk, trot, run (~10 m/s), sprint (~14 m/s), turns, eating, lying, sitting, hit, death. The clip named \"Walk\" is a low crouching walk; WalkSlow is the plain walk."
+  },
+  {
+    "asset": "sf:bffc3c87d2d148ff8533e1cc8a11c9f1",
+    "name": "Brown bear (realistic)",
+    "category": "animals",
+    "kind": "bear",
+    "tags": [
+      "bear",
+      "brown bear",
+      "grizzly",
+      "animal",
+      "wild",
+      "forest",
+      "predator"
+    ],
+    "style": "realistic",
+    "height": 1.4,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "WildMesh 3D",
+    "download_mb": 14,
+    "faces": 7508,
+    "animated": {
+      "idle": "Stand_Breathing_01",
+      "walk": "Walk",
+      "run": "Run",
+      "other": [
+        "WalkSlow",
+        "Trot",
+        "Sprint",
+        "Sneak",
+        "Stand_Idle_01",
+        "Stand_Eating_01",
+        "StandHind_Idle_01",
+        "StandHind_Breathing_01",
+        "Attack_StandAngry_01_High",
+        "Attack_Run_01_AttackF",
+        "Sitting_Idle_01",
+        "Lying_Idle_01",
+        "Hit_Stand_F01",
+        "Death_Stand_R01"
+      ],
+      "walk_speed": 0.81,
+      "run_speed": 6.06
+    },
+    "notes": "On all fours; StandHind_* clips rear up on the hind legs (about 1.7x taller). 81 clips: walk, trot (~3.8 m/s), run (~6 m/s), sprint (~11 m/s), attacks, eating, sitting, lying, hits, deaths."
+  },
+  {
+    "asset": "sf:33ce37106a24493ba4a6a6e2a9433bb6",
+    "name": "Moose (cel-shaded)",
+    "category": "animals",
+    "kind": "moose",
+    "tags": [
+      "moose",
+      "elk",
+      "deer",
+      "antlers",
+      "animal",
+      "wild",
+      "forest",
+      "north"
+    ],
+    "style": "stylized",
+    "height": 2.6,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "WildMesh 3D",
+    "download_mb": 7.3,
+    "faces": 6394,
+    "animated": {
+      "idle": "Stand_Breathing_01",
+      "walk": "WalkSlow",
+      "run": "Trot",
+      "other": [
+        "Walk",
+        "Sneak",
+        "Run",
+        "Sprint",
+        "Stand_Idle_02",
+        "Stand_Eating_01",
+        "Lying_Breathing_01",
+        "SittingSpec_Breathing_01",
+        "JumpStand",
+        "Hit_Stand_L01",
+        "Death_Stand_R01",
+        "Trans_Stand_to_Lying",
+        "Trans_Lying_to_Stand"
+      ],
+      "walk_speed": 1.33,
+      "run_speed": 8.63
+    },
+    "notes": "Painted cel-shading textures (reads stylized next to photo-real models). Height includes the antlers. 55 clips: slow walk, walk, trot, run, sprint, turns, eating, lying, sitting, hit, death."
+  },
+  {
+    "asset": "sf:f798cc7ee1214ddcb3417329636c4433",
+    "name": "Red deer stag (cel-shaded)",
+    "category": "animals",
+    "kind": "deer",
+    "tags": [
+      "deer",
+      "stag",
+      "buck",
+      "antlers",
+      "animal",
+      "wild",
+      "forest"
+    ],
+    "style": "stylized",
+    "height": 1.8,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "WildMesh 3D",
+    "download_mb": 7,
+    "faces": 7948,
+    "animated": {
+      "idle": "Stand_Breathing_01",
+      "walk": "Walk",
+      "run": "Trot",
+      "other": [
+        "WalkSlow",
+        "Sneak",
+        "Run",
+        "Sprint",
+        "Stand_Idle_02",
+        "Stand_Eating_01",
+        "Lying_Breathing_01",
+        "SittingSpec_Breathing_01",
+        "JumpStand",
+        "Hit_Stand_L01",
+        "Death_Stand_R01",
+        "Trans_Stand_to_Lying",
+        "Trans_Lying_to_Stand"
+      ],
+      "walk_speed": 1.31,
+      "run_speed": 5.92
+    },
+    "notes": "Painted cel-shading textures. Height includes the antlers. 55 clips: slow walk, walk, trot, run (~10 m/s), sprint, turns, eating, lying, sitting, hit, death. Pairs with the realistic doe."
+  },
+  {
+    "asset": "sf:3883b063fa004210a72198f7dd9bfec7",
+    "name": "Red fox (low poly, walking)",
+    "category": "animals",
+    "kind": "fox",
+    "tags": [
+      "fox",
+      "red fox",
+      "animal",
+      "wild",
+      "forest",
+      "canine"
+    ],
+    "style": "lowpoly",
+    "height": 0.45,
+    "yaw": 180,
+    "license": "CC-BY-4.0",
+    "author": "tiikeri",
+    "download_mb": 0.7,
+    "faces": 1632,
+    "animated": {
+      "idle": null,
+      "walk": "Scene",
+      "run": null,
+      "other": [],
+      "walk_speed": 0.4,
+      "run_speed": null
+    },
+    "notes": "Flat-colour low poly. Only clip is a walk cycle (\"Scene\", ~0.4 m/s at this size); standing still holds a frame of the walk. Modelled facing backwards: yaw 180 fixes it."
+  },
+  {
+    "asset": "sf:229ba6ba0d1e4811ab89382f74601e16",
+    "name": "Deer (low poly, walking)",
+    "category": "animals",
+    "kind": "deer",
+    "tags": [
+      "deer",
+      "doe",
+      "animal",
+      "wild",
+      "forest"
+    ],
+    "style": "lowpoly",
+    "height": 1.5,
+    "yaw": -90,
+    "license": "CC-BY-4.0",
+    "author": "LostBoyz2078",
+    "download_mb": 0.9,
+    "faces": 2920,
+    "animated": {
+      "idle": null,
+      "walk": "GltfAnimation 0",
+      "run": null,
+      "other": [],
+      "walk_speed": 0.67,
+      "run_speed": null
+    },
+    "notes": "Only clip is a walk cycle (\"GltfAnimation 0\", ~0.7 m/s); standing still holds a frame of the walk. Modelled facing sideways: yaw -90 fixes it. Prefer the realistic doe when idle/run are needed."
+  },
+  {
+    "asset": "sf:9fb509d207d744babeb5d87a486f7de1",
+    "name": "Nightmare creature (horror monster)",
+    "category": "animals",
+    "kind": "monster",
+    "tags": [
+      "monster",
+      "creature",
+      "horror",
+      "beast",
+      "fantasy",
+      "enemy"
+    ],
+    "style": "realistic",
+    "height": 1.4,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "Mr.Prizz",
+    "download_mb": 7.7,
+    "faces": 6718,
+    "animated": {
+      "idle": "Creature_armature|battle_idle",
+      "walk": "Creature_armature|walk",
+      "run": "Creature_armature|Run",
+      "other": [
+        "Creature_armature|attack_1",
+        "Creature_armature|attack_2",
+        "Creature_armature|attack_3",
+        "Creature_armature|bite",
+        "Creature_armature|roar",
+        "Creature_armature|defence",
+        "Creature_armature|jump",
+        "Creature_armature|crawl",
+        "Creature_armature|eating",
+        "Creature_armature|hit_1",
+        "Creature_armature|death_1"
+      ],
+      "walk_speed": 1.26,
+      "run_speed": 5.95
+    },
+    "notes": "Height is measured in its crouched \"idle\" pose (the default); standing in battle_idle it is about 2.2 m tall. Full set plus attacks, bite, roar, crawl, death."
+  },
+  {
+    "asset": "sf:78f809b98bbe426e94d4024dc894b206",
+    "name": "Flying dragon with rider",
+    "category": "animals",
+    "kind": "dragon",
+    "tags": [
+      "dragon",
+      "flying",
+      "rider",
+      "fantasy",
+      "creature",
+      "wings"
+    ],
+    "style": "stylized",
+    "height": 4,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "NORBERTO-3D",
+    "download_mb": 9,
+    "faces": 7452,
+    "animated": {
+      "idle": null,
+      "walk": null,
+      "run": null,
+      "other": [],
+      "walk_speed": null,
+      "run_speed": null,
+      "ambient": "Object_0"
+    },
+    "notes": "No skeleton: one 1.7 s node-animated flying loop (\"Object_0\", wings beat). An armoured rider with an axe is part of the model. Wingspan about 2.6x its height. For the sky only."
+  },
+  {
+    "asset": "sf:8fb150270adb45aa9653e857f3fa351b",
+    "name": "Eagle (flying)",
+    "category": "animals",
+    "kind": "bird",
+    "tags": [
+      "eagle",
+      "bird",
+      "flying",
+      "raptor",
+      "bird of prey",
+      "sky"
+    ],
+    "style": "realistic",
+    "height": 0.9,
+    "yaw": 0,
+    "license": "CC-BY-4.0",
+    "author": "Asim3d",
+    "download_mb": 3.3,
+    "faces": 3858,
+    "animated": {
+      "idle": null,
+      "walk": null,
+      "run": null,
+      "other": [],
+      "walk_speed": null,
+      "run_speed": null,
+      "ambient": "motion4"
+    },
+    "notes": "One 8.7 s flying loop (\"motion4\"): about 13 wing beats with glides. Height is with wings raised; wingspan about 1.9x the height. For the sky only."
+  },
+  {
+    "asset": "sf:b48b9fefedfc4ec2991935f99b89b5e3",
+    "name": "Lupe Goat",
+    "category": "animals",
+    "kind": "goat",
+    "tags": [
+      "goat",
+      "animal",
+      "lupe"
+    ],
+    "style": "realistic",
+    "height": 1,
+    "license": "CC-BY-4.0",
+    "author": "jackiebatteau",
+    "download_mb": 1.9,
+    "faces": 5608,
+    "animated": {
+      "own_clips": [
+        "Idle_Stage1_Lupe",
+        "Idle_Stage2_Lupe_0-30",
+        "Idle_Stage3_Lupe_0-180",
+        "Voimit_Min_Lupe",
+        "Voimit_Max_1_Lupe",
+        "Voimit_Max_2_Lupe",
+        "Voimit_Max_3_Lupe",
+        "Menu_Sucking_Lupe",
+        "Menu_Vomit_Lupe",
+        "Match_Lupe_0-19",
+        "Target_Complete_Lupe"
+      ]
+    },
+    "notes": "11 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:dfdefe7cb9364b2aa2988321c79db1a9",
+    "name": "Sheep anim",
+    "category": "animals",
+    "kind": "sheep",
+    "tags": [
+      "sheep",
+      "animal",
+      "anim"
+    ],
+    "style": "realistic",
+    "height": 1.05,
+    "license": "CC-BY-4.0",
+    "author": "blam",
+    "download_mb": 0.4,
+    "faces": 576,
+    "animated": {
+      "own_clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Run_Jump",
+        "Rest",
+        "Eat_Drink",
+        "Death"
+      ]
+    },
+    "notes": "7 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:6e3b93c078114c52bfe4cfa08b9843eb",
+    "name": "Chicken - rigged",
+    "category": "animals",
+    "kind": "chicken",
+    "tags": [
+      "chicken",
+      "animal"
+    ],
+    "style": "realistic",
+    "height": 0.45,
+    "license": "CC-BY-4.0",
+    "author": "Maf'j Alvarez",
+    "download_mb": 0.3,
+    "faces": 736,
+    "animated": {
+      "own_clips": [
+        "chicken-rig|idle",
+        "chicken-rig|pecking",
+        "chicken-rig|rest",
+        "chicken-rig|sitting-down",
+        "chicken-rig|sitting-idle",
+        "chicken-rig|standing-up",
+        "chicken-rig|walking"
+      ]
+    },
+    "notes": "6 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:783fcb78b55b4394a212c2b6392e1113",
+    "name": "Tuxedo Cat Animated 2.0",
+    "category": "animals",
+    "kind": "cat",
+    "tags": [
+      "cat",
+      "animal",
+      "tuxedo"
+    ],
+    "style": "realistic",
+    "height": 0.32,
+    "license": "CC-BY-4.0",
+    "author": "DreamNoms",
+    "download_mb": 0.6,
+    "faces": 6376,
+    "animated": {
+      "own_clips": [
+        "IdleNorm",
+        "WalkCycle",
+        "IdleTailSwoosh",
+        "SitDown",
+        "IdleSit",
+        "StandUp"
+      ]
+    },
+    "notes": "6 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:d1ca14c1befe47c8a4686d2f64c82f45",
+    "name": "Low-Poly Horse",
+    "category": "animals",
+    "kind": "horse",
+    "tags": [
+      "horse",
+      "animal"
+    ],
+    "style": "lowpoly",
+    "height": 2.1,
+    "license": "CC-BY-4.0",
+    "author": "antemeossa",
+    "download_mb": 0.9,
+    "faces": 3902,
+    "animated": {
+      "own_clips": [
+        "Armature|ArmatureAction",
+        "Armature|Run",
+        "Armature|Run_Left",
+        "Armature|Run_Right",
+        "Armature|Run_To_Stop",
+        "Armature|Walk",
+        "Armature|Walk_Left",
+        "Armature|Walk_Right"
+      ]
+    },
+    "notes": "8 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:371dea88d7e04a76af5763f2a36866bc",
+    "name": "Low poly fox by PixelMannen (Animated)",
+    "category": "animals",
+    "kind": "fox",
+    "tags": [
+      "fox",
+      "animal",
+      "pixelmannen"
+    ],
+    "style": "lowpoly",
+    "height": 0.5,
+    "license": "CC-BY-4.0",
+    "author": "tomkranis",
+    "download_mb": 1.1,
+    "faces": 576,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:c6baa6970e724c6a97d5e1ecb8823179",
+    "name": "Low Poly wolf",
+    "category": "animals",
+    "kind": "wolf",
+    "tags": [
+      "wolf",
+      "animal"
+    ],
+    "style": "lowpoly",
+    "height": 0.9,
+    "license": "CC-BY-4.0",
+    "author": "manoeldarochadeoliveira",
+    "download_mb": 2.6,
+    "faces": 3880,
+    "animated": {
+      "own_clips": [
+        "wolf_rig|running",
+        "wolf_rig|fallen",
+        "wolf_rig|idle",
+        "wolf_rig|idle2",
+        "wolf_rig|sniffing"
+      ]
+    },
+    "notes": "5 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:dcf4d25f535347b1bfb859c659314bde",
+    "name": "Low-poly animated rabbit",
+    "category": "animals",
+    "kind": "rabbit",
+    "tags": [
+      "rabbit",
+      "animal"
+    ],
+    "style": "lowpoly",
+    "height": 0.3,
+    "license": "CC-BY-4.0",
+    "author": "Pneshik",
+    "download_mb": 0.4,
+    "faces": 856,
+    "animated": {
+      "own_clips": [
+        "Arm_rabbit|dead",
+        "Arm_rabbit|eat",
+        "Arm_rabbit|idle_1",
+        "Arm_rabbit|run",
+        "Arm_rabbit|walk"
+      ]
+    },
+    "notes": "5 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:48aa6036042d44afad6db44f4a45a319",
+    "name": "Feral Pig animation",
+    "category": "animals",
+    "kind": "pig",
+    "tags": [
+      "pig",
+      "animal",
+      "feral",
+      "animation"
+    ],
+    "style": "realistic",
+    "height": 0.9,
+    "license": "CC-BY-4.0",
+    "author": "blam",
+    "download_mb": 0.4,
+    "faces": 1067,
+    "animated": {
+      "own_clips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Bite"
+      ]
+    },
+    "notes": "4 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:30203bf39e5145f19c79e83c550139d3",
+    "name": "Bird: White Eagle Animation Fast Fly",
+    "category": "animals",
+    "kind": "bird",
+    "tags": [
+      "bird",
+      "animal",
+      "white",
+      "eagle",
+      "animation",
+      "fast",
+      "fly"
+    ],
+    "style": "realistic",
+    "height": 0.4,
+    "license": "CC-BY-4.0",
+    "author": "GremorySaiyan",
+    "download_mb": 0.9,
+    "faces": 3128,
+    "animated": {
+      "own_clips": [
+        "CINEMA_4D_Principal"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:9e59070815fe451d93398e2ebdb9bb92",
+    "name": "African penguin (Spheniscus demersus) Lo",
+    "category": "animals",
+    "kind": "penguin",
+    "tags": [
+      "penguin",
+      "animal",
+      "african",
+      "spheniscus",
+      "demersus",
+      "lo"
+    ],
+    "style": "realistic",
+    "height": 0.6,
+    "license": "CC-BY-4.0",
+    "author": "Major",
+    "download_mb": 5,
+    "faces": 4124,
+    "animated": {
+      "own_clips": [
+        "Bray",
+        "Idle",
+        "Penguin swim",
+        "Preen",
+        "Shake",
+        "Sit1",
+        "Sleep",
+        "Walk"
+      ]
+    },
+    "notes": "8 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:0ae92a30d2c242069acd61ed432f6c32",
+    "name": "Skeleton Dragon",
+    "category": "animals",
+    "kind": "dragon",
+    "tags": [
+      "dragon",
+      "animal",
+      "skeleton"
+    ],
+    "style": "realistic",
+    "height": 4,
+    "license": "CC-BY-4.0",
+    "author": "LivindorCreation",
+    "download_mb": 8.6,
+    "faces": 7993,
+    "animated": {
+      "own_clips": [
+        "winidle",
+        "winstart",
+        "winover",
+        "stunhurtbig",
+        "stunhurtsmall",
+        "stunidle",
+        "stunstart",
+        "attack_4",
+        "attack_2",
+        "cast_1",
+        "attack_5",
+        "soar",
+        "attack_3",
+        "hurtbig",
+        "hurtsmall",
+        "dead",
+        "born",
+        "travelrun",
+        "travelpettyidle",
+        "travelmove",
+        "travelidle",
+        "stunover",
+        "pettyidle"
+      ]
+    },
+    "notes": "23 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:289e7db66cfa45fbbe7624b8f48f6c8c",
+    "name": "Bird: Sparrow - Quirky Series",
+    "category": "animals",
+    "kind": "bird",
+    "tags": [
+      "bird",
+      "animal",
+      "sparrow",
+      "quirky",
+      "series"
+    ],
+    "style": "realistic",
+    "height": 0.4,
+    "license": "CC-BY-4.0",
+    "author": "Omabuarts Studio",
+    "download_mb": 0.4,
+    "faces": 2006,
+    "animated": {
+      "own_clips": [
+        "Idle_A",
+        "Idle_B",
+        "Idle_C",
+        "Attack",
+        "Bounce",
+        "Clicked",
+        "Death",
+        "Eat",
+        "Fear",
+        "Fly",
+        "Hit",
+        "Jump",
+        "Roll",
+        "Run",
+        "Sit",
+        "Spin",
+        "Swim",
+        "Walk"
+      ]
+    },
+    "notes": "18 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:f7e2e4858f2f438aa2832566220199f4",
+    "name": "Koi Fish",
+    "category": "animals",
+    "kind": "fish",
+    "tags": [
+      "fish",
+      "animal",
+      "koi"
+    ],
+    "style": "realistic",
+    "height": 0.25,
+    "license": "CC-BY-4.0",
+    "author": "lesliestowe",
+    "download_mb": 0.6,
+    "faces": 632,
+    "animated": {
+      "own_clips": [
+        "mill",
+        "swim",
+        "dart",
+        "feed",
+        "turn left",
+        "turn right"
+      ]
+    },
+    "notes": "6 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:32140107f68144698ecfd621c12e5fd6",
+    "name": "Cow: Angus Bull",
+    "category": "animals",
+    "kind": "cow",
+    "tags": [
+      "cow",
+      "animal",
+      "angus",
+      "bull"
+    ],
+    "style": "realistic",
+    "height": 1.6,
+    "license": "CC-BY-4.0",
+    "author": "jackiebatteau",
+    "download_mb": 1.3,
+    "faces": 5131,
+    "animated": {
+      "own_clips": [
+        "Idle_Stage1_Angus_0-160",
+        "Idle_Stage3_Angus_0-210",
+        "Idle_stage2_Angus_0-30",
+        "Match_Angus_HEAD",
+        "Target_Complete_Angus_HEAD"
+      ]
+    },
+    "notes": "5 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:83358848ab0b4b7c8cbbe9d6b0860468",
+    "name": "Pig",
+    "category": "animals",
+    "kind": "pig",
+    "tags": [
+      "pig",
+      "animal"
+    ],
+    "style": "realistic",
+    "height": 0.9,
+    "license": "CC-BY-4.0",
+    "author": "Nicole Harris",
+    "download_mb": 1.8,
+    "faces": 16938,
+    "animated": {
+      "own_clips": [
+        "Pig_Idle"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:39f97fe58f0b47ce80b6e02814001dd7",
+    "name": "Fox",
+    "category": "animals",
+    "kind": "fox",
+    "tags": [
+      "fox",
+      "animal"
+    ],
+    "style": "realistic",
+    "height": 0.5,
+    "license": "CC-BY-4.0",
+    "author": "pxltiger",
+    "download_mb": 5.3,
+    "faces": 3450,
+    "animated": {
+      "own_clips": [
+        "Fox_Attack_Paws",
+        "Fox_Attack_Tail",
+        "Fox_Falling",
+        "Fox_Falling_Left",
+        "Fox_Idle",
+        "Fox_Jump",
+        "Fox_Jump_InAir",
+        "Fox_Jump_Pivot_InPlace",
+        "Fox_Run",
+        "Fox_Run_InPlace",
+        "Fox_Run_Left",
+        "Fox_Run_Left_InPlace",
+        "Fox_Run_Right",
+        "Fox_Run_Right_InPlace",
+        "Fox_Sit1",
+        "Fox_Sit2_Idle",
+        "Fox_Sit3_StandUp",
+        "Fox_Sit_Idle_Break",
+        "Fox_Sit_No",
+        "Fox_Sit_Yes",
+        "Fox_Somersault",
+        "Fox_Somersault_InPlace",
+        "Fox_Walk",
+        "Fox_Walk_Back"
+      ]
+    },
+    "notes": "30 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:5d55506494e5460eaadf04370e07cd5c",
+    "name": "Animated Wolf Scene",
+    "category": "animals",
+    "kind": "wolf",
+    "tags": [
+      "wolf",
+      "animal",
+      "scene"
+    ],
+    "style": "realistic",
+    "height": 0.9,
+    "license": "CC-BY-4.0",
+    "author": "Roo",
+    "download_mb": 1.9,
+    "faces": 11776,
+    "animated": {
+      "own_clips": [
+        "Wolf_seat_",
+        "Wolf_creep_cycle",
+        "Wolf_Run_Cycle_",
+        "Wolf_Idle_",
+        "000",
+        "Wolf_Walk_cycle_"
+      ]
+    },
+    "notes": "6 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:30e7851e9ab14d51aff4bcd7d93836bb",
+    "name": "Boar",
+    "category": "animals",
+    "kind": "boar",
+    "tags": [
+      "boar",
+      "animal"
+    ],
+    "style": "realistic",
+    "height": 0.95,
+    "license": "CC-BY-4.0",
+    "author": "anru97580",
+    "download_mb": 1.3,
+    "faces": 2226,
+    "animated": {
+      "own_clips": [
+        "idle",
+        "run",
+        "getHit",
+        "die",
+        "attack1"
+      ]
+    },
+    "notes": "5 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:52f474b46b8e4dbb86564eeeb918a61d",
+    "name": "Deer: Stag",
+    "category": "animals",
+    "kind": "deer",
+    "tags": [
+      "deer",
+      "animal",
+      "stag"
+    ],
+    "style": "realistic",
+    "height": 1.8,
+    "license": "CC-BY-4.0",
+    "author": "anru97580",
+    "download_mb": 1,
+    "faces": 2266,
+    "animated": {
+      "own_clips": [
+        "idle",
+        "death",
+        "getHit",
+        "hornAttack1",
+        "run"
+      ]
+    },
+    "notes": "5 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:62416ff46cef45599c51dc9bc0b83b43",
+    "name": "Black Cat PSX",
+    "category": "animals",
+    "kind": "cat",
+    "tags": [
+      "cat",
+      "animal",
+      "black",
+      "psx"
+    ],
+    "style": "realistic",
+    "height": 0.32,
+    "license": "CC-BY-4.0",
+    "author": "Bonvikt",
+    "download_mb": 0.2,
+    "faces": 466,
+    "animated": {
+      "own_clips": [
+        "IdleAnim",
+        "SpookedPose",
+        "StretchingPose",
+        "SittingPose"
+      ]
+    },
+    "notes": "4 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:db8fe38f93cb48e7a5c9df446a105f7a",
+    "name": "Toon Horse with Saddle (Rigged, Animated",
+    "category": "animals",
+    "kind": "horse",
+    "tags": [
+      "horse",
+      "animal",
+      "toon",
+      "saddle"
+    ],
+    "style": "lowpoly",
+    "height": 2.1,
+    "license": "CC-BY-4.0",
+    "author": "flairetic",
+    "download_mb": 0.6,
+    "faces": 4036,
+    "animated": {
+      "own_clips": [
+        "Walk",
+        "Trot",
+        "Gallop",
+        "Rest"
+      ]
+    },
+    "notes": "4 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:02ffc550ed644f849d47d02d4b13a960",
+    "name": "Chicken: Handpainted Rooster",
+    "category": "animals",
+    "kind": "chicken",
+    "tags": [
+      "chicken",
+      "animal",
+      "handpainted",
+      "rooster"
+    ],
+    "style": "realistic",
+    "height": 0.45,
+    "license": "CC-BY-4.0",
+    "author": "Rukh3D",
+    "download_mb": 1.7,
+    "faces": 2367,
+    "animated": {
+      "own_clips": [
+        "chik|chikWalk",
+        "chik|chikRun",
+        "chik|eat"
+      ]
+    },
+    "notes": "3 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:415584bc3224484fba20a482592e2157",
+    "name": "Duck: Duck_Walk (Free)",
+    "category": "animals",
+    "kind": "duck",
+    "tags": [
+      "duck",
+      "animal",
+      "walk"
+    ],
+    "style": "realistic",
+    "height": 0.4,
+    "license": "CC-BY-4.0",
+    "author": "Nyilonelycompany",
+    "download_mb": 2.5,
+    "faces": 20828,
+    "animated": {
+      "own_clips": [
+        "walk"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:6b91be2a28fb4404a2d57d5ca98bd4dc",
+    "name": "Dove Bird Rigged",
+    "category": "animals",
+    "kind": "bird",
+    "tags": [
+      "bird",
+      "animal",
+      "dove"
+    ],
+    "style": "realistic",
+    "height": 0.4,
+    "license": "CC-BY-4.0",
+    "author": "FourthGreen",
+    "download_mb": 1.1,
+    "faces": 2462,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:797d27b68af3453e865149435df6aa30",
+    "name": "Animated Bird, Pigeon",
+    "category": "animals",
+    "kind": "bird",
+    "tags": [
+      "bird",
+      "animal",
+      "pigeon"
+    ],
+    "style": "realistic",
+    "height": 0.4,
+    "license": "CC-BY-4.0",
+    "author": "dudecon",
+    "download_mb": 2.8,
+    "faces": 710,
+    "animated": {
+      "own_clips": [
+        "BirdRig|Flapping",
+        "BirdRig|Gliding",
+        "BirdRig|Landing",
+        "BirdRig|Standing Idle",
+        "BirdRig|Takeoff"
+      ]
+    },
+    "notes": "5 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:dc42ffc81c86480e9e7f7752fa134174",
+    "name": "Bird: Seagull",
+    "category": "animals",
+    "kind": "bird",
+    "tags": [
+      "bird",
+      "animal",
+      "seagull"
+    ],
+    "style": "realistic",
+    "height": 0.4,
+    "license": "CC-BY-4.0",
+    "author": "Dayvable",
+    "download_mb": 0.5,
+    "faces": 4352,
+    "animated": {
+      "own_clips": [
+        "ArmatureAction.006"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:99ed138bb3d64d67bc9ddc1400b211a9",
+    "name": "Bird: American Crow V1",
+    "category": "animals",
+    "kind": "bird",
+    "tags": [
+      "bird",
+      "animal",
+      "american",
+      "crow",
+      "v1"
+    ],
+    "style": "realistic",
+    "height": 0.4,
+    "license": "CC-BY-4.0",
+    "author": "warrenblyth",
+    "download_mb": 3.3,
+    "faces": 878,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:50b7659bcd4a4ca7b123a50618840332",
+    "name": "Stylized Shark",
+    "category": "animals",
+    "kind": "shark",
+    "tags": [
+      "shark",
+      "animal",
+      "stylized"
+    ],
+    "style": "lowpoly",
+    "height": 1.5,
+    "license": "CC-BY-4.0",
+    "author": "kasperromer",
+    "download_mb": 0.7,
+    "faces": 3182,
+    "animated": {
+      "own_clips": [
+        "Swim",
+        "Bite",
+        "Swim Right",
+        "Swim Lef",
+        "Idle"
+      ]
+    },
+    "notes": "5 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:63b680d7e58f463a9868ed7bf163094a",
+    "name": "Orca: Killer Whale",
+    "category": "animals",
+    "kind": "orca",
+    "tags": [
+      "orca",
+      "animal",
+      "killer",
+      "whale"
+    ],
+    "style": "realistic",
+    "height": 2,
+    "license": "CC-BY-4.0",
+    "author": "Trouvaille",
+    "download_mb": 0.5,
+    "faces": 3072,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:b621ec8894734bc79c04338edff3cd0d",
+    "name": "Game-Ready dolphin (Swimming)",
+    "category": "animals",
+    "kind": "dolphin",
+    "tags": [
+      "dolphin",
+      "animal",
+      "game",
+      "ready",
+      "swimming"
+    ],
+    "style": "realistic",
+    "height": 0.9,
+    "license": "CC-BY-4.0",
+    "author": "Allie2k",
+    "download_mb": 1.5,
+    "faces": 1416,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:7984cdf86d6946ca8e13f94a5ad5b33c",
+    "name": "Humpback Whale",
+    "category": "animals",
+    "kind": "whale",
+    "tags": [
+      "whale",
+      "animal",
+      "humpback"
+    ],
+    "style": "realistic",
+    "height": 3.5,
+    "license": "CC-BY-4.0",
+    "author": "Bohdan Lvov",
+    "download_mb": 3.7,
+    "faces": 2414,
+    "animated": {
+      "own_clips": [
+        "Armature|ArmatureAction"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:38ac0d91213d447eb3366f615298ce8f",
+    "name": "Crystal Jellyfish (Leptomedusae)",
+    "category": "animals",
+    "kind": "jellyfish",
+    "tags": [
+      "jellyfish",
+      "animal",
+      "crystal",
+      "leptomedusae"
+    ],
+    "style": "realistic",
+    "height": 0.5,
+    "license": "CC-BY-4.0",
+    "author": "n-",
+    "download_mb": 1.9,
+    "faces": 10388,
+    "animated": {
+      "own_clips": [
+        "200"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:451892c9c18c4d74bf893bea8b626b02",
+    "name": "Whale Shark Fantasy",
+    "category": "animals",
+    "kind": "shark",
+    "tags": [
+      "shark",
+      "animal",
+      "whale",
+      "fantasy"
+    ],
+    "style": "realistic",
+    "height": 1.5,
+    "license": "CC-BY-4.0",
+    "author": "Alenzo",
+    "download_mb": 2.4,
+    "faces": 4918,
+    "animated": {
+      "own_clips": [
+        "Swimming",
+        "Swimming_L",
+        "Swimming_R",
+        "Swimming_U",
+        "Swimming_D",
+        "Idle"
+      ]
+    },
+    "notes": "6 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:71f86ae0a1c148a69fe3327397fff5ee",
+    "name": "Animated Flying Fluttering Butterfly Loo",
+    "category": "animals",
+    "kind": "butterfly",
+    "tags": [
+      "butterfly",
+      "animal",
+      "flying",
+      "fluttering",
+      "loo"
+    ],
+    "style": "realistic",
+    "height": 0.08,
+    "license": "CC-BY-4.0",
+    "author": "Roberto Domínguez",
+    "download_mb": 3.1,
+    "faces": 9356,
+    "animated": {
+      "own_clips": [
+        "take_off_and_land",
+        "idle",
+        "hover"
+      ]
+    },
+    "notes": "3 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:9e1bcd17aa0f441fbf204fdfc7b8d8f7",
+    "name": "Magic Forest Dragon",
+    "category": "animals",
+    "kind": "dragon",
+    "tags": [
+      "dragon",
+      "animal",
+      "magic",
+      "forest"
+    ],
+    "style": "realistic",
+    "height": 4,
+    "license": "CC-BY-4.0",
+    "author": "LivindorCreation",
+    "download_mb": 12.4,
+    "faces": 8040,
+    "animated": {
+      "own_clips": [
+        "idle",
+        "Down",
+        "pettyidle",
+        "Roar",
+        "travelidle",
+        "travelmove",
+        "travelpettyidle",
+        "travelrun",
+        "winover",
+        "born",
+        "dead",
+        "hurtsmall",
+        "hurtbig",
+        "attack_1",
+        "attack_2",
+        "attack_3",
+        "cast_1",
+        "attack_5",
+        "stunstart",
+        "stunidle",
+        "stunhurtsmall",
+        "stunhurtbig",
+        "stunover",
+        "winidle"
+      ]
+    },
+    "notes": "25 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:8f1744af7b0847a2aabe3df90be802f0",
+    "name": "Dinosaur: PBR Velociraptor (Animated)",
+    "category": "animals",
+    "kind": "dinosaur",
+    "tags": [
+      "dinosaur",
+      "animal",
+      "pbr",
+      "velociraptor"
+    ],
+    "style": "realistic",
+    "height": 1.6,
+    "license": "CC-BY-4.0",
+    "author": "Ferocious Industries",
+    "download_mb": 16.6,
+    "faces": 15098,
+    "animated": {
+      "own_clips": [
+        "Sniff",
+        "Eat Prey",
+        "Drink",
+        "Call_Alert",
+        "Go to Sleep",
+        "Sleep_Loop",
+        "Wake From Sleep",
+        "Idle_01",
+        "Idle_02",
+        "Roar_01",
+        "Roar_02",
+        "Roar_03",
+        "Bite_01",
+        "Bite_02",
+        "Leap_01",
+        "Leap_02",
+        "Tackle",
+        "Hurt_01",
+        "Hurt_02",
+        "Knocked Down",
+        "Death_01",
+        "Death_02",
+        "Walk",
+        "Jog"
+      ]
+    },
+    "notes": "26 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:e8c6a0ce29e142078d63f8871b943953",
+    "name": "Rock Monster",
+    "category": "animals",
+    "kind": "monster",
+    "tags": [
+      "monster",
+      "animal",
+      "rock"
+    ],
+    "style": "realistic",
+    "height": 2,
+    "license": "CC-BY-4.0",
+    "author": "elarix",
+    "download_mb": 4.8,
+    "faces": 2174,
+    "animated": {
+      "own_clips": [
+        "idle",
+        "walk",
+        "jump",
+        "attack",
+        "Death"
+      ]
+    },
+    "notes": "5 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:ed23ab8edd2641bfbda34d8e03a5e686",
+    "name": "monster spider",
+    "category": "animals",
+    "kind": "monster",
+    "tags": [
+      "monster",
+      "animal",
+      "spider"
+    ],
+    "style": "realistic",
+    "height": 2,
+    "license": "CC-BY-4.0",
+    "author": "aziz",
+    "download_mb": 4.1,
+    "faces": 60819,
+    "animated": {
+      "own_clips": [
+        "Armature.001Action",
+        "Armature.006|mixamo.com|Layer0",
+        "Armature|mixamo.com|Layer0"
+      ]
+    },
+    "notes": "3 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:5563066315694125b741901681d387c5",
+    "name": "Worm Monster",
+    "category": "animals",
+    "kind": "monster",
+    "tags": [
+      "monster",
+      "animal",
+      "worm"
+    ],
+    "style": "realistic",
+    "height": 2,
+    "license": "CC-BY-4.0",
+    "author": "CR!STALLL",
+    "download_mb": 1,
+    "faces": 1886,
+    "animated": {
+      "own_clips": [
+        "Idle",
+        "ATTACK",
+        "RUN",
+        "WALK",
+        "DEATH",
+        "WOUND_1",
+        "WOUND_2",
+        "WOUND_3"
+      ]
+    },
+    "notes": "8 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:cfe2c0015d284edd9d826a4e266080e2",
+    "name": "Monster: Zombie Dog animation",
+    "category": "animals",
+    "kind": "monster",
+    "tags": [
+      "monster",
+      "animal",
+      "zombie",
+      "dog",
+      "animation"
+    ],
+    "style": "realistic",
+    "height": 2,
+    "license": "CC-BY-4.0",
+    "author": "blam",
+    "download_mb": 1.3,
+    "faces": 4376,
+    "animated": {
+      "own_clips": [
+        "idle",
+        "walk",
+        "run",
+        "attack 3",
+        "hit 2",
+        "Jump Edit"
+      ]
+    },
+    "notes": "6 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:b1729b1b764c44a3a279b5b0bbd5cb59",
+    "name": "Polar Bear (Low_Ploy)",
+    "category": "animals",
+    "kind": "bear",
+    "tags": [
+      "bear",
+      "animal",
+      "polar",
+      "ploy"
+    ],
+    "style": "realistic",
+    "height": 1.4,
+    "license": "CC-BY-4.0",
+    "author": "planeta-elefante",
+    "download_mb": 1.3,
+    "faces": 722,
+    "animated": {
+      "own_clips": [
+        "Polar_Bear_Idle",
+        "Polar_Bear_StandUp",
+        "Polar_Bear_Run",
+        "Polar_Bear_Death",
+        "Polar_Bear_Walk",
+        "Polar_Bear_StandUp_Attack"
+      ]
+    },
+    "notes": "6 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:284412021a4c42879b894271c0bcc634",
+    "name": "Low poly rabbit",
+    "category": "animals",
+    "kind": "rabbit",
+    "tags": [
+      "rabbit",
+      "animal"
+    ],
+    "style": "lowpoly",
+    "height": 0.3,
+    "license": "CC-BY-4.0",
+    "author": "Tin3D",
+    "download_mb": 0.3,
+    "faces": 502,
+    "animated": {
+      "own_clips": [
+        "Armature.001|Die",
+        "Armature.001|Idle",
+        "Armature.001|Run"
+      ]
+    },
+    "notes": "3 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:10f51e5c1bd9477e906526c8aec5b91e",
+    "name": "fantasy cow animation",
+    "category": "animals",
+    "kind": "cow",
+    "tags": [
+      "cow",
+      "animal",
+      "fantasy",
+      "animation"
+    ],
+    "style": "realistic",
+    "height": 1.6,
+    "license": "CC-BY-4.0",
+    "author": "blam",
+    "download_mb": 1.4,
+    "faces": 9248,
+    "animated": {
+      "own_clips": [
+        "idle",
+        "walk",
+        "run",
+        "hit",
+        "Death"
+      ]
+    },
+    "notes": "5 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:93282f1058bf4c35a06be5886a7c800c",
+    "name": "Cow: Bull",
+    "category": "animals",
+    "kind": "cow",
+    "tags": [
+      "cow",
+      "animal",
+      "bull"
+    ],
+    "style": "realistic",
+    "height": 1.6,
+    "license": "CC-BY-4.0",
+    "author": "planeta-elefante",
+    "download_mb": 1.4,
+    "faces": 4204,
+    "animated": {
+      "own_clips": [
+        "Take 001",
+        "Take 001_1",
+        "Take 001_2",
+        "Take 001_3",
+        "Take 001_4"
+      ]
+    },
+    "notes": "5 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:3dc546714dac4f8abc7728e7fb825844",
+    "name": "horse lowpoly",
+    "category": "animals",
+    "kind": "horse",
+    "tags": [
+      "horse",
+      "animal",
+      "lowpoly"
+    ],
+    "style": "lowpoly",
+    "height": 2.1,
+    "license": "CC-BY-4.0",
+    "author": "Paleo Modelist",
+    "download_mb": 3.7,
+    "faces": 7920,
+    "animated": {
+      "own_clips": [
+        "Action",
+        "Action.001",
+        "rigAction"
+      ]
+    },
+    "notes": "3 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:17a2a56e1ea04288895d17075442b305",
+    "name": "Chicken walkcycle",
+    "category": "animals",
+    "kind": "chicken",
+    "tags": [
+      "chicken",
+      "animal",
+      "walkcycle"
+    ],
+    "style": "realistic",
+    "height": 0.45,
+    "license": "CC-BY-4.0",
+    "author": "Kwin Heikoop",
+    "download_mb": 0.7,
+    "faces": 12176,
+    "animated": {
+      "own_clips": [
+        "Armature|ArmatureAction"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:2c079bc491fb4bb4942c0f87927f8d87",
+    "name": "Penguin",
+    "category": "animals",
+    "kind": "penguin",
+    "tags": [
+      "penguin",
+      "animal"
+    ],
+    "style": "realistic",
+    "height": 0.6,
+    "license": "CC-BY-4.0",
+    "author": "Mateus Schwaab",
+    "download_mb": 1.4,
+    "faces": 3408,
+    "animated": {
+      "own_clips": [
+        "Iddle",
+        "Walk",
+        "Slide",
+        "Bite",
+        "Fall"
+      ]
+    },
+    "notes": "5 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:236859b809984f52b70c94fd040b9c59",
+    "name": "Koi Fish",
+    "category": "animals",
+    "kind": "fish",
+    "tags": [
+      "fish",
+      "animal",
+      "koi"
+    ],
+    "style": "realistic",
+    "height": 0.25,
+    "license": "CC-BY-4.0",
+    "author": "7PLUS",
+    "download_mb": 5,
+    "faces": 522,
+    "animated": {
+      "own_clips": [
+        "MorphBake"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:0cb6c35a8500427694747768186854c7",
+    "name": "Monster: Gryphon Rigged and Animated",
+    "category": "animals",
+    "kind": "monster",
+    "tags": [
+      "monster",
+      "animal",
+      "gryphon"
+    ],
+    "style": "realistic",
+    "height": 2,
+    "license": "CC-BY-4.0",
+    "author": "DreamNoms",
+    "download_mb": 0.7,
+    "faces": 3074,
+    "animated": {
+      "own_clips": [
+        "Take 01"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:97d00c182fa24fa4838493c41ad8e52c",
+    "name": "Stylized Dragon",
+    "category": "animals",
+    "kind": "dragon",
+    "tags": [
+      "dragon",
+      "animal",
+      "stylized"
+    ],
+    "style": "lowpoly",
+    "height": 4,
+    "license": "CC-BY-4.0",
+    "author": "Stan",
+    "download_mb": 5.6,
+    "faces": 57936,
+    "animated": {
+      "own_clips": [
+        "Wing flaps",
+        "head turn",
+        "head turn/wing flaps"
+      ]
+    },
+    "notes": "3 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:ae0831702eac462a9969ff4f8bd57710",
+    "name": "Dragon Flying Cycle",
+    "category": "animals",
+    "kind": "dragon",
+    "tags": [
+      "dragon",
+      "animal",
+      "flying",
+      "cycle"
+    ],
+    "style": "realistic",
+    "height": 4,
+    "license": "CC-BY-4.0",
+    "author": "RedCoreTimber",
+    "download_mb": 1.5,
+    "faces": 13020,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:4d8d35fb927048228324a5f5c1cf534e",
+    "name": "Polar Bear",
+    "category": "animals",
+    "kind": "bear",
+    "tags": [
+      "bear",
+      "animal",
+      "polar"
+    ],
+    "style": "realistic",
+    "height": 1.4,
+    "license": "CC-BY-4.0",
+    "author": "planeta-elefante",
+    "download_mb": 0.7,
+    "faces": 3750,
+    "animated": {
+      "own_clips": [
+        "idleSmell",
+        "polarbearrun",
+        "polarbearstomp",
+        "attackDownRight"
+      ]
+    },
+    "notes": "4 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:6ee7ecf9930e48ecae4ee848c92bf56f",
+    "name": "fox",
+    "category": "animals",
+    "kind": "fox",
+    "tags": [
+      "fox",
+      "animal"
+    ],
+    "style": "realistic",
+    "height": 0.5,
+    "license": "CC-BY-4.0",
+    "author": "Paleo Modelist",
+    "download_mb": 0.6,
+    "faces": 1140,
+    "animated": {
+      "own_clips": [
+        "Armature.002|Armature.002|hit|Armature.002|hit",
+        "Armature.002|Armature.002|idle|Armature.002|idle",
+        "Armature.002|Armature.002|walk.left|Armature.002|walk.left",
+        "Armature.002|Armature.002|walk|Armature.002|walk",
+        "attack1"
+      ]
+    },
+    "notes": "5 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:2b369cacbd3a4d19b39353f6cf60b8a9",
+    "name": "Stylized Wolf",
+    "category": "animals",
+    "kind": "wolf",
+    "tags": [
+      "wolf",
+      "animal",
+      "stylized"
+    ],
+    "style": "lowpoly",
+    "height": 0.9,
+    "license": "CC-BY-4.0",
+    "author": "ESO",
+    "download_mb": 1.6,
+    "faces": 7928,
+    "animated": {
+      "own_clips": [
+        "metarig|Idle",
+        "metarig|Idle_2"
+      ]
+    },
+    "notes": "2 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:eccebebd5a60484eaa49036f8a4b6ed7",
+    "name": "cat Rigged",
+    "category": "animals",
+    "kind": "cat",
+    "tags": [
+      "cat",
+      "animal"
+    ],
+    "style": "realistic",
+    "height": 0.32,
+    "license": "CC-BY-4.0",
+    "author": "Vr-cvantorium",
+    "download_mb": 0.2,
+    "faces": 794,
+    "animated": {
+      "own_clips": [
+        "Armature|ArmatureAction",
+        "Armature|EmptyAction",
+        "reference|EmptyAction"
+      ]
+    },
+    "notes": "3 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:144b33ab9e3345cb92b41bf297a38b7d",
+    "name": "Deer",
+    "category": "animals",
+    "kind": "deer",
+    "tags": [
+      "deer",
+      "animal"
+    ],
+    "style": "realistic",
+    "height": 1.8,
+    "license": "CC-BY-4.0",
+    "author": "KhmerTeach",
+    "download_mb": 10.1,
+    "faces": 4286,
+    "animated": {
+      "own_clips": [
+        "DEERALL_Backing",
+        "DEERALL_Bleat",
+        "DEERALL_BuckShy",
+        "DEERALL_Charge",
+        "DEERALL_ComeDown",
+        "DEERALL_Gallop",
+        "DEERALL_GetUp",
+        "DEERALL_GetUpAgain",
+        "DEERALL_Grazing",
+        "DEERALL_Idle",
+        "DEERALL_idleEarFlik",
+        "DEERALL_RearUp",
+        "DEERALL_Rutting",
+        "DEERALL_Squirly",
+        "DEERALL_Take 001",
+        "DEERALL_TakeOff",
+        "DEERALL_TPOSE",
+        "DEERALL_Trot",
+        "DEERALL_TurnLeft",
+        "DEERALL_WalkBack",
+        "DEERALL_WalkCall",
+        "DEERALL_WalkForward"
+      ]
+    },
+    "notes": "22 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:b1282c04dffd4a44a8d755171337e143",
+    "name": "Low poly deer",
+    "category": "animals",
+    "kind": "deer",
+    "tags": [
+      "deer",
+      "animal"
+    ],
+    "style": "lowpoly",
+    "height": 1.8,
+    "license": "CC-BY-4.0",
+    "author": "Tin3D",
+    "download_mb": 0.6,
+    "faces": 1276,
+    "animated": {
+      "own_clips": [
+        "Armature|Die",
+        "Armature|Eat",
+        "Armature|Walk"
+      ]
+    },
+    "notes": "3 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:130aa01d696c44cd8edb5ac8915e5f85",
+    "name": "Deer",
+    "category": "animals",
+    "kind": "deer",
+    "tags": [
+      "deer",
+      "animal"
+    ],
+    "style": "realistic",
+    "height": 1.8,
+    "license": "CC-BY-4.0",
+    "author": "badanon1",
+    "download_mb": 1.7,
+    "faces": 3694,
+    "animated": {
+      "own_clips": [
+        "deer1.qc_skeleton|idle",
+        "deer1.qc_skeleton|idle02",
+        "deer1.qc_skeleton|ragdoll",
+        "deer1.qc_skeleton|run1",
+        "deer1.qc_skeleton|walk1"
+      ]
+    },
+    "notes": "5 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:482710cb9b0b4020a852ee709abd6cb9",
+    "name": "Low Poly Horse",
+    "category": "animals",
+    "kind": "horse",
+    "tags": [
+      "horse",
+      "animal"
+    ],
+    "style": "lowpoly",
+    "height": 2.1,
+    "license": "CC-BY-4.0",
+    "author": "Ravenlilli",
+    "download_mb": 1.2,
+    "faces": 4236,
+    "animated": {
+      "own_clips": [
+        "idle",
+        "disgust"
+      ]
+    },
+    "notes": "2 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:d0f2ff31252a4c9cb084b1ac3a2e4d8b",
+    "name": "Cow: Bull",
+    "category": "animals",
+    "kind": "cow",
+    "tags": [
+      "cow",
+      "animal",
+      "bull"
+    ],
+    "style": "realistic",
+    "height": 1.6,
+    "license": "CC-BY-4.0",
+    "author": "stealth86",
+    "download_mb": 2.5,
+    "faces": 15644,
+    "animated": {
+      "own_clips": [
+        "Bull_game_rig|Bull_game_Idle",
+        "Bull_game_rig|Bull_game_Trot",
+        "Bull_game_rig|Bull_game_walk"
+      ]
+    },
+    "notes": "3 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:665ab73155a44d91908519d84e5fd002",
+    "name": "Fish Animated",
+    "category": "animals",
+    "kind": "fish",
+    "tags": [
+      "fish",
+      "animal"
+    ],
+    "style": "realistic",
+    "height": 0.25,
+    "license": "CC-BY-4.0",
+    "author": "Pia Krensel",
+    "download_mb": 0.5,
+    "faces": 6496,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:21e14e4b961e406385539f79eacdb1dc",
+    "name": "Guppy Fish",
+    "category": "animals",
+    "kind": "fish",
+    "tags": [
+      "fish",
+      "animal",
+      "guppy"
+    ],
+    "style": "realistic",
+    "height": 0.25,
+    "license": "CC-BY-4.0",
+    "author": "BlueMesh",
+    "download_mb": 2.1,
+    "faces": 1689,
+    "animated": {
+      "own_clips": [
+        "ArmatureAction.001"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:280863886fee409ab3c8168f07caa89f",
+    "name": "Dancing Crab - Uca Mjoebergi",
+    "category": "animals",
+    "kind": "crab",
+    "tags": [
+      "crab",
+      "animal",
+      "dancing",
+      "uca",
+      "mjoebergi"
+    ],
+    "style": "realistic",
+    "height": 0.1,
+    "license": "CC-BY-4.0",
+    "author": "Bohdan Lvov",
+    "download_mb": 4.4,
+    "faces": 3084,
+    "animated": {
+      "own_clips": [
+        "Dance"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:e84c4b53815043f4b5c58faf60f93646",
+    "name": "Butterfly: CC0 モンシロチョウ 🦋 ♂ Small White, Pieris rap",
+    "category": "animals",
+    "kind": "butterfly",
+    "tags": [
+      "butterfly",
+      "animal",
+      "cc0",
+      "small",
+      "white",
+      "pieris",
+      "rap"
+    ],
+    "style": "realistic",
+    "height": 0.08,
+    "license": "CC0",
+    "author": "ffish.asia / floraZia.com",
+    "download_mb": 2.1,
+    "faces": 13736,
+    "animated": {
+      "own_clips": [
+        "Animation"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:d4fbcbaab845402999f30c5aa75851e6",
+    "name": "Animated Butterfly",
+    "category": "animals",
+    "kind": "butterfly",
+    "tags": [
+      "butterfly",
+      "animal"
+    ],
+    "style": "realistic",
+    "height": 0.08,
+    "license": "CC-BY-4.0",
+    "author": "Artistic_side",
+    "download_mb": 0.5,
+    "faces": 2144,
+    "animated": {
+      "own_clips": [
+        "Flying",
+        "Idle"
+      ]
+    },
+    "notes": "2 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:5884a0f5200c44ceaa7d0399bea577f9",
+    "name": "Bird: Pigeon",
+    "category": "animals",
+    "kind": "bird",
+    "tags": [
+      "bird",
+      "animal",
+      "pigeon"
+    ],
+    "style": "realistic",
+    "height": 0.4,
+    "license": "CC-BY-4.0",
+    "author": "FourthGreen",
+    "download_mb": 0.5,
+    "faces": 1482,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:abc35c5c30fc44c282188c3065a6daf0",
+    "name": "LowPoly humming-bird animated",
+    "category": "animals",
+    "kind": "bird",
+    "tags": [
+      "bird",
+      "animal",
+      "lowpoly",
+      "humming"
+    ],
+    "style": "lowpoly",
+    "height": 0.4,
+    "license": "CC-BY-4.0",
+    "author": "alexi.smnd",
+    "download_mb": 0.8,
+    "faces": 2032,
+    "animated": {
+      "own_clips": [
+        "ArmatureAction.002"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:82ada91f0ac64ab595fbc3dc994a3590",
+    "name": "Low Poly Bird (Animated)",
+    "category": "animals",
+    "kind": "bird",
+    "tags": [
+      "bird",
+      "animal"
+    ],
+    "style": "lowpoly",
+    "height": 0.4,
+    "license": "CC-BY-4.0",
+    "author": "Charlie Tinley",
+    "download_mb": 0.9,
+    "faces": 2268,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:e8083fd21a73438ca67b90307e6931e5",
+    "name": "Lowpoly bird (Robin)",
+    "category": "animals",
+    "kind": "bird",
+    "tags": [
+      "bird",
+      "animal",
+      "lowpoly",
+      "robin"
+    ],
+    "style": "lowpoly",
+    "height": 0.4,
+    "license": "CC-BY-4.0",
+    "author": "Poliko",
+    "download_mb": 1.2,
+    "faces": 454,
+    "animated": {
+      "own_clips": [
+        "Idle"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:745c105544784b9a80bbec49cccd1580",
+    "name": "Bird: Day 20 - Snowy Owl",
+    "category": "animals",
+    "kind": "bird",
+    "tags": [
+      "bird",
+      "animal",
+      "day",
+      "snowy",
+      "owl"
+    ],
+    "style": "realistic",
+    "height": 0.4,
+    "license": "CC-BY-4.0",
+    "author": "Lilly!",
+    "download_mb": 1,
+    "faces": 5992,
+    "animated": {
+      "own_clips": [
+        "ArmatureAction"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:b073d2499a7a40528d3000bebcd65783",
+    "name": "Monster: Owlbear",
+    "category": "animals",
+    "kind": "monster",
+    "tags": [
+      "monster",
+      "animal",
+      "owlbear"
+    ],
+    "style": "realistic",
+    "height": 2,
+    "license": "CC-BY-4.0",
+    "author": "Spinnee",
+    "download_mb": 3,
+    "faces": 3138,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:ace4909297244470ae9769f308014d50",
+    "name": "RPG Monster - Bat ( free download )",
+    "category": "animals",
+    "kind": "bat",
+    "tags": [
+      "bat",
+      "animal",
+      "rpg",
+      "monster",
+      "download"
+    ],
+    "style": "realistic",
+    "height": 0.3,
+    "license": "CC-BY-4.0",
+    "author": "SEMA Game Studio",
+    "download_mb": 0.7,
+    "faces": 3332,
+    "animated": {
+      "own_clips": [
+        "Armature|idle_bat"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:a9dd958971ea462fbaab621410c30748",
+    "name": "fantasy boar animation",
+    "category": "animals",
+    "kind": "boar",
+    "tags": [
+      "boar",
+      "animal",
+      "fantasy",
+      "animation"
+    ],
+    "style": "realistic",
+    "height": 0.95,
+    "license": "CC-BY-4.0",
+    "author": "blam",
+    "download_mb": 0.8,
+    "faces": 4584,
+    "animated": {
+      "own_clips": [
+        "idle",
+        "walk",
+        "run",
+        "hit",
+        "Attack01",
+        "Attack02",
+        "Death"
+      ]
+    },
+    "notes": "7 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:383420570f8847adaed5a1a46c19b3e9",
+    "name": "GOAT ANIMATION",
+    "category": "animals",
+    "kind": "goat",
+    "tags": [
+      "goat",
+      "animal",
+      "animation"
+    ],
+    "style": "realistic",
+    "height": 1,
+    "license": "CC-BY-4.0",
+    "author": "MUD",
+    "download_mb": 2.8,
+    "faces": 1796,
+    "animated": {
+      "own_clips": [
+        "angry1",
+        "angry2",
+        "death",
+        "getHit",
+        "idleBreathe",
+        "idleEat",
+        "ramAttack",
+        "run",
+        "walk"
+      ]
+    },
+    "notes": "9 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:f0b68ec26e3b4cc2876b7aa508deb74d",
+    "name": "Lowpoly fantasy rabbit",
+    "category": "animals",
+    "kind": "rabbit",
+    "tags": [
+      "rabbit",
+      "animal",
+      "lowpoly",
+      "fantasy"
+    ],
+    "style": "lowpoly",
+    "height": 0.3,
+    "license": "CC-BY-4.0",
+    "author": "Khyoocumber",
+    "download_mb": 0.5,
+    "faces": 2296,
+    "animated": {
+      "own_clips": [
+        "show_lc_001",
+        "ready_lc_001"
+      ]
+    },
+    "notes": "2 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:caba07ca532947858ab66b65879cc105",
+    "name": "Rabbit",
+    "category": "animals",
+    "kind": "rabbit",
+    "tags": [
+      "rabbit",
+      "animal"
+    ],
+    "style": "realistic",
+    "height": 0.3,
+    "license": "CC-BY-4.0",
+    "author": "Tiko",
+    "download_mb": 0.3,
+    "faces": 1420,
+    "animated": {
+      "own_clips": [
+        "Armature|Idle",
+        "Armature|Walk"
+      ]
+    },
+    "notes": "2 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:eabfb1220f3d4c4c88f3216bcf3d3bd0",
+    "name": "Alpha wolf",
+    "category": "animals",
+    "kind": "wolf",
+    "tags": [
+      "wolf",
+      "animal",
+      "alpha"
+    ],
+    "style": "realistic",
+    "height": 0.9,
+    "license": "CC-BY-4.0",
+    "author": "PrinceAli",
+    "download_mb": 1.9,
+    "faces": 6542,
+    "animated": {
+      "own_clips": [
+        "Armature|Howl",
+        "Armature|Intimidation Walk"
+      ]
+    },
+    "notes": "2 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:5d6ff2749afc438b9989f91ecb242574",
+    "name": "Zebra - Rigged",
+    "category": "animals",
+    "kind": "zebra",
+    "tags": [
+      "zebra",
+      "animal"
+    ],
+    "style": "realistic",
+    "height": 1.6,
+    "license": "CC-BY-4.0",
+    "author": "Noa Seller",
+    "download_mb": 5,
+    "faces": 12306,
+    "animated": {
+      "own_clips": [
+        "Attack",
+        "Attack01",
+        "Attack02",
+        "Eating",
+        "Gallop",
+        "HitBack",
+        "HitFront",
+        "HitLeft",
+        "HitRight",
+        "Idle01",
+        "Idle02",
+        "Idle03",
+        "Idlle",
+        "Jump",
+        "Tarsus",
+        "Trot",
+        "WalkBack"
+      ]
+    },
+    "notes": "17 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:3beae376b5de415f95e6df638c0f4cda",
+    "name": "Raccoon: Low Poly Tanuki - Animated",
+    "category": "animals",
+    "kind": "raccoon",
+    "tags": [
+      "raccoon",
+      "animal",
+      "tanuki"
+    ],
+    "style": "lowpoly",
+    "height": 0.45,
+    "license": "CC-BY-4.0",
+    "author": "LtTim",
+    "download_mb": 0.4,
+    "faces": 650,
+    "animated": {
+      "own_clips": [
+        "Action",
+        "Armature|Armature|ArmatureAction|Armature|ArmatureAction",
+        "circles.001",
+        "PoseLib",
+        "tnuki Low PolyAction"
+      ]
+    },
+    "notes": "5 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:b99698502dea4905b916fce0bcf2dfc0",
+    "name": "Animated Sheep",
+    "category": "animals",
+    "kind": "sheep",
+    "tags": [
+      "sheep",
+      "animal"
+    ],
+    "style": "realistic",
+    "height": 1.05,
+    "license": "CC-BY-4.0",
+    "author": "igor-lir",
+    "download_mb": 6.7,
+    "faces": 15708,
+    "animated": {
+      "own_clips": [
+        "GltfAnimation 0"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:c36df576c9ae4ed28e89069b1a2f427a",
+    "name": "Lowpoly Cat Rig + Run Animation",
+    "category": "animals",
+    "kind": "cat",
+    "tags": [
+      "cat",
+      "animal",
+      "lowpoly",
+      "rig",
+      "run",
+      "animation"
+    ],
+    "style": "lowpoly",
+    "height": 0.32,
+    "license": "CC-BY-4.0",
+    "author": "Daily Lowpoly",
+    "download_mb": 0.2,
+    "faces": 794,
+    "animated": {
+      "own_clips": [
+        "run"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:fc6e597a81ce4dc291dcca6a9e6888ba",
+    "name": "cat Walk",
+    "category": "animals",
+    "kind": "cat",
+    "tags": [
+      "cat",
+      "animal",
+      "walk"
+    ],
+    "style": "realistic",
+    "height": 0.32,
+    "license": "CC-BY-4.0",
+    "author": "Erina eka syaharani",
+    "download_mb": 0.5,
+    "faces": 3914,
+    "animated": {
+      "own_clips": [
+        "Walking"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:13674c3dbb074f73b6563a75c28b0fe0",
+    "name": "Low Poly Cat Walk",
+    "category": "animals",
+    "kind": "cat",
+    "tags": [
+      "cat",
+      "animal",
+      "walk"
+    ],
+    "style": "lowpoly",
+    "height": 0.32,
+    "license": "CC-BY-4.0",
+    "author": "volkanongun",
+    "download_mb": 0.2,
+    "faces": 1014,
+    "animated": {
+      "own_clips": [
+        "LowPolyCat_StartAnim"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:e623a618ca344a8393d7ba4d63ec23cf",
+    "name": "Bicolor Cat",
+    "category": "animals",
+    "kind": "cat",
+    "tags": [
+      "cat",
+      "animal",
+      "bicolor"
+    ],
+    "style": "realistic",
+    "height": 0.32,
+    "license": "CC-BY-4.0",
+    "author": "kenchoo",
+    "download_mb": 2.3,
+    "faces": 8646,
+    "animated": {
+      "own_clips": [
+        "Animation"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:bc64f4ff7966474ca9bacd42fa73a754",
+    "name": "Horse Rigged(Game Ready)",
+    "category": "animals",
+    "kind": "horse",
+    "tags": [
+      "horse",
+      "animal",
+      "game",
+      "ready"
+    ],
+    "style": "realistic",
+    "height": 2.1,
+    "license": "CC-BY-4.0",
+    "author": "abhayexe",
+    "download_mb": 3,
+    "faces": 2914,
+    "animated": {
+      "own_clips": [
+        "Animations"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:d9af6902210645d995e37ba4319957b6",
+    "name": "Horse",
+    "category": "animals",
+    "kind": "horse",
+    "tags": [
+      "horse",
+      "animal"
+    ],
+    "style": "realistic",
+    "height": 2.1,
+    "license": "CC-BY-4.0",
+    "author": "MAXDESIGN-3D",
+    "download_mb": 4.3,
+    "faces": 14796,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:b08743c2c4734fb98a4e0a2f5767c318",
+    "name": "Animated Rigged Horse With Saddle",
+    "category": "animals",
+    "kind": "horse",
+    "tags": [
+      "horse",
+      "animal",
+      "saddle"
+    ],
+    "style": "realistic",
+    "height": 2.1,
+    "license": "CC-BY-4.0",
+    "author": "Ayan",
+    "download_mb": 2.1,
+    "faces": 32124,
+    "animated": {
+      "own_clips": [
+        "metarigAction.003"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:18a845498c764d549a8bd1fad3c67489",
+    "name": "Animated Cow",
+    "category": "animals",
+    "kind": "cow",
+    "tags": [
+      "cow",
+      "animal"
+    ],
+    "style": "realistic",
+    "height": 1.6,
+    "license": "CC-BY-4.0",
+    "author": "GameCraftPro",
+    "download_mb": 1.5,
+    "faces": 24540,
+    "animated": {
+      "own_clips": [
+        "Take 01"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:65f1559926d94f40a1120c04b7ea40e3",
+    "name": "animated lowpoly cow game ready",
+    "category": "animals",
+    "kind": "cow",
+    "tags": [
+      "cow",
+      "animal",
+      "lowpoly",
+      "game",
+      "ready"
+    ],
+    "style": "lowpoly",
+    "height": 1.6,
+    "license": "CC-BY-4.0",
+    "author": "creosine",
+    "download_mb": 0.5,
+    "faces": 838,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:66f3851d8827411c91d208d172305666",
+    "name": "animated low poly sheep game ready model",
+    "category": "animals",
+    "kind": "sheep",
+    "tags": [
+      "sheep",
+      "animal",
+      "game",
+      "ready"
+    ],
+    "style": "lowpoly",
+    "height": 1.05,
+    "license": "CC-BY-4.0",
+    "author": "creosine",
+    "download_mb": 0.6,
+    "faces": 498,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:d02aca356cfb4d5b9836b7c4663bd447",
+    "name": "Bighorn Sheep",
+    "category": "animals",
+    "kind": "sheep",
+    "tags": [
+      "sheep",
+      "animal",
+      "bighorn"
+    ],
+    "style": "realistic",
+    "height": 1.1,
+    "license": "CC-BY-4.0",
+    "author": "Nioma van der Steen",
+    "download_mb": 0.9,
+    "faces": 1208,
+    "animated": {
+      "own_clips": [
+        "Take 001"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:26e54fa5c1d74edba61f5c5a97c95798",
+    "name": "Elk Animated Stylized",
+    "category": "animals",
+    "kind": "elk",
+    "tags": [
+      "elk",
+      "animal",
+      "stylized"
+    ],
+    "style": "lowpoly",
+    "height": 2.6,
+    "license": "CC-BY-4.0",
+    "author": "WildMesh 3D",
+    "download_mb": 6.4,
+    "faces": 7886,
+    "animated": {
+      "own_clips": [
+        "Stand_Eating_01",
+        "Take 001",
+        "Lying_Breathing_01",
+        "Lying_Idle_02",
+        "WalkR",
+        "WalkL",
+        "Walk",
+        "TrotR",
+        "TrotL",
+        "Trot",
+        "SprintR",
+        "SprintL",
+        "Sprint",
+        "Sneak",
+        "SneakL",
+        "SneakR",
+        "WalkSlowL",
+        "WalkSlow",
+        "Run",
+        "RunL",
+        "RunR",
+        "JumpStand",
+        "Hit_Stand_L01",
+        "Hit_Sitting_L01"
+      ]
+    },
+    "notes": "53 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:c80f3de2e24542e1a8e578f832c6211c",
+    "name": "Deer Idle",
+    "category": "animals",
+    "kind": "deer",
+    "tags": [
+      "deer",
+      "animal",
+      "idle"
+    ],
+    "style": "realistic",
+    "height": 1.6,
+    "license": "CC-BY-4.0",
+    "author": "kenchoo",
+    "download_mb": 3.6,
+    "faces": 9754,
+    "animated": {
+      "own_clips": [
+        "Animation"
+      ]
+    },
+    "notes": "1 animation clip listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:52782147235d4343bafb004a4f9b614c",
+    "name": "Deer Animations",
+    "category": "animals",
+    "kind": "deer",
+    "tags": [
+      "deer",
+      "animal",
+      "animations"
+    ],
+    "style": "realistic",
+    "height": 1.8,
+    "license": "CC-BY-4.0",
+    "author": "j_mali",
+    "download_mb": 3.3,
+    "faces": 74206,
+    "animated": {
+      "own_clips": [
+        "Idle",
+        "walk",
+        "run"
+      ]
+    },
+    "notes": "3 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  },
+  {
+    "asset": "sf:60fc44be35c44736a0fdcb816a89d903",
+    "name": "Deer: Doe Animated Cel Shading 3D Model",
+    "category": "animals",
+    "kind": "deer",
+    "tags": [
+      "deer",
+      "animal",
+      "doe",
+      "cel",
+      "shading"
+    ],
+    "style": "realistic",
+    "height": 1.4,
+    "license": "CC-BY-4.0",
+    "author": "WildMesh 3D",
+    "download_mb": 6.3,
+    "faces": 5216,
+    "animated": {
+      "own_clips": [
+        "Stand_Eating_01",
+        "Sitting_Breathing_01",
+        "Lying_Breathing_01",
+        "Lying_Idle_02",
+        "WalkR",
+        "WalkL",
+        "Walk",
+        "TrotR",
+        "TrotL",
+        "Trot",
+        "SprintR",
+        "SprintL",
+        "Sprint",
+        "Sneak",
+        "SneakL",
+        "SneakR",
+        "WalkSlowL",
+        "WalkSlow",
+        "Run",
+        "RunL",
+        "RunR",
+        "JumpStand",
+        "Hit_Stand_L01",
+        "Hit_Sitting_L01"
+      ]
+    },
+    "notes": "55 animation clips listed on Sketchfab. Height is the bounding box in the default pose. Picked from its thumbnail and added without an in-engine check: size, facing and animations are measured on first load.",
+    "vetted": "thumbnail"
+  }
+]

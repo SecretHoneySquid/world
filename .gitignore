@@ -1,0 +1,20 @@
+node_modules/
+data/
+.env
+server/catalog/pack-*.json
+# local text-to-motion install (tools/motion/setup.mjs): venv, Python, weights, caches, Kimodo checkout
+tools/motion/venv/
+tools/motion/python/
+tools/motion/hf/
+tools/motion/cache/
+tools/motion/.uv-cache/
+tools/motion/bin/
+tools/motion/kimodo/
+tools/motion/mingw/
+# local video-to-motion install (tools/motion/setup-video.mjs): its venv, the GEM-X checkout with its weights
+tools/motion/venv-gemx/
+tools/motion/gem-x/
+# local only, not part of the code
+/ordinary-dance-animation.mp4
+__pycache__/
+*.pyc
